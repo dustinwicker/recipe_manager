@@ -860,6 +860,11 @@
             });
         }
 
+        function isQuickHeading(line) {
+            const plain = stripMarks(line).trim();
+            return line.includes('[[u]]') || /ingredient|instruction/i.test(plain);
+        }
+
         function parseQuickSections(text) {
             const sections = [];
             let current = null;
@@ -870,6 +875,12 @@
                     return;
                 }
                 if (!plain.startsWith('- ')) {
+                    const subtitle = current && current.heading && !isQuickHeading(line)
+                        && current.lines.every(existing => !stripMarks(existing).trim().startsWith('- '));
+                    if (subtitle) {
+                        current.lines.push(line);
+                        return;
+                    }
                     current = { heading: line, lines: [] };
                     sections.push(current);
                     return;
