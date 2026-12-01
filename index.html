@@ -54,29 +54,6 @@
             font-size: 1em;
         }
         
-        .filter-row {
-            display: flex;
-            align-items: center;
-            margin-top: 14px;
-        }
-        
-        .filter-row input[type="checkbox"] {
-            width: 18px;
-            height: 18px;
-            margin-right: 10px;
-            cursor: pointer;
-            accent-color: #667eea;
-        }
-        
-        .filter-row label {
-            display: inline;
-            font-weight: 500;
-            font-size: 1em;
-            color: #555;
-            margin-bottom: 0;
-            cursor: pointer;
-        }
-        
         .recipe-combobox {
             position: relative;
         }
@@ -542,10 +519,6 @@
                 </div>
                 <div id="recipe-suggestions" class="recipe-suggestions"></div>
             </div>
-            <div class="filter-row">
-                <input type="checkbox" id="quick-only-filter" />
-                <label for="quick-only-filter">Only show recipes with a Quick Recipe</label>
-            </div>
         </div>
         
         <div class="recipe-content hidden" id="recipe-content">
@@ -608,7 +581,6 @@
         const recipeComboboxInner = document.getElementById('recipe-combobox-inner');
         const recipeClear = document.getElementById('recipe-clear');
         const recipeArrow = document.getElementById('recipe-arrow');
-        const quickOnlyFilter = document.getElementById('quick-only-filter');
         const recipeSuggestions = document.getElementById('recipe-suggestions');
         const recipeContent = document.getElementById('recipe-content');
         const recipeDetails = document.getElementById('recipe-details');
@@ -641,6 +613,7 @@
         let recipes = [];
         let recipeTitles = [];
         const ACTIVITY_KEY = 'recipe-activity';
+        const VIEW_KEY = 'recipe-view';
         const ACTIVITY_URL = 'https://script.google.com/macros/s/AKfycbyOZD4uj0RSBBOwII25DKlFDPEJbPo6dQwQseIehdygjyiT2hcsDIUoz_gO5xEtVhH4/exec';
         let activity = {};
         let activityReady = false;
@@ -1288,8 +1261,26 @@
             }
         }
 
-        shoppingMode.addEventListener('change', syncModeControls);
-        cookingMode.addEventListener('change', syncModeControls);
+        function loadView() {
+            try {
+                const saved = JSON.parse(localStorage.getItem(VIEW_KEY) || '{}');
+                return saved && typeof saved === 'object' ? saved : {};
+            } catch (error) {
+                return {};
+            }
+        }
+
+        function saveView(patch) {
+            localStorage.setItem(VIEW_KEY, JSON.stringify(Object.assign(loadView(), patch)));
+        }
+
+        function rememberModes() {
+            syncModeControls();
+            saveView({ shopping: shoppingMode.checked, cooking: cookingMode.checked });
+        }
+
+        shoppingMode.addEventListener('change', rememberModes);
+        cookingMode.addEventListener('change', rememberModes);
         shoppingClear.addEventListener('click', () => {
             clearCheckedRows('#quick-recipe-content .ingredient-line', quickRecipeTitle, shoppingStorageKey);
         });
@@ -1655,22 +1646,28 @@
             const recipe = recipes.find(r => r.title.toLowerCase() === selectedRecipe.toLowerCase());
             if (!recipe) return;
             displayRecipe(recipe);
+            saveView({ title: recipe.title });
             recordActivity(recipe.title, 'visit');
         }
 
-        function getActiveTitles() {
-            if (!quickOnlyFilter.checked) return recipeTitles;
-            return recipeTitles.filter(t => {
-                const r = recipes.find(x => x.title.toLowerCase() === t.toLowerCase());
-                return r && r.has_quick_recipe;
-            });
+        function filterRecipes(query) {
+            const q = (query || '').trim().toLowerCase();
+            if (!q) return recipeTitles;
+            return recipeTitles.filter(t => t.toLowerCase().includes(q));
         }
 
-        function filterRecipes(query) {
-            const pool = getActiveTitles();
-            const q = (query || '').trim().toLowerCase();
-            if (!q) return pool;
-            return pool.filter(t => t.toLowerCase().includes(q));
+        function restoreView() {
+            const view = loadView();
+            shoppingMode.checked = !!view.shopping;
+            cookingMode.checked = !!view.cooking;
+            syncModeControls();
+            const title = String(view.title || '').trim();
+            if (!title) return;
+            const recipe = recipes.find(r => r.title.toLowerCase() === title.toLowerCase());
+            if (!recipe) return;
+            recipeInput.value = recipe.title;
+            recipeClear.classList.remove('hidden');
+            displayRecipe(recipe);
         }
 
         function showSuggestions(matches) {
@@ -1702,6 +1699,7 @@
             recipeSuggestions.classList.remove('visible');
             recipeComboboxInner.classList.remove('focused');
             recipeContent.classList.add('hidden');
+            saveView({ title: '' });
             updateClearVisibility();
             recipeInput.focus();
         }
@@ -1724,7 +1722,7 @@
 
         function openSuggestions() {
             const matches = filterRecipes(recipeInput.value);
-            showSuggestions(matches.length > 0 ? matches : getActiveTitles());
+            showSuggestions(matches.length > 0 ? matches : recipeTitles);
             recipeComboboxInner.classList.add('focused');
         }
 
@@ -1746,18 +1744,6 @@
             e.preventDefault();
             recipeInput.focus();
             openSuggestions();
-        });
-
-        quickOnlyFilter.addEventListener('change', function() {
-            const activeTitles = getActiveTitles();
-            const selected = recipeInput.value.trim().toLowerCase();
-            if (selected && !activeTitles.some(t => t.toLowerCase() === selected)) {
-                clearRecipe();
-            }
-            if (recipeSuggestions.classList.contains('visible')) {
-                const matches = filterRecipes(recipeInput.value);
-                showSuggestions(matches.length > 0 ? matches : activeTitles);
-            }
         });
 
         recipeInput.addEventListener('keydown', function(e) {
@@ -1806,7 +1792,8 @@
                 recipeTitles = recipes.map(r => r.title).sort((a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
                 activity = loadLocalActivity();
                 renderMostUsed();
-                loading.textContent = 'Select a recipe above';
+                restoreView();
+                if (recipeContent.classList.contains('hidden')) loading.textContent = 'Select a recipe above';
                 const snapshot = loadLocalActivity();
                 return postActivity({ action: 'sync', activity: snapshot }).then(remote => ({ remote, snapshot }));
             })
@@ -1835,6 +1822,7 @@
                 activity = loadLocalActivity();
                 tryRecentlyStatus.hidden = true;
                 renderMostUsed();
+                if (recipeContent.classList.contains('hidden')) restoreView();
                 renderTryRecently(recipeInput.value.trim());
             });
     </script>
