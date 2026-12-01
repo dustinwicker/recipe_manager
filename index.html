@@ -919,8 +919,9 @@
         const yieldAmounts = {};
 
         function chickenYieldSpec(title) {
-            if (title !== 'Sesame Chicken') return null;
-            return { base: 1, min: 0.5, step: 0.5, label: 'Chicken', unit: 'lb' };
+            if (title === 'Sesame Chicken') return { base: 1, min: 0.5, step: 0.5, label: 'Chicken', unit: 'lb' };
+            if (title === 'Honey Garlic Crispy Chicken') return { base: 0.5, min: 0.5, step: 0.5, label: 'Chicken', unit: 'lb' };
+            return null;
         }
 
         function savedYield(title, base) {
@@ -936,13 +937,47 @@
             if (value.startsWith('clove')) return 'clove';
             if (value === 'lb' || value === 'lbs') return 'lb';
             if (value.startsWith('pound')) return 'pound';
+            if (value.startsWith('cup')) return 'cup';
+            if (value.startsWith('egg')) return 'egg';
             return value;
         }
 
-        function formatYield(amount, unit, another) {
+        function yieldAmountPattern() {
+            return /\banother\s+tablespoon\b|\b(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d+)?))(?:\s+(extra\s+large|large|medium|small))?\s+(tablespoons?|teaspoons?|cloves?|pounds?|lbs?|cups?|eggs?)\b/gi;
+        }
+
+        function readYieldMatch(match) {
+            const raw = match[0];
+            const another = /^another/i.test(raw);
+            let base = 1;
+            let unitText = 'tablespoon';
+            if (!another) {
+                if (match[1]) base = Number(match[1]) + Number(match[2]) / Number(match[3]);
+                else if (match[4]) base = Number(match[4]) / Number(match[5]);
+                else base = Number(match[6]);
+                unitText = match[8];
+            }
+            return {
+                raw: raw,
+                base: base,
+                unit: canonicalUnit(unitText),
+                unitText: unitText,
+                qualifier: another ? '' : (match[7] || ''),
+                another: another
+            };
+        }
+
+        function formatYield(amount, unit, another, qualifier, unitText) {
             const shown = formatAmount(amount);
             const one = Math.abs(amount - 1) < 0.02;
-            const label = unit === 'lb' ? 'lb' : (one ? unit : unit + 's');
+            const plural = amount > 1.02;
+            let label = unit;
+            if (unit === 'lb') label = 'lb';
+            else {
+                const source = unitText || unit;
+                label = plural ? (/s$/i.test(source) ? source : source + 's') : source.replace(/s$/i, '');
+            }
+            if (qualifier) label = qualifier + ' ' + label;
             if (another && one) return 'another ' + label;
             if (another) return 'another ' + shown + ' ' + label;
             return shown + ' ' + label;
@@ -958,7 +993,7 @@
         }
 
         function wrapYieldAmounts(root) {
-            const pattern = /\banother\s+tablespoon\b|\b(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d+)?))\s+(tablespoons?|teaspoons?|cloves?|pounds?|lbs?)\b/gi;
+            const pattern = yieldAmountPattern();
             const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
                 acceptNode(node) {
                     if (!node.nodeValue || !/\d|another/i.test(node.nodeValue)) return NodeFilter.FILTER_REJECT;
@@ -982,23 +1017,16 @@
                     if (match.index > last) fragment.append(document.createTextNode(text.slice(last, match.index)));
                     const span = document.createElement('span');
                     span.className = 'yield-amount';
-                    const raw = match[0];
-                    let base = 1;
-                    let unit = 'tablespoon';
-                    let another = /^another/i.test(raw);
-                    if (!another) {
-                        if (match[1]) base = Number(match[1]) + Number(match[2]) / Number(match[3]);
-                        else if (match[4]) base = Number(match[4]) / Number(match[5]);
-                        else base = Number(match[6]);
-                        unit = match[7];
-                    }
-                    span.dataset.base = String(base);
-                    span.dataset.unit = canonicalUnit(unit);
-                    if (another) span.dataset.another = '1';
-                    span.textContent = raw;
+                    const parsed = readYieldMatch(match);
+                    span.dataset.base = String(parsed.base);
+                    span.dataset.unit = parsed.unit;
+                    span.dataset.unitText = parsed.unitText;
+                    if (parsed.qualifier) span.dataset.qualifier = parsed.qualifier;
+                    if (parsed.another) span.dataset.another = '1';
+                    span.textContent = parsed.raw;
                     fragment.append(span);
-                    last = match.index + raw.length;
-                    if (!raw) pattern.lastIndex += 1;
+                    last = match.index + parsed.raw.length;
+                    if (!parsed.raw) pattern.lastIndex += 1;
                 }
                 if (last < text.length) fragment.append(document.createTextNode(text.slice(last)));
                 node.parentNode.replaceChild(fragment, node);
@@ -1028,7 +1056,9 @@
                 span.textContent = formatYield(
                     Number(span.dataset.base) * factor,
                     span.dataset.unit,
-                    span.dataset.another === '1'
+                    span.dataset.another === '1',
+                    span.dataset.qualifier || '',
+                    span.dataset.unitText || ''
                 );
             });
             root.querySelectorAll('.amount-hint').forEach(hint => showGarlicHint(hint, factor));
@@ -1127,7 +1157,7 @@
                 textWrap.append('- ');
                 const words = [];
                 const body = plainLine.replace(/^- /, '');
-                const amountPattern = /\banother\s+tablespoon\b|\b(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d+)?))\s+(tablespoons?|teaspoons?|cloves?|pounds?|lbs?)\b/gi;
+                const amountPattern = yieldAmountPattern();
                 const pieces = [];
                 let lastIndex = 0;
                 let amountMatch;
@@ -1139,22 +1169,15 @@
                 if (lastIndex < body.length) pieces.push(body.slice(lastIndex));
                 pieces.forEach(piece => {
                     if (typeof piece !== 'string') {
-                        const raw = piece[0];
                         const span = document.createElement('span');
                         span.className = 'yield-amount';
-                        let base = 1;
-                        let unit = 'tablespoon';
-                        const another = /^another/i.test(raw);
-                        if (!another) {
-                            if (piece[1]) base = Number(piece[1]) + Number(piece[2]) / Number(piece[3]);
-                            else if (piece[4]) base = Number(piece[4]) / Number(piece[5]);
-                            else base = Number(piece[6]);
-                            unit = piece[7];
-                        }
-                        span.dataset.base = String(base);
-                        span.dataset.unit = canonicalUnit(unit);
-                        if (another) span.dataset.another = '1';
-                        span.textContent = raw;
+                        const parsed = readYieldMatch(piece);
+                        span.dataset.base = String(parsed.base);
+                        span.dataset.unit = parsed.unit;
+                        span.dataset.unitText = parsed.unitText;
+                        if (parsed.qualifier) span.dataset.qualifier = parsed.qualifier;
+                        if (parsed.another) span.dataset.another = '1';
+                        span.textContent = parsed.raw;
                         textWrap.append(span);
                         return;
                     }
