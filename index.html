@@ -796,8 +796,122 @@
             }
         }
 
+        const CHECKS_AT_KEY = 'recipe-checks-at';
+
+        function checkStamps() {
+            try {
+                const saved = JSON.parse(localStorage.getItem(CHECKS_AT_KEY) || '{}');
+                return saved && typeof saved === 'object' ? saved : {};
+            } catch (error) {
+                return {};
+            }
+        }
+
+        function checkStamp(title, kind) {
+            const row = checkStamps()[title] || {};
+            return Number(row[kind]) || 0;
+        }
+
+        function setCheckStamp(title, kind, updatedAt) {
+            const stamps = checkStamps();
+            const row = stamps[title] || {};
+            row[kind] = updatedAt;
+            stamps[title] = row;
+            localStorage.setItem(CHECKS_AT_KEY, JSON.stringify(stamps));
+        }
+
+        function pushChecks(title, kind, lines, updatedAt) {
+            return postActivity({ action: 'saveChecks', title, kind, lines, updatedAt })
+                .then(remote => {
+                    if (remote && remote.checks) applyRemoteChecks(remote.checks);
+                })
+                .catch(() => {});
+        }
+
+        function shareChecks(title, kind, lines) {
+            const updatedAt = Date.now();
+            setCheckStamp(title, kind, updatedAt);
+            pushChecks(title, kind, lines, updatedAt);
+        }
+
+        function applyRemoteChecks(checks) {
+            Object.keys(checks || {}).forEach(title => {
+                const row = checks[title] || {};
+                ['shopping', 'cooking'].forEach(kind => {
+                    const remote = row[kind];
+                    if (!remote || !Array.isArray(remote.lines)) return;
+                    const updatedAt = Number(remote.updatedAt) || 0;
+                    if (updatedAt < checkStamp(title, kind)) return;
+                    const key = kind === 'shopping' ? shoppingStorageKey(title) : cookingStorageKey(title);
+                    localStorage.setItem(key, JSON.stringify(remote.lines));
+                    setCheckStamp(title, kind, updatedAt);
+                });
+            });
+            applyChecksToDom(quickRecipeTitle);
+        }
+
+        function localCheckLists() {
+            const found = [];
+            for (let index = 0; index < localStorage.length; index += 1) {
+                const key = localStorage.key(index);
+                if (key && key.startsWith('recipe-shopping:')) {
+                    found.push({ kind: 'shopping', title: key.slice('recipe-shopping:'.length) });
+                } else if (key && key.startsWith('recipe-cooking:')) {
+                    found.push({ kind: 'cooking', title: key.slice('recipe-cooking:'.length) });
+                }
+            }
+            return found;
+        }
+
+        function seedLocalChecks(remoteChecks) {
+            localCheckLists().forEach(({ title, kind }) => {
+                const lines = [...(kind === 'shopping' ? boughtIngredients(title) : cookedSteps(title))];
+                if (!lines.length) return;
+                const remote = remoteChecks[title] && remoteChecks[title][kind];
+                const remoteAt = remote ? Number(remote.updatedAt) || 0 : 0;
+                const localAt = checkStamp(title, kind);
+                if (remoteAt > localAt) return;
+                if (localAt > remoteAt) {
+                    pushChecks(title, kind, lines, localAt);
+                    return;
+                }
+                if (!localAt) shareChecks(title, kind, lines);
+            });
+        }
+
+        function refreshSharedChecks() {
+            return postActivity({ action: 'listChecks' })
+                .then(remote => {
+                    if (!remote || !remote.checks) return;
+                    applyRemoteChecks(remote.checks);
+                    seedLocalChecks(remote.checks);
+                })
+                .catch(() => {});
+        }
+
+        function applyChecksToDom(title) {
+            if (!title || title !== quickRecipeTitle) return;
+            const bought = boughtIngredients(title);
+            document.querySelectorAll('#quick-recipe-content .ingredient-line').forEach(row => {
+                const on = bought.has(row.dataset.line || '');
+                row.classList.toggle('is-bought', on);
+                const check = row.querySelector('input');
+                if (check) check.checked = on;
+            });
+            const done = cookedSteps(title);
+            document.querySelectorAll('#quick-recipe-content .step-line').forEach(row => {
+                const on = done.has(row.dataset.line || '');
+                row.classList.toggle('is-done', on);
+                const check = row.querySelector('input');
+                if (check) check.checked = on;
+            });
+        }
+
         function saveBoughtIngredients(title, bought) {
-            localStorage.setItem(shoppingStorageKey(title), JSON.stringify([...bought]));
+            if (!title) return;
+            const lines = [...bought];
+            localStorage.setItem(shoppingStorageKey(title), JSON.stringify(lines));
+            shareChecks(title, 'shopping', lines);
         }
 
         function cookingStorageKey(title) {
@@ -814,7 +928,10 @@
         }
 
         function saveCookedSteps(title, done) {
-            localStorage.setItem(cookingStorageKey(title), JSON.stringify([...done]));
+            if (!title) return;
+            const lines = [...done];
+            localStorage.setItem(cookingStorageKey(title), JSON.stringify(lines));
+            shareChecks(title, 'cooking', lines);
         }
 
         function syncModeControls() {
@@ -824,8 +941,8 @@
             quickRecipeSection.classList.toggle('cooking', cookingMode.checked);
         }
 
-        function clearCheckedRows(selector, title, storageKey) {
-            localStorage.removeItem(storageKey(title));
+        function clearCheckedRows(selector, title, save) {
+            save(title, new Set());
             document.querySelectorAll(selector).forEach(row => {
                 row.classList.remove('is-bought', 'is-done');
                 const check = row.querySelector('input[type="checkbox"]');
@@ -1139,6 +1256,7 @@
                 const plainLine = stripMarks(line).trim();
                 const row = document.createElement('div');
                 row.className = 'ingredient-line';
+                row.dataset.line = plainLine;
                 if (bought.has(plainLine)) row.classList.add('is-bought');
                 const check = document.createElement('input');
                 check.type = 'checkbox';
@@ -1253,6 +1371,7 @@
                         }
                         const row = document.createElement('div');
                         row.className = 'step-line';
+                        row.dataset.line = plain;
                         if (indent) row.style.paddingLeft = (Math.ceil(indent / 2) * 1.25) + 'rem';
                         if (done.has(plain)) row.classList.add('is-done');
                         const check = document.createElement('input');
@@ -1305,10 +1424,10 @@
         shoppingMode.addEventListener('change', rememberModes);
         cookingMode.addEventListener('change', rememberModes);
         shoppingClear.addEventListener('click', () => {
-            clearCheckedRows('#quick-recipe-content .ingredient-line', quickRecipeTitle, shoppingStorageKey);
+            clearCheckedRows('#quick-recipe-content .ingredient-line', quickRecipeTitle, saveBoughtIngredients);
         });
         cookingClear.addEventListener('click', () => {
-            clearCheckedRows('#quick-recipe-content .step-line', quickRecipeTitle, cookingStorageKey);
+            clearCheckedRows('#quick-recipe-content .step-line', quickRecipeTitle, saveCookedSteps);
         });
 
         function quickRecipeHtml(text) {
@@ -1799,6 +1918,10 @@
             items.forEach((el, i) => el.classList.toggle('highlighted', i === idx));
         });
 
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible') refreshSharedChecks();
+        });
+
         document.addEventListener('click', function(e) {
             const combobox = document.querySelector('.recipe-combobox');
             if (!combobox.contains(e.target)) {
@@ -1816,6 +1939,7 @@
                 activity = loadLocalActivity();
                 renderMostUsed();
                 restoreView();
+                refreshSharedChecks();
                 if (recipeContent.classList.contains('hidden')) loading.textContent = 'Select a recipe above';
                 const snapshot = loadLocalActivity();
                 return postActivity({ action: 'sync', activity: snapshot }).then(remote => ({ remote, snapshot }));

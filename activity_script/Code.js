@@ -73,16 +73,91 @@ function record_(title, kind) {
   return counts;
 }
 
-function respond_(counts) {
+function respond_(payload) {
   return ContentService
-    .createTextOutput(JSON.stringify(counts))
+    .createTextOutput(JSON.stringify(payload))
     .setMimeType(ContentService.MimeType.JSON);
+}
+
+function checksSheet_() {
+  const spreadsheet = SpreadsheetApp.openById(SHEET_ID);
+  let checks = spreadsheet.getSheetByName('checks');
+  if (!checks) {
+    checks = spreadsheet.insertSheet('checks');
+    checks.appendRow(['title', 'shoppingLines', 'shoppingAt', 'cookingLines', 'cookingAt']);
+  }
+  return checks;
+}
+
+function parseLines_(value) {
+  if (!value) return [];
+  try {
+    const parsed = JSON.parse(String(value));
+    return Array.isArray(parsed) ? parsed.map(function (line) { return String(line); }) : [];
+  } catch (error) {
+    return [];
+  }
+}
+
+function readChecks_() {
+  const values = checksSheet_().getDataRange().getValues();
+  const checks = {};
+  for (let index = 1; index < values.length; index += 1) {
+    const title = String(values[index][0] || '').trim();
+    if (!title || title === 'title') continue;
+    checks[title] = {
+      shopping: { lines: parseLines_(values[index][1]), updatedAt: Number(values[index][2]) || 0 },
+      cooking: { lines: parseLines_(values[index][3]), updatedAt: Number(values[index][4]) || 0 }
+    };
+  }
+  return checks;
+}
+
+function writeChecks_(checks) {
+  const sheet = checksSheet_();
+  const rows = [['title', 'shoppingLines', 'shoppingAt', 'cookingLines', 'cookingAt']];
+  Object.keys(checks).sort(function (left, right) {
+    return left.toLowerCase().localeCompare(right.toLowerCase());
+  }).forEach(function (title) {
+    const row = checks[title] || {};
+    const shopping = row.shopping || { lines: [], updatedAt: 0 };
+    const cooking = row.cooking || { lines: [], updatedAt: 0 };
+    rows.push([
+      title,
+      JSON.stringify(shopping.lines || []),
+      Number(shopping.updatedAt) || 0,
+      JSON.stringify(cooking.lines || []),
+      Number(cooking.updatedAt) || 0
+    ]);
+  });
+  sheet.clear();
+  sheet.getRange(1, 1, rows.length, 5).setValues(rows);
+}
+
+function saveChecks_(body) {
+  const title = String(body.title || '').trim();
+  const kind = body.kind === 'cooking' ? 'cooking' : 'shopping';
+  const updatedAt = Number(body.updatedAt) || 0;
+  const lines = Array.isArray(body.lines) ? body.lines.map(function (line) { return String(line); }) : [];
+  const checks = readChecks_();
+  const row = checks[title] || {
+    shopping: { lines: [], updatedAt: 0 },
+    cooking: { lines: [], updatedAt: 0 }
+  };
+  if (updatedAt >= (row[kind].updatedAt || 0)) {
+    row[kind] = { lines: lines, updatedAt: updatedAt };
+    checks[title] = row;
+    writeChecks_(checks);
+  }
+  return checks;
 }
 
 function handle_(body) {
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
+    if (body.action === 'listChecks') return { checks: readChecks_() };
+    if (body.action === 'saveChecks' && body.title) return { checks: saveChecks_(body) };
     if (body.action === 'record' && body.title) return record_(String(body.title), body.kind || 'visit');
     if (body.action === 'sync') return merge_(body.activity || {});
     return readAll_();
