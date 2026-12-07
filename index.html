@@ -1230,7 +1230,80 @@
             parent.appendChild(row);
         }
 
+        function renderFrozenVegetableRecipe(text, title) {
+            const parsed = parseQuickSections(text);
+            quickRecipeModes.hidden = false;
+            syncModeControls();
+            quickRecipeContent.replaceChildren();
+            const bought = boughtIngredients(title);
+            const done = cookedSteps(title);
+            parsed.sections.forEach(section => {
+                if (!stripMarks([section.heading, ...section.lines].join('\n')).trim()) return;
+                const block = document.createElement('div');
+                block.className = 'instruction-block';
+                if (section.heading) {
+                    const heading = document.createElement('div');
+                    fillFormattedText(heading, section.heading);
+                    block.appendChild(heading);
+                }
+                section.lines.forEach(line => {
+                    const raw = stripMarks(line);
+                    const plain = raw.trim();
+                    if (!plain) return;
+                    if (!plain.startsWith('- ')) {
+                        const note = document.createElement('div');
+                        fillFormattedText(note, line);
+                        block.appendChild(note);
+                        return;
+                    }
+                    const indent = raw.length - raw.trimStart().length;
+                    const shoppingLine = indent > 0;
+                    const row = document.createElement('div');
+                    row.className = shoppingLine ? 'ingredient-line' : 'step-line';
+                    row.dataset.line = plain;
+                    if (indent) row.style.paddingLeft = (Math.ceil(indent / 2) * 1.25) + 'rem';
+                    const check = document.createElement('input');
+                    check.type = 'checkbox';
+                    if (shoppingLine) {
+                        row.classList.toggle('is-bought', bought.has(plain));
+                        check.className = 'ingredient-check';
+                        check.checked = bought.has(plain);
+                        check.setAttribute('aria-label', 'Got ' + plain.replace(/^- /, ''));
+                        check.addEventListener('change', () => {
+                            const next = boughtIngredients(title);
+                            if (check.checked) next.add(plain);
+                            else next.delete(plain);
+                            saveBoughtIngredients(title, next);
+                            row.classList.toggle('is-bought', check.checked);
+                        });
+                    } else {
+                        row.classList.toggle('is-done', done.has(plain));
+                        check.className = 'step-check';
+                        check.checked = done.has(plain);
+                        check.setAttribute('aria-label', 'Done ' + plain.replace(/^- /, ''));
+                        check.addEventListener('change', () => {
+                            const next = cookedSteps(title);
+                            if (check.checked) next.add(plain);
+                            else next.delete(plain);
+                            saveCookedSteps(title, next);
+                            row.classList.toggle('is-done', check.checked);
+                        });
+                    }
+                    const textWrap = document.createElement('div');
+                    textWrap.className = shoppingLine ? 'ingredient-text' : 'step-text';
+                    fillFormattedText(textWrap, plain);
+                    row.append(check, textWrap);
+                    block.appendChild(row);
+                });
+                quickRecipeContent.appendChild(block);
+            });
+        }
+
         function renderInteractiveQuickRecipe(text, title) {
+            if (title === 'Frozen Vegetables') {
+                renderFrozenVegetableRecipe(text, title);
+                return;
+            }
             const parsed = parseQuickSections(text);
             if (parsed.ingredientIndex < 0) {
                 quickRecipeModes.hidden = true;
