@@ -1062,7 +1062,7 @@
         }
 
         function yieldAmountPattern() {
-            return /\banother\s+tablespoon\b|\bpinches?\b|\b(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d+)?))(?:\s+(extra\s+large|large|medium|small))?\s+(tablespoons?|teaspoons?|tbsp|tsp|cloves?|pounds?|lbs?|cups?|eggs?)\b/gi;
+            return /\banother\s+tablespoon\b|\b(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d+)?))(?:\s+(extra\s+large|large|medium|small))?\s+(tablespoons?|teaspoons?|tbsp|tsp|cloves?|pounds?|lbs?|cups?|eggs?)\b/gi;
         }
 
         function parseAmountToken(token) {
@@ -1143,6 +1143,22 @@
 
         function yieldMatches(text) {
             const found = [];
+            const pinchPattern = /[Pp]inch(?:es)?/g;
+            let pinch;
+            while ((pinch = pinchPattern.exec(text)) !== null) {
+                const index = pinch.index;
+                const raw = pinch[0];
+                const before = index > 0 ? text[index - 1] : '';
+                const after = text[index + raw.length] || '';
+                if (/[A-Za-z0-9]/.test(before) || /[A-Za-z0-9]/.test(after)) continue;
+                found.push({
+                    index: index,
+                    raw: raw,
+                    base: 1,
+                    unit: 'pinch',
+                    unitText: raw
+                });
+            }
             const rangePattern = yieldRangePattern();
             let match;
             while ((match = rangePattern.exec(text)) !== null) {
