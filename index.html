@@ -4,11 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Recipe Manager</title>
+    <script>
+        try {
+            if (localStorage.getItem('recipe-theme') === 'dark') {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        } catch (error) {}
+    </script>
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+        }
+
+        :root {
+            color-scheme: light;
+        }
+
+        html[data-theme="dark"] {
+            color-scheme: dark;
         }
         
         body {
@@ -37,6 +52,31 @@
         .header h1 {
             font-size: 2.5em;
             margin-bottom: 10px;
+        }
+
+        .header-actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .header-action {
+            border: 1px solid rgba(255, 255, 255, 0.75);
+            background: rgba(255, 255, 255, 0.16);
+            color: white;
+            border-radius: 999px;
+            padding: 8px 16px;
+            font: inherit;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .header-action[aria-pressed="true"] {
+            background: white;
+            color: #4c4f9a;
         }
         
         .dropdown-container {
@@ -500,6 +540,88 @@
             color: #777;
             font-weight: 600;
         }
+
+        html[data-theme="dark"] body {
+            background: linear-gradient(135deg, #1a1b2e 0%, #2a2140 100%);
+            color: #e8eaef;
+        }
+
+        html[data-theme="dark"] .container {
+            background: #1c1f2a;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+        }
+
+        html[data-theme="dark"] .dropdown-container,
+        html[data-theme="dark"] .section {
+            background: #252836;
+            border-color: #3a3f52;
+        }
+
+        html[data-theme="dark"] .dropdown-container label,
+        html[data-theme="dark"] .shopping-toggle,
+        html[data-theme="dark"] .servings-row,
+        html[data-theme="dark"] .try-recently h2,
+        html[data-theme="dark"] .scaled-amount,
+        html[data-theme="dark"] .ingredient-group {
+            color: #e8eaef;
+        }
+
+        html[data-theme="dark"] .recipe-combobox-inner,
+        html[data-theme="dark"] .recipe-suggestions,
+        html[data-theme="dark"] .servings-row button,
+        html[data-theme="dark"] .servings-input {
+            background: #1c1f2a;
+            border-color: #4a5168;
+            color: #e8eaef;
+        }
+
+        html[data-theme="dark"] .recipe-combobox-input {
+            color: #e8eaef;
+        }
+
+        html[data-theme="dark"] .recipe-suggestion-item {
+            color: #e8eaef;
+            border-bottom-color: #3a3f52;
+        }
+
+        html[data-theme="dark"] .recipe-suggestion-item:hover,
+        html[data-theme="dark"] .recipe-suggestion-item.highlighted {
+            background: #32364a;
+        }
+
+        html[data-theme="dark"] .section p,
+        html[data-theme="dark"] .scaled-ingredients,
+        html[data-theme="dark"] .scaled-steps,
+        html[data-theme="dark"] #quick-recipe-content {
+            color: #d5d8e2;
+        }
+
+        html[data-theme="dark"] .try-recently {
+            border-top-color: #3a3f52;
+        }
+
+        html[data-theme="dark"] .try-recently-item {
+            border-bottom-color: #3a3f52;
+        }
+
+        html[data-theme="dark"] .try-recently-status,
+        html[data-theme="dark"] .most-used-count,
+        html[data-theme="dark"] .no-recipe {
+            color: #a7adbd;
+        }
+
+        html[data-theme="dark"] .try-recently-title,
+        html[data-theme="dark"] .amount-hint,
+        html[data-theme="dark"] .mode-clear,
+        html[data-theme="dark"] .section h3,
+        html[data-theme="dark"] .scaled-steps-label {
+            color: #a9b4ff;
+        }
+
+        html[data-theme="dark"] .ingredient-word.is-picked,
+        html[data-theme="dark"] #quick-recipe-content mark.ingredient-hit {
+            color: #1c1f2a;
+        }
     </style>
 </head>
 <body>
@@ -507,6 +629,10 @@
         <div class="header">
             <h1>🍳 Recipe Manager</h1>
             <p>Select a recipe to view details</p>
+            <div class="header-actions">
+                <button type="button" class="header-action" id="wake-lock" aria-pressed="false" title="Keeps the screen awake while this page is open">Keep screen on</button>
+                <button type="button" class="header-action" id="theme-toggle" aria-pressed="false">Dark mode</button>
+            </div>
         </div>
         
         <div class="dropdown-container" id="recipe-container">
@@ -603,8 +729,68 @@
         const pictureContent = document.getElementById('picture-content');
         const noteSection = document.getElementById('note-section');
         const noteContent = document.getElementById('note-content');
+        const themeToggle = document.getElementById('theme-toggle');
+        const wakeButton = document.getElementById('wake-lock');
         const mostUsed = document.getElementById('most-used');
         const mostUsedList = document.getElementById('most-used-list');
+
+        function applyTheme(theme) {
+            const dark = theme === 'dark';
+            document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+            themeToggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+            themeToggle.textContent = dark ? 'Light mode' : 'Dark mode';
+        }
+
+        themeToggle.addEventListener('click', () => {
+            const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            localStorage.setItem('recipe-theme', next);
+            applyTheme(next);
+        });
+        applyTheme(document.documentElement.getAttribute('data-theme') || 'light');
+
+        let wakeSentinel = null;
+
+        function updateWakeButton() {
+            const wanted = localStorage.getItem('recipe-wake-lock') === '1';
+            wakeButton.setAttribute('aria-pressed', wanted ? 'true' : 'false');
+            wakeButton.textContent = wanted ? 'Screen stays on' : 'Keep screen on';
+        }
+
+        async function requestWakeLock() {
+            if (!navigator.wakeLock) return false;
+            try {
+                wakeSentinel = await navigator.wakeLock.request('screen');
+                wakeSentinel.addEventListener('release', () => {
+                    wakeSentinel = null;
+                    updateWakeButton();
+                });
+                return true;
+            } catch (error) {
+                wakeSentinel = null;
+                return false;
+            }
+        }
+
+        async function setWakeLock(enabled) {
+            if (!enabled) {
+                localStorage.setItem('recipe-wake-lock', '0');
+                if (wakeSentinel) await wakeSentinel.release();
+            } else {
+                const ok = await requestWakeLock();
+                localStorage.setItem('recipe-wake-lock', ok ? '1' : '0');
+            }
+            updateWakeButton();
+        }
+
+        if (!navigator.wakeLock) wakeButton.hidden = true;
+        wakeButton.addEventListener('click', () => setWakeLock(!wakeSentinel));
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible' && localStorage.getItem('recipe-wake-lock') === '1' && !wakeSentinel) {
+                requestWakeLock().then(updateWakeButton);
+            }
+        });
+        if (localStorage.getItem('recipe-wake-lock') === '1') requestWakeLock().then(updateWakeButton);
+        updateWakeButton();
         const tryRecently = document.getElementById('try-recently');
         const tryRecentlyList = document.getElementById('try-recently-list');
         const tryRecentlyHeading = document.getElementById('try-recently-heading');
