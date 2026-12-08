@@ -1038,6 +1038,7 @@
         function chickenYieldSpec(title) {
             if (title === 'Sesame Chicken') return { base: 1, min: 0.5, step: 0.5, label: 'Chicken', unit: 'lb' };
             if (title === 'Honey Garlic Crispy Chicken') return { base: 0.5, min: 0.5, step: 0.5, label: 'Chicken', unit: 'lb' };
+            if (title === 'Frozen Vegetables') return { base: 1, min: 0.5, step: 0.5, label: 'Vegetables', unit: 'lb' };
             return null;
         }
 
@@ -1049,8 +1050,9 @@
 
         function canonicalUnit(unit) {
             const value = unit.toLowerCase();
-            if (value.startsWith('tablespoon')) return 'tablespoon';
-            if (value.startsWith('teaspoon')) return 'teaspoon';
+            if (value === 'tbsp' || value.startsWith('tablespoon')) return 'tablespoon';
+            if (value === 'tsp' || value.startsWith('teaspoon')) return 'teaspoon';
+            if (value.startsWith('pinch')) return 'pinch';
             if (value.startsWith('clove')) return 'clove';
             if (value === 'lb' || value === 'lbs') return 'lb';
             if (value.startsWith('pound')) return 'pound';
@@ -1060,11 +1062,26 @@
         }
 
         function yieldAmountPattern() {
-            return /\banother\s+tablespoon\b|\b(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d+)?))(?:\s+(extra\s+large|large|medium|small))?\s+(tablespoons?|teaspoons?|cloves?|pounds?|lbs?|cups?|eggs?)\b/gi;
+            return /\banother\s+tablespoon\b|\bpinches?\b|\b(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d+)?))(?:\s+(extra\s+large|large|medium|small))?\s+(tablespoons?|teaspoons?|tbsp|tsp|cloves?|pounds?|lbs?|cups?|eggs?)\b/gi;
+        }
+
+        function parseAmountToken(token) {
+            const mixed = String(token).match(/^(\d+)\s+(\d+)\/(\d+)$/);
+            if (mixed) return Number(mixed[1]) + Number(mixed[2]) / Number(mixed[3]);
+            const fraction = String(token).match(/^(\d+)\/(\d+)$/);
+            if (fraction) return Number(fraction[1]) / Number(fraction[2]);
+            return Number(token);
+        }
+
+        function yieldRangePattern() {
+            return /\b(\d+(?:\.\d+)?|\d+\/\d+)\s*([-–])\s*(\d+(?:\.\d+)?|\d+\/\d+)\s+(tablespoons?|teaspoons?|tbsp|tsp|cloves?|cups?)\b/gi;
         }
 
         function readYieldMatch(match) {
             const raw = match[0];
+            if (/^pinch/i.test(raw)) {
+                return { raw: raw, base: 1, unit: 'pinch', unitText: raw, qualifier: '', another: false };
+            }
             const another = /^another/i.test(raw);
             let base = 1;
             let unitText = 'tablespoon';
@@ -1084,17 +1101,26 @@
             };
         }
 
+        function yieldUnitLabel(amount, unit, qualifier, unitText) {
+            const plural = amount > 1.02;
+            if (unit === 'lb') return 'lb';
+            if (unit === 'pinch') return plural ? 'pinches' : 'pinch';
+            const source = unitText || unit;
+            let label;
+            if (/^tsp$/i.test(source)) label = plural ? 'teaspoons' : 'teaspoon';
+            else if (/^tbsp$/i.test(source)) label = plural ? 'tablespoons' : 'tablespoon';
+            else label = plural ? (/s$/i.test(source) ? source : source + 's') : source.replace(/s$/i, '');
+            return qualifier ? qualifier + ' ' + label : label;
+        }
+
         function formatYield(amount, unit, another, qualifier, unitText) {
             const shown = formatAmount(amount);
             const one = Math.abs(amount - 1) < 0.02;
-            const plural = amount > 1.02;
-            let label = unit;
-            if (unit === 'lb') label = 'lb';
-            else {
-                const source = unitText || unit;
-                label = plural ? (/s$/i.test(source) ? source : source + 's') : source.replace(/s$/i, '');
+            if (unit === 'pinch') {
+                if (one) return unitText;
+                return shown + ' ' + yieldUnitLabel(amount, unit, '', unitText);
             }
-            if (qualifier) label = qualifier + ' ' + label;
+            const label = yieldUnitLabel(amount, unit, qualifier, unitText);
             if (another && one) return 'another ' + label;
             if (another) return 'another ' + shown + ' ' + label;
             return shown + ' ' + label;
@@ -1109,11 +1135,52 @@
             return parts.join(' + ');
         }
 
+        function formatYieldRange(low, high, unit, unitText, raw) {
+            const joiner = raw.includes(' - ') ? ' - ' : (raw.includes('–') ? '–' : '-');
+            const label = yieldUnitLabel(Math.max(low, high), unit, '', unitText);
+            return formatAmount(low) + joiner + formatAmount(high) + ' ' + label;
+        }
+
+        function yieldMatches(text) {
+            const found = [];
+            const rangePattern = yieldRangePattern();
+            let match;
+            while ((match = rangePattern.exec(text)) !== null) {
+                found.push({
+                    index: match.index,
+                    raw: match[0],
+                    base: parseAmountToken(match[1]),
+                    baseHigh: parseAmountToken(match[3]),
+                    separator: match[2],
+                    unit: canonicalUnit(match[4]),
+                    unitText: match[4]
+                });
+            }
+            const singlePattern = yieldAmountPattern();
+            while ((match = singlePattern.exec(text)) !== null) {
+                const start = match.index;
+                const end = start + match[0].length;
+                const overlaps = found.some(item => start < item.index + item.raw.length && end > item.index);
+                if (overlaps) continue;
+                const parsed = readYieldMatch(match);
+                found.push({
+                    index: start,
+                    raw: parsed.raw,
+                    base: parsed.base,
+                    unit: parsed.unit,
+                    unitText: parsed.unitText,
+                    qualifier: parsed.qualifier,
+                    another: parsed.another
+                });
+            }
+            found.sort((left, right) => left.index - right.index);
+            return found;
+        }
+
         function wrapYieldAmounts(root) {
-            const pattern = yieldAmountPattern();
             const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
                 acceptNode(node) {
-                    if (!node.nodeValue || !/\d|another/i.test(node.nodeValue)) return NodeFilter.FILTER_REJECT;
+                    if (!node.nodeValue || !/\d|another|pinch/i.test(node.nodeValue)) return NodeFilter.FILTER_REJECT;
                     if (node.parentElement && node.parentElement.closest('.yield-amount, .amount-hint, .quick-recipe-yield')) {
                         return NodeFilter.FILTER_REJECT;
                     }
@@ -1124,40 +1191,40 @@
             while (walker.nextNode()) nodes.push(walker.currentNode);
             nodes.forEach(node => {
                 const text = node.nodeValue;
-                pattern.lastIndex = 0;
-                if (!pattern.test(text)) return;
-                pattern.lastIndex = 0;
+                const matches = yieldMatches(text);
+                if (!matches.length) return;
                 const fragment = document.createDocumentFragment();
                 let last = 0;
-                let match;
-                while ((match = pattern.exec(text)) !== null) {
-                    if (match.index > last) fragment.append(document.createTextNode(text.slice(last, match.index)));
+                matches.forEach(parsed => {
+                    if (parsed.index > last) fragment.append(document.createTextNode(text.slice(last, parsed.index)));
                     const span = document.createElement('span');
                     span.className = 'yield-amount';
-                    const parsed = readYieldMatch(match);
                     span.dataset.base = String(parsed.base);
                     span.dataset.unit = parsed.unit;
                     span.dataset.unitText = parsed.unitText;
+                    span.dataset.raw = parsed.raw;
+                    if (parsed.baseHigh) span.dataset.baseHigh = String(parsed.baseHigh);
                     if (parsed.qualifier) span.dataset.qualifier = parsed.qualifier;
                     if (parsed.another) span.dataset.another = '1';
                     span.textContent = parsed.raw;
                     fragment.append(span);
-                    last = match.index + parsed.raw.length;
-                    if (!parsed.raw) pattern.lastIndex += 1;
-                }
+                    last = parsed.index + parsed.raw.length;
+                });
                 if (last < text.length) fragment.append(document.createTextNode(text.slice(last)));
                 node.parentNode.replaceChild(fragment, node);
             });
         }
 
         function addGarlicHints(root) {
-            root.querySelectorAll('.ingredient-text').forEach(text => {
+            root.querySelectorAll('.ingredient-text, .quick-note').forEach(text => {
                 if (!/garlic/i.test(text.textContent)) return;
+                if (/\bteaspoons?\b|\btablespoons?\b|\btsp\b|\btbsp\b/i.test(text.textContent)) return;
                 const clove = [...text.querySelectorAll('.yield-amount')].find(span => span.dataset.unit === 'clove');
                 if (!clove || text.querySelector('.amount-hint')) return;
                 const hint = document.createElement('span');
                 hint.className = 'amount-hint';
                 hint.dataset.cloves = clove.dataset.base;
+                if (clove.dataset.baseHigh) hint.dataset.clovesHigh = clove.dataset.baseHigh;
                 hint.title = '3 medium cloves equal 1 tablespoon of minced garlic';
                 showGarlicHint(hint, 1);
                 text.appendChild(hint);
@@ -1165,11 +1232,41 @@
         }
 
         function showGarlicHint(hint, factor) {
-            hint.textContent = ' · about ' + garlicSpoons(Number(hint.dataset.cloves) * factor) + ' minced';
+            const low = Number(hint.dataset.cloves) * factor;
+            const high = hint.dataset.clovesHigh ? Number(hint.dataset.clovesHigh) * factor : 0;
+            const spelled = hint.dataset.spelled === '1';
+            hint.textContent = ' · about ' + garlicRangeText(low, high, spelled) + ' minced';
+        }
+
+        function garlicRangeText(low, high, spelled) {
+            if (!(high > low + 0.02)) return garlicSpoons(low, spelled);
+            const left = garlicSpoons(low, spelled);
+            const right = garlicSpoons(high, spelled);
+            const piece = /^(.*) (tsp|Tbsp|teaspoons?|tablespoons?)$/;
+            const leftMatch = left.match(piece);
+            const rightMatch = right.match(piece);
+            const sameUnit = leftMatch && rightMatch && leftMatch[2].replace(/s$/, '') === rightMatch[2].replace(/s$/, '');
+            if (sameUnit) {
+                const word = spelled
+                    ? (rightMatch[2].startsWith('table') ? 'tablespoons' : 'teaspoons')
+                    : rightMatch[2];
+                return leftMatch[1] + '–' + rightMatch[1] + ' ' + word;
+            }
+            return left + ' to ' + right;
         }
 
         function applyYieldScale(root, factor) {
             root.querySelectorAll('.yield-amount').forEach(span => {
+                if (span.dataset.baseHigh) {
+                    span.textContent = formatYieldRange(
+                        Number(span.dataset.base) * factor,
+                        Number(span.dataset.baseHigh) * factor,
+                        span.dataset.unit,
+                        span.dataset.unitText || '',
+                        span.dataset.raw || ''
+                    );
+                    return;
+                }
                 span.textContent = formatYield(
                     Number(span.dataset.base) * factor,
                     span.dataset.unit,
@@ -1193,18 +1290,19 @@
             const down = document.createElement('button');
             down.type = 'button';
             down.textContent = '−';
-            down.setAttribute('aria-label', 'Less chicken');
+            const thing = spec.label.toLowerCase();
+            down.setAttribute('aria-label', 'Less ' + thing);
             const input = document.createElement('input');
             input.type = 'number';
             input.min = String(spec.min);
             input.step = String(spec.step);
             input.value = String(chosen);
             input.className = 'servings-input';
-            input.setAttribute('aria-label', 'Pounds of chicken');
+            input.setAttribute('aria-label', 'Pounds of ' + thing);
             const up = document.createElement('button');
             up.type = 'button';
             up.textContent = '+';
-            up.setAttribute('aria-label', 'More chicken');
+            up.setAttribute('aria-label', 'More ' + thing);
             const unit = document.createElement('span');
             unit.textContent = spec.unit;
             row.append(label, down, input, up, unit);
@@ -1235,6 +1333,7 @@
             quickRecipeModes.hidden = false;
             syncModeControls();
             quickRecipeContent.replaceChildren();
+            attachYieldControl(quickRecipeContent, title);
             const bought = boughtIngredients(title);
             const done = cookedSteps(title);
             parsed.sections.forEach(section => {
@@ -1242,7 +1341,9 @@
                 const block = document.createElement('div');
                 block.className = 'instruction-block';
                 if (section.heading) {
+                    const headingPlain = stripMarks(section.heading).trim();
                     const heading = document.createElement('div');
+                    if (/^option\b/i.test(headingPlain)) heading.className = 'quick-note';
                     fillFormattedText(heading, section.heading);
                     block.appendChild(heading);
                 }
@@ -1252,6 +1353,7 @@
                     if (!plain) return;
                     if (!plain.startsWith('- ')) {
                         const note = document.createElement('div');
+                        note.className = 'quick-note';
                         fillFormattedText(note, line);
                         block.appendChild(note);
                         return;
@@ -1297,6 +1399,10 @@
                 });
                 quickRecipeContent.appendChild(block);
             });
+            wrapYieldAmounts(quickRecipeContent);
+            addGarlicHints(quickRecipeContent);
+            const spec = chickenYieldSpec(title);
+            if (spec) applyYieldScale(quickRecipeContent, yieldAmounts[title] / spec.base);
         }
 
         function renderInteractiveQuickRecipe(text, title) {
