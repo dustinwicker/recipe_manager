@@ -1225,6 +1225,9 @@
             if (title === 'Sesame Chicken') return { base: 1, min: 0.5, step: 0.5, label: 'Chicken', unit: 'lb' };
             if (title === 'Honey Garlic Crispy Chicken') return { base: 0.5, min: 0.5, step: 0.5, label: 'Chicken', unit: 'lb' };
             if (title === 'Frozen Vegetables') return { base: 1, min: 0.5, step: 0.5, label: 'Vegetables', unit: 'lb' };
+            if (title === 'Vegan Breakfast Sandwiches' || title === 'Breakfast Sandwiches (Vegan)') {
+                return { base: 6, min: 6, step: 6, label: 'Sandwiches', unit: '' };
+            }
             return null;
         }
 
@@ -1248,7 +1251,7 @@
         }
 
         function yieldAmountPattern() {
-            return /\banother\s+tablespoon\b|\b(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d+)?))(?:\s+(extra\s+large|large|medium|small))?\s+(tablespoons?|teaspoons?|tbsp|tsp|cloves?|pounds?|lbs?|cups?|eggs?)\b/gi;
+            return /\banother\s+tablespoon\b|\b(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d+)?))(?:\s+(extra\s+large|large|medium|small))?\s+(tablespoons?|teaspoons?|tbsp|tsp|cloves?|pounds?|lbs?|cups?|eggs?|packs?|oz)\b/gi;
         }
 
         function parseAmountToken(token) {
@@ -1290,6 +1293,8 @@
         function yieldUnitLabel(amount, unit, qualifier, unitText) {
             const plural = amount > 1.02;
             if (unit === 'lb') return 'lb';
+            if (unit === 'oz') return 'oz';
+            if (unit === 'count') return unitText || '';
             if (unit === 'pinch') return plural ? 'pinches' : 'pinch';
             const source = unitText || unit;
             let label;
@@ -1377,6 +1382,43 @@
             }
             found.sort((left, right) => left.index - right.index);
             return found;
+        }
+
+        function wrapSandwichBatchCounts(root) {
+            const pattern = /\b6\s+(?:breakfast\s+sandwiches|even\s+squares|frozen\s+Beyond\s+Sausage\s+patties|Dave's\s+Killer\s+Bread\s+English\s+muffins|squares)\b/g;
+            const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+                acceptNode(node) {
+                    if (!node.nodeValue || !/\b6\b/.test(node.nodeValue)) return NodeFilter.FILTER_REJECT;
+                    if (node.parentElement && node.parentElement.closest('.yield-amount, .amount-hint, .quick-recipe-yield')) {
+                        return NodeFilter.FILTER_REJECT;
+                    }
+                    return NodeFilter.FILTER_ACCEPT;
+                }
+            });
+            const nodes = [];
+            while (walker.nextNode()) nodes.push(walker.currentNode);
+            nodes.forEach(node => {
+                const text = node.nodeValue;
+                pattern.lastIndex = 0;
+                if (!pattern.test(text)) return;
+                pattern.lastIndex = 0;
+                const fragment = document.createDocumentFragment();
+                let last = 0;
+                let match;
+                while ((match = pattern.exec(text)) !== null) {
+                    if (match.index > last) fragment.append(document.createTextNode(text.slice(last, match.index)));
+                    const span = document.createElement('span');
+                    span.className = 'yield-amount';
+                    span.dataset.base = '6';
+                    span.dataset.unit = 'count';
+                    span.dataset.unitText = match[0].replace(/^6\s+/, '');
+                    span.textContent = match[0];
+                    fragment.append(span);
+                    last = match.index + match[0].length;
+                }
+                if (last < text.length) fragment.append(document.createTextNode(text.slice(last)));
+                node.parentNode.replaceChild(fragment, node);
+            });
         }
 
         function wrapYieldAmounts(root) {
@@ -1493,21 +1535,22 @@
             down.type = 'button';
             down.textContent = '−';
             const thing = spec.label.toLowerCase();
-            down.setAttribute('aria-label', 'Less ' + thing);
+            down.setAttribute('aria-label', (spec.unit === 'lb' ? 'Less ' : 'Fewer ') + thing);
             const input = document.createElement('input');
             input.type = 'number';
             input.min = String(spec.min);
             input.step = String(spec.step);
             input.value = String(chosen);
             input.className = 'servings-input';
-            input.setAttribute('aria-label', 'Pounds of ' + thing);
+            input.setAttribute('aria-label', (spec.unit === 'lb' ? 'Pounds of ' : 'Number of ') + thing);
             const up = document.createElement('button');
             up.type = 'button';
             up.textContent = '+';
             up.setAttribute('aria-label', 'More ' + thing);
             const unit = document.createElement('span');
             unit.textContent = spec.unit;
-            row.append(label, down, input, up, unit);
+            row.append(label, down, input, up);
+            if (spec.unit) row.append(unit);
 
             function remember(next) {
                 const value = Math.max(spec.min, next);
@@ -1778,9 +1821,11 @@
             if (activeIngredientPhrase) markMatches(instructions, activeIngredientPhrase);
             quickRecipeContent.appendChild(instructions);
             addGarlicHints(quickRecipeContent);
-            if (chickenYieldSpec(title)) {
+            const yieldSpec = chickenYieldSpec(title);
+            if (yieldSpec) {
                 wrapYieldAmounts(quickRecipeContent);
-                applyYieldScale(quickRecipeContent, yieldAmounts[title] / chickenYieldSpec(title).base);
+                if (yieldSpec.label === 'Sandwiches') wrapSandwichBatchCounts(quickRecipeContent);
+                applyYieldScale(quickRecipeContent, yieldAmounts[title] / yieldSpec.base);
             }
         }
 
