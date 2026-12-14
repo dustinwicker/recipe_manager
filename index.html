@@ -1228,6 +1228,7 @@
             if (title === 'Vegan Breakfast Sandwiches' || title === 'Breakfast Sandwiches (Vegan)') {
                 return { base: 6, min: 6, step: 6, label: 'Sandwiches', unit: '' };
             }
+            if (title === 'Eggs') return { base: 10, min: 1, step: 1, label: 'Eggs', unit: '' };
             return null;
         }
 
@@ -1262,8 +1263,19 @@
             return Number(token);
         }
 
+        function normalizeFractions(text) {
+            return String(text || '')
+                .replace(/½/g, '1/2')
+                .replace(/¼/g, '1/4')
+                .replace(/¾/g, '3/4')
+                .replace(/⅓/g, '1/3')
+                .replace(/⅔/g, '2/3')
+                .replace(/⅛/g, '1/8');
+        }
+
         function yieldRangePattern() {
-            return /\b(\d+(?:\.\d+)?|\d+\/\d+)\s*([-–])\s*(\d+(?:\.\d+)?|\d+\/\d+)\s+(tablespoons?|teaspoons?|tbsp|tsp|cloves?|cups?)\b/gi;
+            const amount = '(?:\\d+\\s+\\d+\\/\\d+|\\d+\\/\\d+|\\d+(?:\\.\\d+)?)';
+            return new RegExp('\\b(' + amount + ')\\s*((?:to|[-–]))\\s*(' + amount + ')\\s+(tablespoons?|teaspoons?|tbsp|tsp|cloves?|cups?|eggs?)\\b', 'gi');
         }
 
         function readYieldMatch(match) {
@@ -1327,7 +1339,7 @@
         }
 
         function formatYieldRange(low, high, unit, unitText, raw) {
-            const joiner = raw.includes(' - ') ? ' - ' : (raw.includes('–') ? '–' : '-');
+            const joiner = raw.includes(' to ') ? ' to ' : (raw.includes(' - ') ? ' - ' : (raw.includes('–') ? '–' : '-'));
             const label = yieldUnitLabel(Math.max(low, high), unit, '', unitText);
             return formatAmount(low) + joiner + formatAmount(high) + ' ' + label;
         }
@@ -1424,7 +1436,7 @@
         function wrapYieldAmounts(root) {
             const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
                 acceptNode(node) {
-                    if (!node.nodeValue || !/\d|another|pinch/i.test(node.nodeValue)) return NodeFilter.FILTER_REJECT;
+                    if (!node.nodeValue || !/\d|another|pinch|[¼½¾⅓⅔⅛]/i.test(node.nodeValue)) return NodeFilter.FILTER_REJECT;
                     if (node.parentElement && node.parentElement.closest('.yield-amount, .amount-hint, .quick-recipe-yield')) {
                         return NodeFilter.FILTER_REJECT;
                     }
@@ -1434,7 +1446,8 @@
             const nodes = [];
             while (walker.nextNode()) nodes.push(walker.currentNode);
             nodes.forEach(node => {
-                const text = node.nodeValue;
+                const text = normalizeFractions(node.nodeValue);
+                if (text !== node.nodeValue) node.nodeValue = text;
                 const matches = yieldMatches(text);
                 if (!matches.length) return;
                 const fragment = document.createDocumentFragment();
@@ -1698,28 +1711,27 @@
                 textWrap.className = 'ingredient-text';
                 textWrap.append('- ');
                 const words = [];
-                const body = plainLine.replace(/^- /, '');
-                const amountPattern = yieldAmountPattern();
+                const body = normalizeFractions(plainLine.replace(/^- /, ''));
                 const pieces = [];
                 let lastIndex = 0;
-                let amountMatch;
-                while ((amountMatch = amountPattern.exec(body)) !== null) {
-                    if (amountMatch.index > lastIndex) pieces.push(body.slice(lastIndex, amountMatch.index));
-                    pieces.push(amountMatch);
-                    lastIndex = amountMatch.index + amountMatch[0].length;
-                }
+                yieldMatches(body).forEach(parsed => {
+                    if (parsed.index > lastIndex) pieces.push(body.slice(lastIndex, parsed.index));
+                    pieces.push(parsed);
+                    lastIndex = parsed.index + parsed.raw.length;
+                });
                 if (lastIndex < body.length) pieces.push(body.slice(lastIndex));
                 pieces.forEach(piece => {
                     if (typeof piece !== 'string') {
                         const span = document.createElement('span');
                         span.className = 'yield-amount';
-                        const parsed = readYieldMatch(piece);
-                        span.dataset.base = String(parsed.base);
-                        span.dataset.unit = parsed.unit;
-                        span.dataset.unitText = parsed.unitText;
-                        if (parsed.qualifier) span.dataset.qualifier = parsed.qualifier;
-                        if (parsed.another) span.dataset.another = '1';
-                        span.textContent = parsed.raw;
+                        span.dataset.base = String(piece.base);
+                        span.dataset.unit = piece.unit;
+                        span.dataset.unitText = piece.unitText;
+                        span.dataset.raw = piece.raw;
+                        if (piece.baseHigh) span.dataset.baseHigh = String(piece.baseHigh);
+                        if (piece.qualifier) span.dataset.qualifier = piece.qualifier;
+                        if (piece.another) span.dataset.another = '1';
+                        span.textContent = piece.raw;
                         textWrap.append(span);
                         return;
                     }
