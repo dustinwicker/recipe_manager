@@ -1225,6 +1225,7 @@
             if (title === 'Sesame Chicken') return { base: 1, min: 0.5, step: 0.5, label: 'Chicken', unit: 'lb' };
             if (title === 'Honey Garlic Crispy Chicken') return { base: 0.5, min: 0.5, step: 0.5, label: 'Chicken', unit: 'lb' };
             if (title === 'Frozen Vegetables') return { base: 1, min: 0.5, step: 0.5, label: 'Vegetables', unit: 'lb' };
+            if (title === 'Frozen Vegetables Soup') return { base: 1, min: 0.5, step: 0.5, label: 'Vegetables', unit: 'lb' };
             if (title === 'Vegan Breakfast Sandwiches' || title === 'Breakfast Sandwiches (Vegan)') {
                 return { base: 6, min: 6, step: 6, label: 'Sandwiches', unit: '' };
             }
@@ -1252,7 +1253,7 @@
         }
 
         function yieldAmountPattern() {
-            return /\banother\s+tablespoon\b|\b(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d+)?))(?:\s+(extra\s+large|large|medium|small))?\s+(tablespoons?|teaspoons?|tbsp|tsp|cloves?|pounds?|lbs?|cups?|eggs?|packs?|oz)\b/gi;
+            return /\banother\s+tablespoon\b|\b(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d+)?))(?:\s+(extra\s+large|large|medium|small))?\s+(tablespoons?|teaspoons?|tbsp|tsp|cloves?|pounds?|lbs?|cups?|eggs?|packs?|oz|onions?)\b/gi;
         }
 
         function parseAmountToken(token) {
