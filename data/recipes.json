@@ -170,7 +170,7 @@
       }
     ],
     "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients[[/u]]\n- 1 can Sweetened Condensed Milk\n- 1 1/2 cups Cold Water\n- 1 package Instant Vanilla Pudding\n- 3 cups Heavy Cream\n- 1 box Nilla Wafers\n- 5 ripe Bananas, sliced\n\n[[u]]Instructions[[/u]]\n- Whisk the milk, water, and pudding until smooth\n- Chill until firm, 1–2 hours\n- Whip the cream to stiff peaks and fold in the pudding\n- Layer pudding, wafers, and bananas, ending with pudding\n- Chill, then garnish with a few wafers",
+    "quick_recipe": "[[u]]Ingredients[[/u]]\n- 1 can Sweetened Condensed Milk\n- 1 1/2 cups Cold Water\n- 1 package Instant Vanilla Pudding\n- 3 cups Heavy Cream\n- 1 box Nilla Wafers\n- 5 ripe Bananas, sliced\n\n[[u]]Instructions[[/u]]\n- Whisk the milk, water, and pudding until smooth.\n- Chill until firm, 1–2 hours.\n- Whip the cream to stiff peaks:\n  - Blend on low for 10 - 20 seconds 1 time.\n  - 2-4 blend intervals for 5-10 seconds on medium or high.\n- Layer pudding, wafers, and bananas, ending with pudding\n- Chill, then garnish with a few wafers",
     "has_quick_recipe": true,
     "note": null
   },
@@ -2882,6 +2882,25 @@
     "note": null
   },
   {
+    "title": "Pierogi",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.spendwithpennies.com/homemade-pierogi/#wprm-recipe-container-226339"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1spHzo2cBfbsWx6u7ONyRr2gY5dv4oH-WIft0WpaP0lk/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n- 6 cups All-Purpose Flour\n- 2 large Eggs, beaten\n- 6 tablespoons Olive oil\n- 2 teaspoons Salt\n- 2 cups Cold Water, divided\n- 3 ¾ pounds Baking (or Russet) Potatoes\n- 1 medium White Onion, finely diced\n- ⅓ cup Salted Butter, softened and divided\n- 4 ½ cups Shredded Cheddar Cheese\n- Salt, to taste\n- White Pepper, to taste, OR Black Pepper, very fine\n- 1 Onion, thinly sliced\n- 3 tablespoons salted butter, or as needed, for frying\n- Sour Cream (optional, for serving)\n\n[[u]]Instructions:[[/u]]\n- [[u]]Dough:[[/u]]\n  - In a large bowl add:\n    - Flour\n    - Eggs\n    - Oil\n    - Salt\n    - 1 ½ cups of water.\n  - Mix well to form a dough, adding more water if needed.\n  - Knead the dough on a flat surface for about 4 to 5 minutes or until it becomes smooth and pliable.\n  - Cover the dough with plastic wrap and let it rest at room temperature for at least 30 minutes - 1 hour.\n- [[u]]Filling:[[/u]]\n  - Peel the potatoes and cut them into 2-inch cubes.\n  - Place them in a large pot of salted water and bring to a boil.\n  - Cook the potatoes for 15 minutes or until fork tender.\n  - While the potatoes are cooking, in a medium skillet over medium-low heat, cook the onions in 2 tablespoons butter until tender without browning.\n  - Once the potatoes are cooked:\n    - Place them in a large bowl and mash them.\n    - Add:\n      - Onions\n      - Cheese\n      - Remaining butter.\n    - Continue mashing until the potatoes become very smooth.\n    - Note: Taste filling and season with salt and pepper to taste.\n- [[u]]Assembly:[[/u]]\n  - Using half of the dough, roll it out ⅛\" thick.\n  - Cut out circles of dough using a 3\" cookie or biscuit cutter.\n  - Note: A second option for the dough is to pinch off a piece and roll it into a circle about 3 inches in diameter and ⅛ inch thick (I weigh all of my dough and divide it into 65 equal pieces).\n  - Scoop 1 ½ tablespoons of filling and roll into a ball, place on the pierogi dough. Fold the dough over to form a semi-circle and pinch the edges closed. Place on a baking sheet. Repeat.\n    - Note: Ensure the part pinched together is pinched quite thin, so the dough isn’t too thick. Pinch the edge so it is about the same thickness as the dough. You can trim the excess with kitchen scissors if desired.\n  - Note: The pierogi can either be cooked or frozen at this point.\n- [[u]]Cook:[[/u]]\n  - Heat 3 tablespoons butter in a large skillet.\n  - Add diced onions and cook on medium-low heat until tender.\n  - Remove onions from the pan and set aside for serving.\n  - Bring a large pot of salted water to a boil.\n  - Gently add pierogies and cook until they float, about 2 to 4 minutes.\n  - Remove with a slotted spoon.\n  - Transfer pierogies to the hot skillet (adding more butter if needed) and cook until browned on each side, about 5 minutes.\n- Serve warm with onions and sour cream.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
     "title": "Pinto Beans",
     "external_links": [
       {
@@ -2986,7 +3005,7 @@
       }
     ],
     "picture_links": [],
-    "quick_recipe": "- 2 flour tortillas\n- 1 cup shredded cheese\n- cooked chicken, beans, or vegetables\n- oil or butter\n\n- Heat a skillet over medium\n- Fill one tortilla with cheese and the filling. Top with the second tortilla\n- Cook about 2–3 minutes a side, until the cheese melts and the outside is browned\n- Cut into wedges",
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n- 2 Flour Tortillas\n- 1 cup Shredded Cheese\n- Cooked Chicken, Beans, or Vegetables\n- Oil or Butter\n\n[[u]]Instructions:[[/u]]\n- Heat a skillet over medium heat.\n- Fill one tortilla with cheese and the filling.\n- Top with the second tortilla.\n- Cook about 2–3 minutes a side, until the cheese melts and the outside is browned\n- Cut into wedges.",
     "has_quick_recipe": true,
     "note": null
   },
@@ -3364,7 +3383,45 @@
       }
     ],
     "picture_links": [],
-    "quick_recipe": "- 1 tablespoon olive oil\n- 1/2 cup minced carrots\n- 1 cup chopped onion\n- 1/2 cup chopped celery\n- 2 cloves garlic, minced\n- 1 1/4 pounds ground beef\n- 1/2 cup ketchup\n- 2 cups tomato sauce\n- 1 tablespoon Worcestershire sauce\n- 1 tablespoon red wine vinegar\n- 1 1/2 tablespoons brown sugar\n- pinch cloves, 1/2 teaspoon thyme, pinch cayenne, salt and pepper\n- 4 hamburger buns\n\n- Cook the carrots in the oil 5 minutes. Add the onion and celery for 5 minutes more, then the garlic for 30 seconds\n- Brown the beef. Leave about 1 tablespoon of fat\n- Stir in the ketchup, tomato sauce, Worcestershire, vinegar, brown sugar, and spices\n- Simmer on medium-low for 10 minutes\n- Serve on the buns",
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n- 1 tablespoon Olive Oil\n- 1/2 cup minced Carrots\n- 1 cup chopped Onion\n- 1/2 cup chopped Celery\n- 2 cloves Garlic, minced\n- 1 1/4 pounds Ground Beef\n- 1/2 cup Ketchup\n- 2 cups Tomato Sauce\n- 1 tablespoon Worcestershire Sauce\n- 1 tablespoon Red Wine Vinegar\n- 1 1/2 tablespoons Brown Sugar\n- Pinch of Cloves\n- 1/2 teaspoon Thyme\n- Pinch of cayenne\n- Salt\n- Pepper\n- 4 hamburger buns\n\n[[u]]Instructions:[[/u]]\n- Cook the carrots in the oil for 5 minutes.\n- Add the onion and celery for 5 minutes more.\n- Add garlic for 30 seconds.\n- Brown the beef. Leave about 1 tablespoon of fat when draining.\n- Stir in the:\n  - Ketchup\n  - Tomato sauce\n  - Worcestershire Sauce\n  - Red Wine Vinegar\n  - Brown Sugar\n  - Spices\n- Simmer on medium-low for 10 minutes.\n- Serve on the buns.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Smashed Potatoes",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.recipetineats.com/crispy-smashed-potatoes/#recipe"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1KszlPTIaQ0AwJ5eh5j8iwhHY7w3GnkvZ6xt0n05EZ68/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n- 700g / 1.4 lb small potatoes (12 - 14) OR  1 - 1.2kg / 2 - 2.4lb medium potatoes (6 - 8)\n- 1 tablespoon Salt (for boiling)\n- 30g / 2 tablespoon Unsalted Butter, melted\n- 1 tablespoon Olive Oil\n- 3/4 teaspoon Salt (for sprinkling)\n- 1/4 teaspoon Black Pepper\n- Parsley, finely chopped (optional garnish)\n\n[[u]]Instructions:[[/u]]\n- Bring a pot of water to the boil.\n- Add 1 tbsp salt.\n  - Option: Add a generous amount of dried or fresh herbs into the pot of boiling water so the potatoes get infused with herb flavour.\n  - Note: Discard herbs and proceed with recipe.\n- Cook potatoes until soft.\n  - Small ones should take around 20 to 25 minutes.\n  - Medium ones might take 30 minutes\n  - It's okay if the skin splits. Alternatively, steam them.\n- Preheat oven to 390°F.\n- Drain the potatoes and let them dry in colander for 5 minutes.\n- Place potatoes on tray and use a large fork or potato masher to squish them, keeping them in one piece.\n  - Thin = crisper.\n  - Thicker = fluffier insides.\n  - More nubbly surface = better crunch!\n- Leave them on the tray to steam dry for 5 minutes or so (makes them crispier)\n- Drizzle with butter then olive oil.\n- Sprinkle with salt and pepper.\n- Bake for 45 minutes (small potatoes) to 55 minutes (medium) or until deep golden and crispy.\n  - Note: Do not flip.\n- Serve hot, sprinkled with parsley if desired.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Smashed Potatoes with Bacon",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.spoonforkbacon.com/smashed-potatoes/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1RVu0OAvTBYMLRtrIe1yfImWmpMD3T8hBfuu1cW8t2pg/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n- 2 pounds Baby Gold Potatoes\n- 4 tablespoons Unsalted Butter\n- 2 minced Garlic Cloves\n- 6 ounces Shredded Cheddar Cheese\n- 4 strips cooked Bacon, chopped\n- 2 tablespoons thinly sliced Chives\n- Salt, to taste\n- Pepper, to taste\n\n[[u]]Instructions:[[/u]]\n- Place potatoes into a large pot and fill with water until potatoes are completely submerged.\n- Season with 2 tablespoons salt.\n- Place pot over high heat and boil potatoes until barely fork tender, about 12-15 minutes (once water begins to boil).\n- Drain potatoes into a colander and set aside.\n- Preheat oven to 400˚F.\n- In a small saucepan, melt butter over medium heat.\n- Add garlic and gently fry for 30 seconds. Remove from heat.\n- Brush bottom of sheet pan with garlic butter.\n- Add potatoes to sheet pan in a single layer\n- Gently ‘smash’ each one until flat.\n- Brush tops of potatoes with remaining garlic butter.\n- Transfer baking sheet to oven and roast for 15 minutes.\n- Remove sheet pan from oven and:\n  - Flip each potato.\n  - Top each potato with a small amount of shredded cheese and chopped bacon.\n- Place sheet pan back into oven until cheese melts, 5 to 6 minutes.\n- Top each potato with sliced chives and lightly season with salt and pepper.\n- Serve.",
     "has_quick_recipe": true,
     "note": null
   },
@@ -3748,7 +3805,7 @@
       }
     ],
     "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n- 1 pack Dave's Killer Bread Organic Killer Classic English Muffins\n- 1 pack Beyond Meat Beyond Breakfast Sausage Original Plant-Based Breakfast Patties\n- 16 oz JUST Egg Plant Based Egg\n- 1 pack Violife Just Like Smoked Gouda Round Slices\n\n[[u]]Instructions:[[/u]]\n- Preheat your oven to 375°F (190°C).\n- Line your baking pan with parchment paper or aluminum foil, and grease it well with oil (essential so the JUST Egg doesn't stick).\n- [[u]]Tip for the egg[[/u]]:\n  - If your baking pan is large and flat, the liquid JUST Egg will spread thin. Fold up a foil barrier/divider in the middle of the pan so the egg pours onto just one half of the pan and bakes thick enough to cut into 6 squares. To do this:\n    - Make the wall with foil: Tear off a piece of aluminum foil, fold it into a thick strip, and crease it into an L-shape or tent across the middle of your pan. Foil holds its shape and blocks the liquid.\n    - Lay a sheet of parchment paper over the pan and press it down into the corner against your foil wall.\n    - Rub oil on it so the JUST Egg peels off cleanly after baking.\n\n- Pour the shaken 16 oz bottle of JUST Egg into your greased, contained section of the baking pan.\n- Season with salt and pepper.\n- Arrange the 6 frozen Beyond Sausage patties on the other section of the pan.\n- Bake for 15–18 minutes, flipping the sausage patties halfway through at the 8-minute mark, until the egg is completely set and the sausage is browned and hot.\n- Pull the pan out, place 1 slice of Violife Smoked Gouda on top of each hot sausage patty, and let residual heat melt it for 1–2 minutes (or return to the oven for 1 minute).\n- Slice the baked JUST Egg sheet into 6 even squares.\n- Toast the 6 Dave's Killer Bread English muffins in a toaster, or place them split-side up on the baking pan under the broiler for 1–2 minutes (watch closely so they don't burn).\n- Stack 1 square of JUST Egg and 1 cheesy Beyond Sausage patty onto each toasted English muffin.",
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n- 1 pack Dave's Killer Bread Organic Killer Classic English Muffins\n- 1 pack Beyond Meat Beyond Breakfast Sausage Original Plant-Based Breakfast Patties\n- 16 oz JUST Egg Plant Based Egg OR 2 JUST Egg Frozen Folded Patties\n- 1 pack Violife Just Like Smoked Gouda Round Slices\n\n[[u]]Instructions:[[/u]]\n[[u]]Option 1: Using the JUST Egg Plant Based Egg:[[/u]]\n- Line your baking pan with parchment paper or aluminum foil.\n- Grease the pan well with oil.\n- Pour the shaken 16 oz bottle of JUST Egg onto the parchment paper.\n- Season with salt and pepper.\n- Preheat oven to 375°F (190°C).\n- Arrange the 6 frozen Beyond Sausage patties on the pan.\n- Bake for 15–18 minutes, flipping the sausage patties halfway through at the 8-minute mark, until the egg is completely set and the sausage is browned and hot.\n- Pull the pan out, place 1 slice of Violife Smoked Gouda on top of each sausage patty, and let residual heat melt it for 1–2 minutes (or return to the oven for 1 minute).\n- Slice the baked JUST Egg sheet into 6 even squares.\n- Slice open the english muffins.\n- Assemble the sandwiches: Stack 1 square of JUST Egg and 1 cheesy Beyond Sausage patty onto each toasted English muffin.\n- Optional crispiness: Lightly brush or spray the tops of the English muffins with a tiny bit of oil or vegan butter if you want extra golden-brown toasting.\n- Put the sandwiches in the oven for 5 - 8 minutes to warm everything through.\n\n[[u]]Option 2: Using the JUST Egg Frozen Folded Patties:[[/u]]\n- Line your baking pan with parchment paper or aluminum foil.\n- Grease the pan well with oil.\n- Preheat oven to 375°F (190°C).\n- Arrange the 6 frozen Beyond Sausage patties on the pan.\n- Bake for 15–18 minutes, flipping the sausage patties halfway through at the 8-minute mark.\n- Microwave the JUST Egg Frozen Folded Patties based on instructions printed on box.\n- Slice open the english muffins.\n- Assemble the sandwiches: Place 1 slice of Violife Smoked Gouda, 1 JUST Egg Patty, 1 Beyond Sausage Patty onto each English muffin.\n- Optional crispiness: Lightly brush or spray the tops of the English muffins with a tiny bit of oil or vegan butter if you want extra golden-brown toasting.\n- Put the sandwiches in the oven for 5 - 8 minutes to warm everything through.",
     "has_quick_recipe": true,
     "note": null
   },
