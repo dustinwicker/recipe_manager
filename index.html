@@ -1231,6 +1231,7 @@
                 return { base: 6, min: 6, step: 6, label: 'Sandwiches', unit: '' };
             }
             if (title === 'Eggs') return { base: 10, min: 1, step: 1, label: 'Eggs', unit: '' };
+            if (title === 'Sweet Potato Fries') return { base: 4, min: 4, step: 4, high: 6, label: 'Servings', unit: '' };
             return null;
         }
 
@@ -1540,7 +1541,11 @@
         function attachYieldControl(parent, title) {
             const spec = chickenYieldSpec(title);
             if (!spec) return;
-            const chosen = savedYield(title, spec.base);
+            let chosen = savedYield(title, spec.base);
+            if (spec.high) {
+                const steps = Math.round((chosen - spec.min) / spec.step);
+                chosen = spec.min + Math.max(0, steps) * spec.step;
+            }
             yieldAmounts[title] = chosen;
             const row = document.createElement('div');
             row.className = 'servings-row quick-recipe-yield';
@@ -1562,18 +1567,32 @@
             up.type = 'button';
             up.textContent = '+';
             up.setAttribute('aria-label', 'More ' + thing);
+            const highLabel = spec.high ? document.createElement('span') : null;
             const unit = document.createElement('span');
             unit.textContent = spec.unit;
-            row.append(label, down, input, up);
+            row.append(label, down, input);
+            if (highLabel) row.append(highLabel);
+            row.append(up);
             if (spec.unit) row.append(unit);
 
+            function showRange(value) {
+                if (!highLabel) return;
+                highLabel.textContent = '– ' + formatAmount(value * spec.high / spec.base);
+            }
+
             function remember(next) {
-                const value = Math.max(spec.min, next);
+                let value = Math.max(spec.min, next);
+                if (spec.high) {
+                    const steps = Math.round((value - spec.min) / spec.step);
+                    value = spec.min + Math.max(0, steps) * spec.step;
+                }
                 yieldAmounts[title] = value;
                 input.value = String(value);
                 localStorage.setItem('recipe-yield:' + title, String(value));
+                showRange(value);
                 applyYieldScale(quickRecipeContent, value / spec.base);
             }
+            showRange(chosen);
 
             down.addEventListener('click', () => {
                 remember(Math.round(((parseFloat(input.value) || spec.base) - spec.step) * 1000) / 1000);
