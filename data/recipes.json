@@ -3635,6 +3635,25 @@
     "note": null
   },
   {
+    "title": "Sweet Potato Fries",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://cooking.nytimes.com/recipes/1014647-sweet-potato-fries"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1sNtV0ieAvR8-pIULXId_jRClWWJI9FlIVy3uQEhjv6c/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n- 2 pounds Sweet Potatoes, peeled\n- 2 tablespoons Olive Oil\n- 1 teaspoon Garlic Powder\n- 1 teaspoon Paprika\n- 1 teaspoon Salt\n- 1/2 teaspoon Black Pepper\n\n[[u]]Instructions:[[/u]]\n- Heat the oven to 400°F.\n- Cut the sweet potatoes into sticks about 1/4 to 1/2 inch wide and 3 inches long.\n- Toss the sticks with the olive oil.\n- Mix the garlic powder, paprika, salt, and pepper, then toss that with the potatoes.\n- Spread them in one layer on 2 rimmed baking sheets.\n- Bake until the bottoms are brown and crisp, about 15 minutes. Flip and bake until the other side is crisp, about 10 minutes.\n- Serve hot.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
     "title": "Taco Soup",
     "external_links": [],
     "google_doc_links": [
