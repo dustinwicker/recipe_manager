@@ -1079,14 +1079,14 @@
             if (!title || title !== quickRecipeTitle) return;
             const bought = boughtIngredients(title);
             document.querySelectorAll('#quick-recipe-content .ingredient-line').forEach(row => {
-                const on = bought.has(row.dataset.line || '');
+                const on = checkHas(bought, row.dataset.line || '');
                 row.classList.toggle('is-bought', on);
                 const check = row.querySelector('input');
                 if (check) check.checked = on;
             });
             const done = cookedSteps(title);
             document.querySelectorAll('#quick-recipe-content .step-line').forEach(row => {
-                const on = done.has(row.dataset.line || '');
+                const on = checkHas(done, row.dataset.line || '');
                 row.classList.toggle('is-done', on);
                 const check = row.querySelector('input');
                 if (check) check.checked = on;
@@ -1138,7 +1138,50 @@
 
         function isQuickHeading(line) {
             const plain = stripMarks(line).trim();
-            return line.includes('[[u]]') || /ingredient|instruction/i.test(plain);
+            return line.includes('[[u]]') || /^(ingredients|instructions)\b/i.test(plain);
+        }
+
+        function stripListDash(text) {
+            return String(text || '').replace(/^(\s*)-\s+/, '$1');
+        }
+
+        function stripListDashes(text) {
+            return String(text || '').split('\n').map(stripListDash).join('\n');
+        }
+
+        function isQuickNote(line) {
+            const plain = stripMarks(stripListDash(line)).trim();
+            if (!plain) return false;
+            if (isQuickHeading(line)) return true;
+            if (/:$/.test(plain)) return true;
+            if (/^(for |option |note:|before cooking|baked$|\()/i.test(plain)) return true;
+            if (/option$/i.test(plain)) return true;
+            if (/^(test kitchen tips|altitude note)\b/i.test(plain)) return true;
+            if (/^(smoky & bold|ginger-garlic stir-fry|lemon pepper)$/i.test(plain)) return true;
+            return false;
+        }
+
+        function isQuickItem(line) {
+            const raw = stripMarks(line);
+            const plain = raw.trim();
+            if (!plain) return false;
+            if (plain.startsWith('- ')) return true;
+            if (raw.length !== raw.trimStart().length) return true;
+            return !isQuickNote(line);
+        }
+
+        function checkKey(line) {
+            return stripMarks(stripListDash(line)).trim();
+        }
+
+        function checkHas(saved, line) {
+            const key = checkKey(line);
+            if (!key) return false;
+            if (saved.has(line) || saved.has(key) || saved.has('- ' + key)) return true;
+            for (const item of saved) {
+                if (checkKey(item) === key) return true;
+            }
+            return false;
         }
 
         function parseQuickSections(text) {
@@ -1150,9 +1193,9 @@
                     if (current) current.lines.push('');
                     return;
                 }
-                if (!plain.startsWith('- ')) {
+                if (!isQuickItem(line)) {
                     const subtitle = current && current.heading && !isQuickHeading(line)
-                        && current.lines.every(existing => !stripMarks(existing).trim().startsWith('- '));
+                        && current.lines.every(existing => !isQuickItem(existing));
                     if (subtitle) {
                         current.lines.push(line);
                         return;
@@ -1630,49 +1673,50 @@
                     const raw = stripMarks(line);
                     const plain = raw.trim();
                     if (!plain) return;
-                    if (!plain.startsWith('- ')) {
+                    if (!isQuickItem(line)) {
                         const note = document.createElement('div');
                         note.className = 'quick-note';
-                        fillFormattedText(note, line);
+                        fillFormattedText(note, stripListDash(line));
                         block.appendChild(note);
                         return;
                     }
                     const indent = raw.length - raw.trimStart().length;
                     const shoppingLine = indent > 0;
+                    const itemKey = checkKey(plain);
                     const row = document.createElement('div');
                     row.className = shoppingLine ? 'ingredient-line' : 'step-line';
-                    row.dataset.line = plain;
+                    row.dataset.line = itemKey;
                     if (indent) row.style.paddingLeft = (Math.ceil(indent / 2) * 1.25) + 'rem';
                     const check = document.createElement('input');
                     check.type = 'checkbox';
                     if (shoppingLine) {
-                        row.classList.toggle('is-bought', bought.has(plain));
+                        row.classList.toggle('is-bought', checkHas(bought, plain));
                         check.className = 'ingredient-check';
-                        check.checked = bought.has(plain);
-                        check.setAttribute('aria-label', 'Got ' + plain.replace(/^- /, ''));
+                        check.checked = checkHas(bought, plain);
+                        check.setAttribute('aria-label', 'Got ' + itemKey);
                         check.addEventListener('change', () => {
                             const next = boughtIngredients(title);
-                            if (check.checked) next.add(plain);
-                            else next.delete(plain);
+                            [...next].forEach(saved => { if (checkKey(saved) === itemKey) next.delete(saved); });
+                            if (check.checked) next.add(itemKey);
                             saveBoughtIngredients(title, next);
                             row.classList.toggle('is-bought', check.checked);
                         });
                     } else {
-                        row.classList.toggle('is-done', done.has(plain));
+                        row.classList.toggle('is-done', checkHas(done, plain));
                         check.className = 'step-check';
-                        check.checked = done.has(plain);
-                        check.setAttribute('aria-label', 'Done ' + plain.replace(/^- /, ''));
+                        check.checked = checkHas(done, plain);
+                        check.setAttribute('aria-label', 'Done ' + itemKey);
                         check.addEventListener('change', () => {
                             const next = cookedSteps(title);
-                            if (check.checked) next.add(plain);
-                            else next.delete(plain);
+                            [...next].forEach(saved => { if (checkKey(saved) === itemKey) next.delete(saved); });
+                            if (check.checked) next.add(itemKey);
                             saveCookedSteps(title, next);
                             row.classList.toggle('is-done', check.checked);
                         });
                     }
                     const textWrap = document.createElement('div');
                     textWrap.className = shoppingLine ? 'ingredient-text' : 'step-text';
-                    fillFormattedText(textWrap, plain);
+                    fillFormattedText(textWrap, stripListDash(plain));
                     row.append(check, textWrap);
                     block.appendChild(row);
                 });
@@ -1693,7 +1737,7 @@
             if (parsed.ingredientIndex < 0) {
                 quickRecipeModes.hidden = true;
                 quickRecipeSection.classList.remove('shopping', 'cooking');
-                fillFormattedText(quickRecipeContent, text);
+                fillFormattedText(quickRecipeContent, stripListDashes(text));
                 return;
             }
 
@@ -1712,25 +1756,25 @@
             list.className = 'ingredient-list';
             ingredients.lines.filter(line => stripMarks(line).trim()).forEach(line => {
                 const plainLine = stripMarks(line).trim();
+                const itemKey = checkKey(plainLine);
                 const row = document.createElement('div');
                 row.className = 'ingredient-line';
-                row.dataset.line = plainLine;
-                if (bought.has(plainLine)) row.classList.add('is-bought');
+                row.dataset.line = itemKey;
+                if (checkHas(bought, plainLine)) row.classList.add('is-bought');
                 const check = document.createElement('input');
                 check.type = 'checkbox';
                 check.className = 'ingredient-check';
-                check.checked = bought.has(plainLine);
-                check.setAttribute('aria-label', 'Got ' + plainLine.replace(/^- /, ''));
+                check.checked = checkHas(bought, plainLine);
+                check.setAttribute('aria-label', 'Got ' + itemKey);
                 check.addEventListener('change', () => {
                     const next = boughtIngredients(title);
-                    if (check.checked) next.add(plainLine);
-                    else next.delete(plainLine);
+                    [...next].forEach(saved => { if (checkKey(saved) === itemKey) next.delete(saved); });
+                    if (check.checked) next.add(itemKey);
                     saveBoughtIngredients(title, next);
                     row.classList.toggle('is-bought', check.checked);
                 });
                 const textWrap = document.createElement('div');
                 textWrap.className = 'ingredient-text';
-                textWrap.append('- ');
                 const words = [];
                 const body = normalizeFractions(plainLine.replace(/^- /, ''));
                 const pieces = [];
@@ -1820,32 +1864,33 @@
                         const plain = raw.trim();
                         if (!plain) return;
                         const indent = raw.length - raw.trimStart().length;
-                        if (!plain.startsWith('- ')) {
+                        if (!isQuickItem(line)) {
                             const note = document.createElement('div');
-                            fillFormattedText(note, line);
+                            fillFormattedText(note, stripListDash(line));
                             block.appendChild(note);
                             return;
                         }
+                        const itemKey = checkKey(plain);
                         const row = document.createElement('div');
                         row.className = 'step-line';
-                        row.dataset.line = plain;
+                        row.dataset.line = itemKey;
                         if (indent) row.style.paddingLeft = (Math.ceil(indent / 2) * 1.25) + 'rem';
-                        if (done.has(plain)) row.classList.add('is-done');
+                        if (checkHas(done, plain)) row.classList.add('is-done');
                         const check = document.createElement('input');
                         check.type = 'checkbox';
                         check.className = 'step-check';
-                        check.checked = done.has(plain);
-                        check.setAttribute('aria-label', 'Done ' + plain.replace(/^- /, ''));
+                        check.checked = checkHas(done, plain);
+                        check.setAttribute('aria-label', 'Done ' + itemKey);
                         check.addEventListener('change', () => {
                             const next = cookedSteps(title);
-                            if (check.checked) next.add(plain);
-                            else next.delete(plain);
+                            [...next].forEach(saved => { if (checkKey(saved) === itemKey) next.delete(saved); });
+                            if (check.checked) next.add(itemKey);
                             saveCookedSteps(title, next);
                             row.classList.toggle('is-done', check.checked);
                         });
                         const textWrap = document.createElement('div');
                         textWrap.className = 'step-text';
-                        fillFormattedText(textWrap, line.trim());
+                        fillFormattedText(textWrap, stripListDash(line.trim()));
                         row.append(check, textWrap);
                         block.appendChild(row);
                     });
@@ -1943,7 +1988,7 @@
                 + ' — Quick Recipe</title><style>body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;margin:0;padding:32px;color:#333;line-height:1.55;font-size:20px}h1{font-size:1.6rem;margin:0 0 8px}h2{color:#667eea;font-size:1.15rem;margin:0 0 20px}pre{white-space:pre-wrap;font-family:inherit;font-size:1em;line-height:1.55;margin:0}</style></head><body><h1>'
                 + escapeHtml(recipe.title)
                 + '</h1><h2>Quick Recipe</h2><pre>'
-                + quickRecipeHtml(body)
+                + quickRecipeHtml(stripListDashes(body))
                 + '</pre></body></html>'
             );
             opened.document.close();

@@ -52,7 +52,7 @@ class QuickRecipeParser:
                         if bullet is not None:
                             nesting = bullet.get('nestingLevel', 0)
                             indent = '  ' * nesting
-                            line = f'{indent}- {line}'
+                            line = f'{indent}{line}'
                         
                         # Detect recipe title (similar to main parser)
                         if self._is_recipe_title(line) and not bullet:

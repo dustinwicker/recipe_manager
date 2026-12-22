@@ -68,12 +68,12 @@ class RecipeParser:
             if note:
                 line += f' ({note})'
             if line:
-                lines.append(f'- {line}')
+                lines.append(line)
         steps = spec.get('steps') or []
         if steps:
             lines.append('Instructions:')
             for step in steps:
-                lines.append(f'- {step}')
+                lines.append(step)
         return '\n'.join(lines)
 
     def _apply_added_quick_recipes(self):
@@ -680,7 +680,7 @@ class RecipeParser:
                             if bullet is not None:
                                 nesting = bullet.get('nestingLevel', 0)
                                 indent = '  ' * nesting
-                                text_lines.append(f'{indent}- {text}')
+                                text_lines.append(f'{indent}{text}')
                             else:
                                 text_lines.append(text)
                         elif text_lines and text_lines[-1] != '':
