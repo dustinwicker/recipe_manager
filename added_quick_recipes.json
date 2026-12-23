@@ -102,7 +102,6 @@
       "Freeze about 1 hour, until set. Keep in the fridge up to a week."
     ]
   },
-  "Garbanzo Beans": "1 pound dried chickpeas\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with fresh water. Add the salt and aromatics\nSimmer 1 1/2–2 hours, until tender",
   "Japanese Curry": {
     "servings": 8,
     "yieldLabel": "Servings",
@@ -205,7 +204,6 @@
     ]
   },
   "Mexican Rice": "2 tablespoons oil\n1/2 large onion, chopped\n2 cups long grain rice\n3 cloves garlic, minced\n1 can diced tomatoes and green chiles\n1 can whole tomatoes\n2 cups chicken broth\n1 teaspoon cumin\n1 teaspoon salt\ncilantro\n\nCook the onion 3–4 minutes\nAdd the rice and garlic and cook 3 minutes\nStir in the tomatoes and cook 2 minutes\nAdd the broth, salt, and cumin. Boil, then cover and simmer 10–15 minutes\nTop with cilantro",
-  "Pickles": "1 1/4 cups distilled white vinegar\n3 tablespoons kosher salt\n2 tablespoons sugar\n2 cups cold water\n1 3/4–2 pounds Kirby cucumbers, halved or speared\n2 tablespoons coriander seeds\n6 garlic cloves, halved\n1 teaspoon mustard seeds\n1/4 teaspoon red pepper flakes\n16 dill sprigs\n\nHeat the vinegar, salt, and sugar until dissolved. Stir in the cold water and chill\nPack the cucumbers, spices, and brine into two quart jars\nRefrigerate about 24 hours\nKeeps about 1 month",
   "Pizza": "2 teaspoons yeast\n7/8–1 1/8 cups lukewarm water\n2 tablespoons olive oil\n3 cups all-purpose flour\n1 1/4 teaspoons salt\n\nIf using active dry yeast, dissolve it in 2 tablespoons of the water until foamy, about 15 minutes\nMix and knead into a soft dough, about 4–5 minutes\nRise until puffy, about 1 hour for instant yeast or 90 minutes for active dry\nShape, top, and bake",
   "Sloppy Joes": "1 tablespoon olive oil\n1/2 cup minced carrots\n1 cup chopped onion\n1/2 cup chopped celery\n2 cloves garlic, minced\n1 1/4 pounds ground beef\n1/2 cup ketchup\n2 cups tomato sauce\n1 tablespoon Worcestershire sauce\n1 tablespoon red wine vinegar\n1 1/2 tablespoons brown sugar\npinch cloves, 1/2 teaspoon thyme, pinch cayenne, salt and pepper\n4 hamburger buns\n\nCook the carrots in the oil 5 minutes. Add the onion and celery for 5 minutes more, then the garlic for 30 seconds\nBrown the beef. Leave about 1 tablespoon of fat\nStir in the ketchup, tomato sauce, Worcestershire, vinegar, brown sugar, and spices\nSimmer on medium-low for 10 minutes\nServe on the buns",
   "Baked Sweet Potato (Vegan)": "sweet potatoes\n\nBaked\nPoke holes with a fork\nOven: 425 degrees\nTime: 40–50 minutes\nServe with toppings",
@@ -600,92 +598,6 @@
       "Serve with ponzu or sesame sauce. Finish the broth with rice or noodles for 2–3 minutes."
     ]
   },
-  "Cleansing Detox Soup": {
-    "servings": 4,
-    "yieldLabel": "Servings",
-    "ingredients": [
-      {
-        "amount": 0.25,
-        "unit": "cup",
-        "name": "water (or vegetable broth)"
-      },
-      {
-        "amount": 0.5,
-        "name": "of a red onion, diced"
-      },
-      {
-        "amount": 2,
-        "name": "cloves garlic, minced"
-      },
-      {
-        "amount": 3,
-        "name": "celery stalks, diced"
-      },
-      {
-        "amount": 3,
-        "name": "medium carrots, diced"
-      },
-      {
-        "amount": 1,
-        "name": "small head of broccoli, florets"
-      },
-      {
-        "amount": 1,
-        "unit": "cup",
-        "name": "chopped tomatoes"
-      },
-      {
-        "amount": 1,
-        "unit": "tablespoon",
-        "name": "fresh ginger, peeled and minced"
-      },
-      {
-        "amount": 1,
-        "unit": "teaspoon",
-        "name": "turmeric (I used powdered)"
-      },
-      {
-        "amount": 0.25,
-        "unit": "teaspoon",
-        "name": "cinnamon"
-      },
-      {
-        "amount": 0.125,
-        "unit": "teaspoon",
-        "name": "cayenne pepper, or to taste (optional)"
-      },
-      {
-        "name": "fine-grain sea salt and black pepper, to taste"
-      },
-      {
-        "amount": 6,
-        "unit": "cup",
-        "name": "water (or 4 cups vegetable broth + 2 cups water)"
-      },
-      {
-        "amount": 2,
-        "unit": "cup",
-        "name": "kale, de-stemmed and torn in pieces"
-      },
-      {
-        "amount": 1,
-        "unit": "cup",
-        "name": "purple cabbage, chopped"
-      },
-      {
-        "amount": 0.5,
-        "name": "ce from 1/2 of a small lemon (or a whole lemon, depending how much lemon flavor you prefer)"
-      }
-    ],
-    "steps": [
-      "Cook the onion and garlic in a little water for 2 minutes.",
-      "Add the celery, carrots, broccoli, tomatoes, and ginger. Cook 3 minutes.",
-      "Stir in the turmeric, cinnamon, cayenne, salt, and pepper.",
-      "Add the rest of the water. Simmer 10–15 minutes, until the vegetables are soft.",
-      "Add the kale, cabbage, and lemon juice for the last 2–3 minutes."
-    ]
-  },
-  "Fermented Beets": "enough beets to fill a quart jar\n1 tablespoon mustard seeds\n1 tablespoon salt per cup of non-chlorinated water\n\nPeel and slice the beets\nPack the jar, leaving 1–1 1/2 inches of headspace. Add the mustard seeds\nDissolve the salt in water and pour it over the beets. Keep them submerged\nFerment at room temperature a few days, until bubbly. Burp the jar daily if it is sealed tight",
   "Flour Tortillas": "3 cups flour\n1 teaspoon kosher salt\n1 1/4 teaspoons baking powder\n1 cup just-boiled water\n1/3 cup melted butter\n\nMix the flour, salt, and baking powder\nStir in the butter and water until no dry flour remains\nKnead about 30 seconds. Rest, covered, 15 minutes\nDivide into 8–10 pieces and roll them thin\nCook in a dry pan over medium-low, about 2 minutes a side, until bubbles form",
   "French Toast": {
     "servings": 4,
@@ -928,7 +840,6 @@
       "Off the heat, add the sauce. Return the chicken and cook on medium until the sauce thickens and the chicken is cooked through."
     ]
   },
-  "Kvass (Probiotic Drink)": "1 pound fresh fruit or fruit scraps\n1/4 cup sugar\n3–4 cups water\n\nPut the fruit in a clean jar\nDissolve the sugar in the water and pour it over the fruit\nFerment at room temperature 1–4 days, stirring daily\nRefrigerate",
   "Naan": "2 cups flour\n1 tablespoon sugar\n1 teaspoon instant yeast\n1 teaspoon salt\n3 tablespoons plain yogurt\n2 tablespoons olive oil\n3/4 cup warm water\n2 tablespoons melted butter\n\nMix the dry ingredients\nStir in the yogurt, oil, and water. Knead just until it comes together\nRise until doubled, 1–1 1/2 hours\nDivide into pieces, roll thin, and cook in a hot dry pan until blistered\nBrush with butter",
   "Nashville Hot Chicken": {
     "servings": 8,
@@ -1436,13 +1347,11 @@
   "Mayonnaise": "1 cup light-flavored oil\n1 large egg, room temperature\n1 garlic clove, minced\n1 teaspoon lemon juice\n2 teaspoons mustard powder\nsalt\n\nPour the oil into a jar. Crack in the egg and let it sink\nBlend on the yolk until the bottom turns creamy, then move the blender through the jar until it emulsifies\nBlend in the garlic, lemon juice, mustard powder, and salt",
   "Baked Sweet and Sour Chicken": "[[u]]Ingredients:[[/u]]\n1 1/2 pounds chicken, bite-size\n1/3 cup cornstarch\n1 bell pepper, chunked\n1 cup pineapple chunks\n1/3 cup pineapple juice\n3 tablespoons ketchup\n2 tablespoons rice vinegar\n2 tablespoons soy sauce\n2 tablespoons brown sugar\n1 teaspoon garlic\n\n[[u]]Instructions:[[/u]]\nToss the chicken with cornstarch\nOven: 400 degrees\nTime: 20 minutes, flip halfway\nSimmer the sauce ingredients until thick\nToss the chicken, pepper, and pineapple with the sauce",
   "Beet Smoothie": "1 small cooked beet\n1 banana\n1 cup frozen berries\n1 cup milk or yogurt\n1 teaspoon grated ginger\nhoney, to taste\n\nBlend until smooth",
-  "Black Beans": "1 pound dried black beans\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with a few inches of water. Add the salt and aromatics\nBoil, then simmer 60–90 minutes, until tender",
   "Breakfast Tater Tot Casserole": "[[u]]Ingredients[[/u]]\n1 32-ounce bag Frozen Tater Tots, divided (don't thaw)\n1 pound Hot Bulk Pork Sausage\n1 medium Onion, diced\n1 Red Bell Pepper, chopped\n1 Green Bell Pepper, chopped\n3 cloves Garlic, minced\n1 1/2 cups Sharp Cheddar, grated\n1 1/2 cups Pepper Jack, grated\n8 large Eggs\n2 cups Half-and-Half\n4 ounces Diced Green Chilies\n1 teaspoon Dried Parsley\n1/2 teaspoon each Paprika, Ground Mustard, Dried Oregano, Salt, and Pepper\n\n[[u]]Instructions[[/u]]\nHeat the oven to 350°F. Grease a 9x13 dish.\nCook the sausage, onion, and peppers until the sausage is done and the onion is soft. Add the garlic for 30 seconds. Drain and let it cool slightly.\nWhisk the eggs, half-and-half, chilies, parsley, and seasonings.\nStir in half the tater tots and 3/4 cup of each cheese. Pour on the eggs and top with the rest of the tots.\nBake uncovered 70–80 minutes, until the eggs are set.\nAdd the remaining cheese and bake 5–10 minutes, until melted.",
   "Broccoli Cheese Chowder": "2 tablespoons butter\n1 onion, chopped\n2 tablespoons flour\n3 cups broth\n2 cups diced potato\n4 cups broccoli florets\n1 cup milk\n2 cups shredded cheddar\nsalt and pepper\n\nCook the onion in the butter. Stir in the flour\nAdd the broth and potato. Simmer until the potato is tender\nAdd the broccoli and cook until just tender\nStir in the milk and cheese until melted",
   "Broccoli Feta Soup": "1 onion, chopped\n3 cloves garlic\n6 cups broccoli florets\n4 cups broth\n4 ounces feta\nsalt and pepper\n\nCook the onion and garlic\nAdd the broccoli and broth. Simmer until the broccoli is soft\nBlend with the feta. Season",
   "Brownie Cookies": "1/2 cup butter\n1 cup sugar\n2 eggs\n1 teaspoon vanilla\n1/2 cup cocoa\n1 cup flour\n1/2 teaspoon salt\n1 cup chocolate chips\n\nBaked\nMix the butter, sugar, eggs, and vanilla\nStir in the cocoa, flour, salt, and chips\nOven: 350 degrees\nTime: 8–10 minutes",
   "Burger and Fries": "1 pound ground beef\nsalt and pepper\n4 buns\ncheese, optional\n2 large potatoes\n1 tablespoon oil\n\nCut the potatoes into fries. Toss with oil, salt, and pepper\nOven: 425 degrees\nTime: 25–30 minutes, flip halfway\nSalt the beef and form 4 thin patties\nCook in a hot skillet, about 3 minutes a side. Add cheese and serve on the buns",
-  "Cauliflower": "1 cauliflower, in florets\n1 tablespoon olive oil\nsalt and pepper\n\nBaked\nToss the florets with oil, salt, and pepper\nOven: 425 degrees\nTime: 20–25 minutes, until browned",
   "Cheese-Wrapped Chicken Taquitos": "2 cups shredded cooked chicken\n1/2 teaspoon chili powder\n1/2 teaspoon cumin\nsalt\n8 slices cheese, or cheese slices large enough to wrap\n\nBaked\nMix the chicken and spices\nSpoon onto the cheese and roll into taquitos\nOven: 400 degrees\nTime: 10–12 minutes, until the cheese is crisp",
   "Chicken Salad": "2 cups cooked chicken, chopped\n1/2 cup mayonnaise\n1 rib celery, diced\n1 tablespoon lemon juice\n1 teaspoon Dijon mustard\nsalt and pepper\nfresh herbs, optional\n\nStir everything together\nChill",
   "Chicken Tikka Masala": "1 1/2 pounds chicken, bite-size\n1/2 cup yogurt\n1 tablespoon garam masala\n1 teaspoon cumin\n1 onion, chopped\n3 cloves garlic\n1 tablespoon grated ginger\n1 can tomato sauce\n1/2 cup cream\nsalt\n\nToss the chicken with the yogurt, garam masala, and cumin\nCook the onion, garlic, and ginger. Add the tomato sauce\nAdd the chicken. Simmer until cooked through, about 20 minutes\nStir in the cream. Serve with rice",
@@ -1454,13 +1363,8 @@
   "Coleslaw": "4 cups shredded cabbage\n1 carrot, shredded\n1/3 cup mayonnaise\n1 tablespoon apple cider vinegar\n1 teaspoon Dijon mustard\n1 teaspoon sugar or honey\nsalt and pepper\n\nWhisk the dressing\nToss with the cabbage and carrot\nChill 30 minutes",
   "Crustless Quiche": "Vegetable\n6 eggs\n1/2 cup milk\n6–8 cooked breakfast sausage links, sliced\n8 ounces Swiss or Gruyere\nhalf a pack of arugula\n2–3 cloves garlic\n1 small onion, sliced\n8 ounces chopped portobello mushrooms\nsalt and pepper\nbutter\n\nCook the sausage and slice it. Cool\nSauté the onion and mushrooms in butter. Add the garlic and a pinch of salt\nStir in the arugula until it wilts. Cool\nWhisk the eggs, milk, 1/2 teaspoon salt, and pepper\nPut the vegetables and sausage in a greased 9-inch pie dish. Add the cheese, then the eggs\nOven: 350 degrees\nTime: 30–40 minutes, until the center is set\n\nBacon\n8 eggs\n2/3 cup milk\n3 ounces bacon bits\n8–12 ounces shredded cheddar\n1/2 teaspoon salt and black pepper\n\nWhisk the eggs, milk, salt, and pepper\nPut the bacon and cheese in a greased 9-inch pie dish. Add the eggs\nOven: 350 degrees\nTime: 30–40 minutes, until the center is set",
   "Curried Butternut Squash Soup": "1 onion, chopped\n2 cloves garlic\n1 tablespoon curry powder\n1 butternut squash, peeled and cubed\n4 cups broth\n1/2 cup coconut milk\nsalt\n\nCook the onion and garlic. Stir in the curry powder\nAdd the squash and broth. Simmer until soft\nBlend. Stir in the coconut milk",
-  "Fermented Onions": "2 onions, sliced\n1 tablespoon salt\n2 cups water\n1 clove garlic\npeppercorns, optional\n\nDissolve the salt in the water\nPack the onions and garlic in a jar. Cover with brine and keep them submerged\nFerment at room temperature 5–7 days. Burp the jar daily\nRefrigerate",
-  "Fermented Pickles with Garlic and Dill": "1 pound small cucumbers\n3 tablespoons salt\n1 quart water\n4 cloves garlic\na handful of dill\n\nDissolve the salt in the water\nPack the cucumbers, garlic, and dill in a jar. Cover with brine and keep them submerged\nFerment at room temperature 3–7 days, until sour. Burp daily\nRefrigerate",
-  "Harissa Butter Beans": "2 cans butter beans, drained\n2 tablespoons olive oil\n3 cloves garlic\n2 tablespoons harissa\n1/2 cup coconut milk or water\n1 tablespoon lemon juice\nsalt\nparsley or cilantro\n\nCook the garlic in the oil. Stir in the harissa\nAdd the beans and coconut milk. Simmer 8–10 minutes\nFinish with lemon juice and herbs",
   "Honey Garlic Crispy Chicken": "[[u]]Ingredients[[/u]]\n1/2 lb Boneless Chicken Thighs, cut into 1-inch pieces\n1 cup Panko Bread Crumbs\n1 extra large Egg, whisked\n6 tablespoons Honey\n4 cloves Garlic, minced\n1 teaspoon Onion Powder\n1 1/2 tablespoons Low-Sodium Soy Sauce\n1 1/2 tablespoons Sriracha\n2 tablespoons Water, for the sauce\n1/4 cup Water, to mix with the cornstarch\n1/2 tablespoon Cornstarch\n1 tablespoon White Sesame Seeds, optional\n1 tablespoon Scallions, chopped, optional\n\n[[u]]Instructions[[/u]]\nHeat the oven to 400°F. Line a baking sheet with parchment paper.\nDip the chicken in the egg and roll it in the panko.\nBake 15–20 minutes, until the coating is dark golden and crunchy.\nWhile it bakes, simmer the honey, garlic, onion powder, soy sauce, sriracha, and 2 tablespoons of water.\nStir the cornstarch into the 1/4 cup of water, add it, and cook until the sauce thickens.\nPour the sauce over the chicken just before serving. Garnish with sesame seeds and scallions.",
-  "Kanji": "2 carrots, cut into sticks\n1 beet, cut into sticks\n1 tablespoon mustard seeds\n1 tablespoon salt\n4 cups water\n\nCrush the mustard seeds\nStir the salt into the water. Add the vegetables and mustard\nCover loosely and ferment at room temperature 3–5 days, until tangy\nRefrigerate",
   "Kefir Water (Probiotic Drink)": "a little less than 1 cup sugar\n3 dates\n1 tablespoon molasses\n2 very ripe bananas\nspring water, to fill a gallon jar\nwater kefir grains\n\nAdd the sugar, dates, molasses, and bananas to the jar\nFill with spring water. Cover with a towel and keep it dark\nFerment at 75 degrees for 3 days",
-  "Kombucha": "1 gallon water\n1 cup sugar\n8 bags black tea\n1 scoby and 2 cups starter kombucha\n\nBoil the water and sugar. Steep the tea, then cool to room temperature\nAdd the starter and scoby. Cover with a cloth\nFerment 7–14 days, until it tastes as tart as you want\nBottle with a little fruit or juice for 2–3 days, then refrigerate",
   "Korean Popcorn Chicken": "1 pound chicken, bite-size\n1/2 cup potato starch or cornstarch\nsalt\noil, for frying\n2 tablespoons gochujang\n2 tablespoons honey\n1 tablespoon soy sauce\n1 tablespoon ketchup\n2 cloves garlic\nsesame seeds\n\nToss the chicken with salt and starch\nFry at 350 degrees until crisp, about 4–5 minutes\nSimmer the gochujang, honey, soy sauce, ketchup, and garlic\nToss the chicken in the sauce and sprinkle with sesame seeds",
   "Lemon Squares": "1 cup flour\n1/4 cup powdered sugar\n1/2 cup butter\n3 eggs\n1 cup sugar\n1/3 cup lemon juice\n2 tablespoons flour\npowdered sugar, for the top\n\nBaked\nMix the crust flour, powdered sugar, and butter. Press into an 8-inch pan\nOven: 350 degrees\nTime: 15 minutes\nWhisk the eggs, sugar, lemon juice, and flour. Pour over the crust\nTime: 20 minutes more, until set\nCool, then dust with powdered sugar",
   "Mashed Potato Cakes": "2 cups cold mashed potatoes\n1 egg\n1/4 cup flour\nsalt and pepper\noil or butter, for frying\n\nMix the potatoes, egg, flour, salt, and pepper\nForm into cakes\nFry in a little oil over medium, about 3–4 minutes a side, until browned",
@@ -1468,24 +1372,17 @@
   "Mushroom Soup": "1 onion, chopped\n1 pound mushrooms, sliced\n3 cloves garlic\n1/2 cup wild rice\n4 cups broth\n1/2 cup cream or coconut milk\nthyme, salt, and pepper\n\nCook the onion and mushrooms until browned. Add the garlic\nAdd the rice and broth. Simmer about 45 minutes, until the rice is tender\nStir in the cream. Season",
   "Pecan Pie Bars": "1 cup flour\n1/3 cup brown sugar\n1/2 cup butter\n2 eggs\n1/2 cup corn syrup\n1/2 cup brown sugar\n2 tablespoons butter, melted\n1 teaspoon vanilla\n1 1/2 cups pecans\n\nBaked\nMix the flour, 1/3 cup brown sugar, and butter. Press into an 8-inch pan\nOven: 350 degrees\nTime: 12 minutes\nWhisk the eggs, corn syrup, brown sugar, melted butter, and vanilla. Stir in the pecans\nPour over the crust\nTime: 25 minutes, until set",
   "Philly Cheesesteak Egg Rolls": "1/2 pound steak, thinly sliced\n1 onion, sliced\n1 bell pepper, sliced\n4 slices provolone\n8 egg roll wrappers\nsalt and pepper\n\nBaked\nCook the steak, onion, and pepper. Season\nSpoon into the wrappers with the cheese. Roll and seal\nOven: 400 degrees\nTime: 15 minutes, until crisp",
-  "Pickled Red Onions": "1 red onion, thinly sliced\n1/2 cup vinegar\n1/2 cup water\n1 tablespoon sugar\n1 teaspoon salt\n\nHeat the vinegar, water, sugar, and salt until dissolved\nPour over the onion\nCool, then refrigerate at least 30 minutes",
   "Quesadilla": "2 flour tortillas\n1 cup shredded cheese\ncooked chicken, beans, or vegetables\noil or butter\n\nHeat a skillet over medium\nFill one tortilla with cheese and the filling. Top with the second tortilla\nCook about 2–3 minutes a side, until the cheese melts and the outside is browned\nCut into wedges",
   "Quiche": "1 pie crust\n4 eggs\n1 cup cream or milk\n4 slices cooked bacon, chopped\n1 cup shredded cheese\nsalt and pepper\n\nBaked\nWhisk the eggs, cream, salt, and pepper\nPut the bacon and cheese in the crust. Add the eggs\nOven: 375 degrees\nTime: 35–45 minutes, until the center is set",
-  "Sauerkraut": "1 small cabbage, about 2 pounds\n1 tablespoon salt\n\nShred the cabbage and toss it with the salt\nMassage until it releases liquid\nPack it into a jar until the brine covers it. Keep it submerged\nFerment at room temperature 1–4 weeks, until sour. Burp daily\nRefrigerate",
   "Sesame Chicken": "1 pound chicken, bite-size\n3 tablespoons cornstarch\nsalt\n2 tablespoons oil\n3 tablespoons soy sauce\n2 tablespoons honey\n1 tablespoon rice vinegar\n2 cloves garlic\n1 teaspoon sesame oil\nsesame seeds\n\nToss the chicken with cornstarch and salt\nCook in the oil until browned and cooked through\nSimmer the soy sauce, honey, vinegar, and garlic until glossy\nToss the chicken in the sauce. Finish with sesame oil and sesame seeds",
-  "Sourdough Bread": "1/2 cup active starter\n1 1/2 cups water\n4 cups flour\n2 teaspoons salt\n\nBaked\nMix the starter, water, and flour. Rest 30 minutes\nAdd the salt. Fold the dough every 30 minutes for 2 hours\nRise until puffy, about 4–8 hours\nShape, then refrigerate overnight\nOven: 450 degrees, in a covered pot\nTime: 20 minutes covered, then 20–25 minutes uncovered",
   "Sourdough Brioche": "1/2 cup active starter\n1/3 cup milk\n3 eggs\n1/4 cup sugar\n3 cups flour\n1 teaspoon salt\n1/2 cup soft butter\n\nBaked\nMix everything except the butter. Knead in the butter a little at a time\nRise until doubled, 4–8 hours\nShape into a loaf. Rise until puffy\nOven: 350 degrees\nTime: 30–35 minutes",
   "Stuffing": "1 loaf bread, cubed and dried\n1/2 cup butter\n1 onion, chopped\n3 ribs celery, chopped\n2 teaspoons sage\n1 teaspoon thyme\n2 cups broth\nsalt and pepper\n\nBaked\nCook the onion and celery in the butter. Stir in the herbs\nToss with the bread and broth\nOven: 375 degrees\nTime: 30–35 minutes, until browned",
-  "Taqueria Style Pickled Jalapeños": "8 jalapeños, sliced\n1/2 onion, sliced\n1 carrot, sliced\n1 cup vinegar\n1 cup water\n1 tablespoon salt\n1 teaspoon oregano\n1 tablespoon oil\n\nSear the jalapeños in the oil\nAdd the onion, carrot, vinegar, water, salt, and oregano\nSimmer 5 minutes\nCool and refrigerate",
-  "Tater Tots": "2 large potatoes\n1 teaspoon salt\n1 tablespoon oil\n\nBaked\nGrate the potatoes and squeeze out the water\nToss with salt and oil. Form into tots\nOven: 425 degrees\nTime: 20–25 minutes, flip halfway",
   "Yellow Mustard": "1/2 cup mustard powder\n1/2 cup water\n1/4 cup vinegar\n1/2 teaspoon turmeric\n1/2 teaspoon salt\n1 teaspoon honey, optional\n\nStir the mustard powder and water. Rest 10 minutes\nAdd the vinegar, turmeric, salt, and honey\nSimmer a few minutes until thick\nCool. It mellows in the fridge",
   "Mexican Ground Beef Casserole": "1 1/2 lb Ground Beef\nGreen Pepper\nRed Pepper\nOnion (these vegetables added so the beef is less dry)\n1 Taco Seasoning envelope\n3/4 cup Water\n1 can (16 ounces) Refried Beans\n1/2 cup Salsa\n6 Flour Tortillas (6 inches)\n2 cups Frozen Corn, thawed\n2 cups Shredded Cheddar Cheese\nShredded Lettuce (optional)\nChopped Tomatoes (optional)\nSliced Ripe Olives (optional)\nSour Cream (optional)\n\nHeat the oven to 350°F.\nCook the beef with the peppers and onions until the beef is no longer pink. Then drain.\nStir in the taco seasoning and water. Bring it to a boil, then simmer uncovered for 5 minutes.\nMicrowave the refried beans and salsa, covered, for 1–2 minutes, until spreadable.\nGrease a round 2 1/2-quart dish.\nLay 3 tortillas in the bottom.\nLayer half the beef, bean mixture, corn, and cheese.\nRepeat the layers.\nBake uncovered for 40–45 minutes, until the cheese is melted.\nLet it stand for 5 minutes.\nServe with the lettuce, tomatoes, olives, and sour cream if you want them.",
   "Potato Salad": "2 pounds potatoes, cubed\n4 hard-boiled eggs, chopped\n1/2 cup mayonnaise\n1 tablespoon yellow mustard\n2 ribs celery, diced\n1/4 cup diced onion or pickles\nsalt and pepper\n\nBoil the potatoes until tender. Cool\nStir in the eggs, mayonnaise, mustard, celery, onion, salt, and pepper\nChill",
-  "Salsa Verde Fresca": "1 pound tomatillos, husked\n1 jalapeño\n1/2 onion\n2 cloves garlic\n1 cup cilantro\njuice of 1 lime\nsalt\n\nBoil or roast the tomatillos and jalapeño until soft\nBlend with the onion, garlic, cilantro, lime, and salt",
   "Restaurant-Style Egg Fried Rice": "3 cups cold cooked rice\n2 eggs\n2 tablespoons oil\n1 cup frozen peas and carrots\n2 tablespoons soy sauce\n1 teaspoon sesame oil\n2 scallions\n\nScramble the eggs in a hot wok and set them aside\nStir-fry the vegetables, then the rice, until hot\nAdd the eggs, soy sauce, sesame oil, and scallions",
   "Eggs": "[[u]]Ingredients:[[/u]]\nOlive oil: 1 ½ to 2 tablespoons (swirl it slightly up the sides of the pot)\nBlack pepper: ¼ to ½ teaspoon\nSalt\nFresh garlic: 2 to 3 cloves, minced\nSoy sauce: 1 ½ to 2 teaspoons\nToasted sesame oil: ½ teaspoon (added at the very end)\nShredded Cheese: ¾ to 1 cup\n\n[[u]]Instructions:[[/u]]\nWhisk the eggs well black pepper and salt - keep salt light at first if adding soy sauce later.\nDo the water test:\n  Set the empty stainless steel pot over medium heat for about 1 to 2 minutes.\n  Flick a few drops of water onto the bottom - it's ready when the drops bead up and glide around instead of sizzling away immediately.\nTurn the heat down to low\nAdd olive oil and coat the base and lower sides\nPour in the eggs and let the bottom set for just a few seconds. Slowly push and fold the cooked curds toward the center so the raw egg runs into the open spots.\nStir in a small splash of soy sauce or a few drops of toasted sesame oil right near the end\n  Note: Sesame oil is strong, so add it off the heat or at the very last second to keep the aroma bright.\nPull the pot off the burner while the eggs still look slightly glossy and soft (when they are about 85% set, since residual heat in the pot will finish them.\n  Stir in the cheese.\nOrder of operations:\n  Fold in the cheese first as you pull the pot off the heat\n  Then drizzle in your soy sauce and sesame oil right after—taste before adding any extra salt, since both cheese and soy sauce are salty.\n\n[[u]]Flavor Options:[[/u]]\nSoy sauce and Sesame Oil:\n  Add a splash of soy sauce and a tiny drizzle of sesame oil at the end for an umami-rich, takeout-style scramble.\n  Fresh garlic sautéed briefly in the olive oil at the start makes the whole batch taste like egg fried rice.\nOlive Oil & Herbs:\n  Stick to olive oil, salt, and pepper, then finish with whatever dried or fresh herbs and spices you have on hand.\nGarlic works great with scrambled eggs, especially paired with the soy sauce, sesame oil, and olive oil you already have.\n  Fresh garlic (minced or grated): Add it to the warm olive oil for 20 to 30 seconds right before pouring in the eggs.\n    Keep the heat on low so it turns fragrant without browning, since burnt garlic tastes bitter.",
   "Frozen Vegetables Soup": "[[u]]Ingredients:[[/u]]\n1 pound frozen vegetables\n1 tablespoon olive oil\n1 onion, diced\n1 tablespoon + 1 teaspoon minced garlic\n4 to 6 cups broth or water\nsalt and pepper\n\n[[u]]Option 1: Broth[[/u]]\nUse vegetable or chicken broth.\nSauté the onion and garlic in the oil for a few minutes.\nPour in the broth and add the frozen vegetables straight from the freezer. A can of diced tomatoes is optional.\nSimmer 10 to 15 minutes, until the vegetables are tender, then season with salt and pepper.\n\n[[u]]Option 2: Water[[/u]]\nUse water, and boost it so the soup does not taste thin.\nDissolve bouillon in the water, or add a splash of soy sauce, Worcestershire, nutritional yeast, or a spoon of miso.\nSauté plenty of onion and garlic first, and add a spoon of tomato paste or a can of diced tomatoes.\nSeason with Italian seasoning, a bay leaf, thyme, or smoked paprika, plus salt and pepper.\nFinish with a squeeze of lemon or a splash of vinegar.\n\n[[u]]Add-ins:[[/u]]\nStir in canned beans, cooked rice, pasta, or diced potatoes.\nBlend the soup and finish with coconut milk, cream, or blended cashews.\nAdd leafy greens near the end so they stay bright.",
-  "Sweet Potato Fries": "[[u]]Ingredients:[[/u]]\n2 pounds Sweet Potatoes, peeled\n2 tablespoons Olive Oil\n1 teaspoon Garlic Powder\n1 teaspoon Paprika\n1 teaspoon Salt\n1/2 teaspoon Black Pepper\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 400°F.\nCut the sweet potatoes into sticks about 1/4 to 1/2 inch wide and 3 inches long.\nToss the sticks with the olive oil.\nMix the garlic powder, paprika, salt, and pepper, then toss that with the potatoes.\nSpread them in one layer on 2 rimmed baking sheets.\nBake until the bottoms are brown and crisp, about 15 minutes. Flip and bake until the other side is crisp, about 10 minutes.\nServe hot.",
   "Apple Crisp": "[[u]]Ingredients:[[/u]]\n7 tart Apples, peeled, cored, and sliced\n4 teaspoons Lemon Juice\n1/2 teaspoon Vanilla\n1 cup Brown Sugar\n1 cup Rolled Oats\n1/2 teaspoon Cinnamon\n1/2 cup Butter, at room temperature\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 375°F.\nToss the apples with the lemon juice and vanilla. Spread them in a 9x13 pan.\nMix the brown sugar, oats, and cinnamon. Cut in the butter until the topping is crumbly.\nSprinkle it over the apples.\nBake 45 minutes, until the topping is crunchy and the apples are tender.\nServe warm, with ice cream or whipped cream if you want it.",
   "Baked Potato Soup": "[[u]]Ingredients:[[/u]]\n6 slices Bacon, chopped\n1 small Onion, diced\n2 tablespoons Flour\n2 cloves Garlic, minced\n3 cups Chicken Broth\n1/2 teaspoon Salt\n1/4 teaspoon Black Pepper\n3 cups Mashed Potatoes\n1 1/4 cups shredded sharp Cheddar, divided\n1/2 cup Buttermilk\n1/3 cup Sour Cream, plus more for serving\n2 Green Onions, chopped\n\n[[u]]Instructions:[[/u]]\nCook the bacon until crisp. Set it aside and leave the drippings in the pot.\nCook the onion in the drippings until soft, about 5 minutes.\nStir in the garlic and flour for 1 minute.\nWhisk in the broth, salt, and pepper. Simmer 5 minutes.\nStir in the mashed potatoes and simmer 5 minutes more.\nStir in the buttermilk, 1 cup of the cheese, half the bacon, and the sour cream.\nTop each bowl with the rest of the cheese and bacon, more sour cream, and the green onions.",
   "Baked Ziti": "[[u]]Ingredients:[[/u]]\n1 pound Italian Sausage\n1 small Onion, diced\n1 jar (28 ounces) Pasta Sauce\n1 can (14.5 ounces) Diced Tomatoes\n1/2 cup Water\n2 teaspoons Italian Seasoning\n16 ounces Ziti\n15 ounces Ricotta\n1 Egg\n2 tablespoons chopped Parsley\n2 cups shredded Mozzarella, divided\n1/4 cup shredded Parmesan\nSalt and Pepper\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 375°F. Grease a 9x13 pan.\nBrown the sausage and onion. Drain the fat.\nAdd the sauce, tomatoes, water, and Italian seasoning. Simmer uncovered about 12 minutes. Season to taste.\nBoil the ziti in salted water until just al dente. Drain well.\nMix the ricotta, egg, parsley, 1 cup of the mozzarella, and the Parmesan.\nSpread 1 cup of sauce in the pan. Add half the ziti, all of the ricotta mixture, and half of the remaining sauce.\nAdd the rest of the ziti and sauce. Top with the rest of the mozzarella.\nBake 25 to 30 minutes, until bubbly.",
@@ -1751,5 +1648,108 @@
   "Vegan Shepherd's Pie": "[[u]]Ingredients:[[/u]]\n1 small head Cauliflower, or 3 cups riced Cauliflower\n1 cup Walnuts\n8 ounces Mushrooms\n2 tablespoons Olive Oil\n1 small Onion, diced\n3 tablespoons Soy Sauce\n1 teaspoon vegan Worcestershire\n1 teaspoon dried Basil\n1 teaspoon Onion Powder\n1/2 teaspoon Garlic Powder\nSalt\n1 cup frozen Peas, thawed\n1 cup frozen Corn, thawed\n7 Russet Potatoes, about 2 1/2 pounds\n1 cup raw Cashews\n3/4 cup Water\n\n[[u]]Instructions:[[/u]]\nBoil the peeled potatoes until tender, about 15 minutes. Drain.\nSoak the cashews in hot water 5 minutes, drain, and blend with 3/4 cup water until smooth. Mash the potatoes with the cashew cream and salt.\nPulse the cauliflower, walnuts, and mushrooms into small pieces. Do not turn them into paste.\nCook the onion in the oil 2 to 3 minutes. Add the cauliflower mixture, soy sauce, Worcestershire, basil, onion powder, and garlic powder. Cook 15 to 20 minutes. Salt to taste.\nHeat the oven to 400°F. Spread the vegetable mixture in a greased 9x13 dish. Add the peas and corn, then the mashed potatoes.\nBake 25 minutes. Broil about 2 minutes if you want the top browner.",
   "Vegan Mashed Potatoes": "[[u]]Ingredients:[[/u]]\n7 Russet Potatoes, about 2 1/2 pounds\n1 cup raw Cashews\n3/4 cup Water\n1 to 2 teaspoons Salt\nGarlic or Chives, optional\n\n[[u]]Instructions:[[/u]]\nPeel and chop the potatoes. Cover them with water, add 1 teaspoon salt, and boil until tender, about 15 minutes. Drain.\nCover the cashews with boiling water for 5 minutes. Drain and blend with 3/4 cup water until smooth.\nMash the potatoes and mix in the cashew cream. Salt to taste.\nAdd garlic or chives if you want.",
   "Vegan Brownies": "[[u]]Ingredients:[[/u]]\n4 tablespoons ground Flax\n1/2 cup Water\n1/2 cup vegan Butter, melted\n1 cup Sugar\n1 cup packed Brown Sugar\n1 tablespoon Vanilla\n1 cup Flour\n1 cup unsweetened Cocoa Powder\n1/2 teaspoon Salt\n1 teaspoon Baking Powder\n1 cup vegan Chocolate Chips\n\n[[u]]Instructions:[[/u]]\nStir the flax and water. Let it thicken. Heat the oven to 350°F and line a 7x11 pan with parchment.\nWhisk the melted vegan butter and sugars. Whisk in the flax mixture and vanilla.\nStir in the flour, cocoa, salt, and baking powder just until combined.\nFold in half the chocolate chips. Spread the batter in the pan and sprinkle the rest of the chips on top.\nBake 35 to 40 minutes. They will look soft and firm up as they cool.\nCool 15 minutes in the pan, then lift them out and cool 15 to 30 minutes more before slicing.",
-  "Vegan Chocolate Chip Cookies": "[[u]]Ingredients:[[/u]]\n1 tablespoon ground Flaxseed\n2 1/2 tablespoons Water\n1/2 cup vegan Butter, softened\n1 1/4 cups packed Brown Sugar\n2 teaspoons Vanilla\n1 1/2 cups Flour\n2 teaspoons Cornstarch\n1 teaspoon Baking Soda\n1/4 teaspoon Salt\n1 cup vegan Chocolate Chips\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 350°F and line two baking sheets.\nStir the flaxseed and water. Let it sit while you mix.\nBeat the vegan butter and brown sugar 1 to 2 minutes. Mix in the vanilla and flax mixture.\nMix in the flour, cornstarch, baking soda, and salt just until combined. Stir in the chocolate chips.\nRoll 1 to 2 tablespoon balls onto the pans.\nBake 10 minutes, until barely golden at the edges. Cool 5 minutes on the pan."
+  "Vegan Chocolate Chip Cookies": "[[u]]Ingredients:[[/u]]\n1 tablespoon ground Flaxseed\n2 1/2 tablespoons Water\n1/2 cup vegan Butter, softened\n1 1/4 cups packed Brown Sugar\n2 teaspoons Vanilla\n1 1/2 cups Flour\n2 teaspoons Cornstarch\n1 teaspoon Baking Soda\n1/4 teaspoon Salt\n1 cup vegan Chocolate Chips\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 350°F and line two baking sheets.\nStir the flaxseed and water. Let it sit while you mix.\nBeat the vegan butter and brown sugar 1 to 2 minutes. Mix in the vanilla and flax mixture.\nMix in the flour, cornstarch, baking soda, and salt just until combined. Stir in the chocolate chips.\nRoll 1 to 2 tablespoon balls onto the pans.\nBake 10 minutes, until barely golden at the edges. Cool 5 minutes on the pan.",
+  "Vegan Black Beans": "1 pound dried black beans\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with a few inches of water. Add the salt and aromatics\nBoil, then simmer 60–90 minutes, until tender",
+  "Vegan Cauliflower": "1 cauliflower, in florets\n1 tablespoon olive oil\nsalt and pepper\n\nBaked\nToss the florets with oil, salt, and pepper\nOven: 425 degrees\nTime: 20–25 minutes, until browned",
+  "Vegan Cleansing Detox Soup": {
+    "servings": 4,
+    "yieldLabel": "Servings",
+    "ingredients": [
+      {
+        "amount": 0.25,
+        "unit": "cup",
+        "name": "water (or vegetable broth)"
+      },
+      {
+        "amount": 0.5,
+        "name": "of a red onion, diced"
+      },
+      {
+        "amount": 2,
+        "name": "cloves garlic, minced"
+      },
+      {
+        "amount": 3,
+        "name": "celery stalks, diced"
+      },
+      {
+        "amount": 3,
+        "name": "medium carrots, diced"
+      },
+      {
+        "amount": 1,
+        "name": "small head of broccoli, florets"
+      },
+      {
+        "amount": 1,
+        "unit": "cup",
+        "name": "chopped tomatoes"
+      },
+      {
+        "amount": 1,
+        "unit": "tablespoon",
+        "name": "fresh ginger, peeled and minced"
+      },
+      {
+        "amount": 1,
+        "unit": "teaspoon",
+        "name": "turmeric (I used powdered)"
+      },
+      {
+        "amount": 0.25,
+        "unit": "teaspoon",
+        "name": "cinnamon"
+      },
+      {
+        "amount": 0.125,
+        "unit": "teaspoon",
+        "name": "cayenne pepper, or to taste (optional)"
+      },
+      {
+        "name": "fine-grain sea salt and black pepper, to taste"
+      },
+      {
+        "amount": 6,
+        "unit": "cup",
+        "name": "water (or 4 cups vegetable broth + 2 cups water)"
+      },
+      {
+        "amount": 2,
+        "unit": "cup",
+        "name": "kale, de-stemmed and torn in pieces"
+      },
+      {
+        "amount": 1,
+        "unit": "cup",
+        "name": "purple cabbage, chopped"
+      },
+      {
+        "amount": 0.5,
+        "name": "ce from 1/2 of a small lemon (or a whole lemon, depending how much lemon flavor you prefer)"
+      }
+    ],
+    "steps": [
+      "Cook the onion and garlic in a little water for 2 minutes.",
+      "Add the celery, carrots, broccoli, tomatoes, and ginger. Cook 3 minutes.",
+      "Stir in the turmeric, cinnamon, cayenne, salt, and pepper.",
+      "Add the rest of the water. Simmer 10–15 minutes, until the vegetables are soft.",
+      "Add the kale, cabbage, and lemon juice for the last 2–3 minutes."
+    ]
+  },
+  "Vegan Fermented Beets": "enough beets to fill a quart jar\n1 tablespoon mustard seeds\n1 tablespoon salt per cup of non-chlorinated water\n\nPeel and slice the beets\nPack the jar, leaving 1–1 1/2 inches of headspace. Add the mustard seeds\nDissolve the salt in water and pour it over the beets. Keep them submerged\nFerment at room temperature a few days, until bubbly. Burp the jar daily if it is sealed tight",
+  "Vegan Fermented Onions": "2 onions, sliced\n1 tablespoon salt\n2 cups water\n1 clove garlic\npeppercorns, optional\n\nDissolve the salt in the water\nPack the onions and garlic in a jar. Cover with brine and keep them submerged\nFerment at room temperature 5–7 days. Burp the jar daily\nRefrigerate",
+  "Vegan Fermented Pickles with Garlic and Dill": "1 pound small cucumbers\n3 tablespoons salt\n1 quart water\n4 cloves garlic\na handful of dill\n\nDissolve the salt in the water\nPack the cucumbers, garlic, and dill in a jar. Cover with brine and keep them submerged\nFerment at room temperature 3–7 days, until sour. Burp daily\nRefrigerate",
+  "Vegan Garbanzo Beans": "1 pound dried chickpeas\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with fresh water. Add the salt and aromatics\nSimmer 1 1/2–2 hours, until tender",
+  "Vegan Harissa Butter Beans": "2 cans butter beans, drained\n2 tablespoons olive oil\n3 cloves garlic\n2 tablespoons harissa\n1/2 cup coconut milk or water\n1 tablespoon lemon juice\nsalt\nparsley or cilantro\n\nCook the garlic in the oil. Stir in the harissa\nAdd the beans and coconut milk. Simmer 8–10 minutes\nFinish with lemon juice and herbs",
+  "Vegan Kanji": "2 carrots, cut into sticks\n1 beet, cut into sticks\n1 tablespoon mustard seeds\n1 tablespoon salt\n4 cups water\n\nCrush the mustard seeds\nStir the salt into the water. Add the vegetables and mustard\nCover loosely and ferment at room temperature 3–5 days, until tangy\nRefrigerate",
+  "Vegan Kombucha": "1 gallon water\n1 cup sugar\n8 bags black tea\n1 scoby and 2 cups starter kombucha\n\nBoil the water and sugar. Steep the tea, then cool to room temperature\nAdd the starter and scoby. Cover with a cloth\nFerment 7–14 days, until it tastes as tart as you want\nBottle with a little fruit or juice for 2–3 days, then refrigerate",
+  "Vegan Kvass (Probiotic Drink)": "1 pound fresh fruit or fruit scraps\n1/4 cup sugar\n3–4 cups water\n\nPut the fruit in a clean jar\nDissolve the sugar in the water and pour it over the fruit\nFerment at room temperature 1–4 days, stirring daily\nRefrigerate",
+  "Vegan Pickled Red Onions": "1 red onion, thinly sliced\n1/2 cup vinegar\n1/2 cup water\n1 tablespoon sugar\n1 teaspoon salt\n\nHeat the vinegar, water, sugar, and salt until dissolved\nPour over the onion\nCool, then refrigerate at least 30 minutes",
+  "Vegan Pickles": "1 1/4 cups distilled white vinegar\n3 tablespoons kosher salt\n2 tablespoons sugar\n2 cups cold water\n1 3/4–2 pounds Kirby cucumbers, halved or speared\n2 tablespoons coriander seeds\n6 garlic cloves, halved\n1 teaspoon mustard seeds\n1/4 teaspoon red pepper flakes\n16 dill sprigs\n\nHeat the vinegar, salt, and sugar until dissolved. Stir in the cold water and chill\nPack the cucumbers, spices, and brine into two quart jars\nRefrigerate about 24 hours\nKeeps about 1 month",
+  "Vegan Salsa Verde Fresca": "1 pound tomatillos, husked\n1 jalapeño\n1/2 onion\n2 cloves garlic\n1 cup cilantro\njuice of 1 lime\nsalt\n\nBoil or roast the tomatillos and jalapeño until soft\nBlend with the onion, garlic, cilantro, lime, and salt",
+  "Vegan Sauerkraut": "1 small cabbage, about 2 pounds\n1 tablespoon salt\n\nShred the cabbage and toss it with the salt\nMassage until it releases liquid\nPack it into a jar until the brine covers it. Keep it submerged\nFerment at room temperature 1–4 weeks, until sour. Burp daily\nRefrigerate",
+  "Vegan Sourdough Bread": "1/2 cup active starter\n1 1/2 cups water\n4 cups flour\n2 teaspoons salt\n\nBaked\nMix the starter, water, and flour. Rest 30 minutes\nAdd the salt. Fold the dough every 30 minutes for 2 hours\nRise until puffy, about 4–8 hours\nShape, then refrigerate overnight\nOven: 450 degrees, in a covered pot\nTime: 20 minutes covered, then 20–25 minutes uncovered",
+  "Vegan Sweet Potato Fries": "[[u]]Ingredients:[[/u]]\n2 pounds Sweet Potatoes, peeled\n2 tablespoons Olive Oil\n1 teaspoon Garlic Powder\n1 teaspoon Paprika\n1 teaspoon Salt\n1/2 teaspoon Black Pepper\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 400°F.\nCut the sweet potatoes into sticks about 1/4 to 1/2 inch wide and 3 inches long.\nToss the sticks with the olive oil.\nMix the garlic powder, paprika, salt, and pepper, then toss that with the potatoes.\nSpread them in one layer on 2 rimmed baking sheets.\nBake until the bottoms are brown and crisp, about 15 minutes. Flip and bake until the other side is crisp, about 10 minutes.\nServe hot.",
+  "Vegan Taqueria Style Pickled Jalapeños": "8 jalapeños, sliced\n1/2 onion, sliced\n1 carrot, sliced\n1 cup vinegar\n1 cup water\n1 tablespoon salt\n1 teaspoon oregano\n1 tablespoon oil\n\nSear the jalapeños in the oil\nAdd the onion, carrot, vinegar, water, salt, and oregano\nSimmer 5 minutes\nCool and refrigerate",
+  "Vegan Tater Tots": "2 large potatoes\n1 teaspoon salt\n1 tablespoon oil\n\nBaked\nGrate the potatoes and squeeze out the water\nToss with salt and oil. Form into tots\nOven: 425 degrees\nTime: 20–25 minutes, flip halfway"
 }

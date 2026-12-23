@@ -207,24 +207,6 @@
     "note": null
   },
   {
-    "title": "Black Beans",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Recipe",
-        "url": "https://docs.google.com/document/d/1J9ILnAWqAIRRYXkrO9iVRC_MoPPtb0hZHt3ih5nXHos/edit?tab=t.0"
-      },
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1tSCvoO24Iw66hugreu54TRXhO1FAGmJSq1CmsWPOTak/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 pound dried black beans\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with a few inches of water. Add the salt and aromatics\nBoil, then simmer 60–90 minutes, until tender",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
     "title": "Bone Broth",
     "external_links": [
       {
@@ -586,24 +568,6 @@
         "Drizzle with olive oil. Season with salt and pepper."
       ]
     }
-  },
-  {
-    "title": "Cauliflower",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Recipe",
-        "url": "https://docs.google.com/document/d/1ddP3yONfE7ymuP7PsYvhdr39foNh9LvNN5g_FrPBUTE/edit?tab=t.0"
-      },
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1gnWmZ7AeCfnZeFEZH80LOL4cQn9LEs5zmwQ33LwWoSo/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 cauliflower, in florets\n1 tablespoon olive oil\nsalt and pepper\n\nBaked\nToss the florets with oil, salt, and pepper\nOven: 425 degrees\nTime: 20–25 minutes, until browned",
-    "has_quick_recipe": true,
-    "note": null
   },
   {
     "title": "Chanko Nabe",
@@ -1266,25 +1230,6 @@
     "note": null
   },
   {
-    "title": "Chickpeas",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.inspiredtaste.net/26952/how-to-cook-dried-chickpeas/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1FCRUQDJVCyeINIYDLWPx93AaiOxl6ATlSxduawrap28/edit?tab=t.0"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "Before cooking:\nLook through the dried beans and pick out anything that doesn’t look like a bean (sometimes a rock or something else from the bulk aisle sneaks in).\nSoak the beans for at least 8 hours\n\nStovetop:\nPlace the soaked, drained, and rinsed chickpeas into a large pot.\nAdd salt, bay leaf, garlic cloves, and onion half.\nCover with several inches of water.\nBring to a boil.\nReduce the heat and simmer until the beans reach your desired softness, 1 ½ to 2 hours.\n  For firmer beans, perfect for salads, simmer with the lid off.\n  For softer, creamier beans, ideal for hummus, simmer with the lid slightly ajar.\n\nRoasting:\nAfter cooking the beans via stovetop:\n  Oven: 425 degrees\n  Time: 25 - 35 minutes",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
     "title": "Chili (Vegan or Not)",
     "external_links": [],
     "google_doc_links": [
@@ -1402,110 +1347,6 @@
     "note": null
   },
   {
-    "title": "Cleansing Detox Soup",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.theglowingfridge.com/cleansing-detox-soup/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1ODJCiNgDJVLCQjvuqaNPRJjEgT6PA29gD7A9lzhd9KY/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1/4 cup water (or vegetable broth)\n1/2 of a red onion, diced\n2 cloves garlic, minced\n3 celery stalks, diced\n3 medium carrots, diced\n1 small head of broccoli, florets\n1 cup chopped tomatoes\n1 tablespoon fresh ginger, peeled and minced\n1 teaspoon turmeric (I used powdered)\n1/4 teaspoon cinnamon\n1/8 teaspoon cayenne pepper, or to taste (optional)\nfine-grain sea salt and black pepper, to taste\n6 cup water (or 4 cups vegetable broth + 2 cups water)\n2 cup kale, de-stemmed and torn in pieces\n1 cup purple cabbage, chopped\n1/2 ce from 1/2 of a small lemon (or a whole lemon, depending how much lemon flavor you prefer)\n\nCook the onion and garlic in a little water for 2 minutes.\nAdd the celery, carrots, broccoli, tomatoes, and ginger. Cook 3 minutes.\nStir in the turmeric, cinnamon, cayenne, salt, and pepper.\nAdd the rest of the water. Simmer 10–15 minutes, until the vegetables are soft.\nAdd the kale, cabbage, and lemon juice for the last 2–3 minutes.",
-    "has_quick_recipe": true,
-    "note": null,
-    "scalable": {
-      "servings": 4,
-      "yieldLabel": "Servings",
-      "ingredients": [
-        {
-          "amount": 0.25,
-          "unit": "cup",
-          "name": "water (or vegetable broth)"
-        },
-        {
-          "amount": 0.5,
-          "name": "of a red onion, diced"
-        },
-        {
-          "amount": 2,
-          "name": "cloves garlic, minced"
-        },
-        {
-          "amount": 3,
-          "name": "celery stalks, diced"
-        },
-        {
-          "amount": 3,
-          "name": "medium carrots, diced"
-        },
-        {
-          "amount": 1,
-          "name": "small head of broccoli, florets"
-        },
-        {
-          "amount": 1,
-          "unit": "cup",
-          "name": "chopped tomatoes"
-        },
-        {
-          "amount": 1,
-          "unit": "tablespoon",
-          "name": "fresh ginger, peeled and minced"
-        },
-        {
-          "amount": 1,
-          "unit": "teaspoon",
-          "name": "turmeric (I used powdered)"
-        },
-        {
-          "amount": 0.25,
-          "unit": "teaspoon",
-          "name": "cinnamon"
-        },
-        {
-          "amount": 0.125,
-          "unit": "teaspoon",
-          "name": "cayenne pepper, or to taste (optional)"
-        },
-        {
-          "name": "fine-grain sea salt and black pepper, to taste"
-        },
-        {
-          "amount": 6,
-          "unit": "cup",
-          "name": "water (or 4 cups vegetable broth + 2 cups water)"
-        },
-        {
-          "amount": 2,
-          "unit": "cup",
-          "name": "kale, de-stemmed and torn in pieces"
-        },
-        {
-          "amount": 1,
-          "unit": "cup",
-          "name": "purple cabbage, chopped"
-        },
-        {
-          "amount": 0.5,
-          "name": "ce from 1/2 of a small lemon (or a whole lemon, depending how much lemon flavor you prefer)"
-        }
-      ],
-      "steps": [
-        "Cook the onion and garlic in a little water for 2 minutes.",
-        "Add the celery, carrots, broccoli, tomatoes, and ginger. Cook 3 minutes.",
-        "Stir in the turmeric, cinnamon, cayenne, salt, and pepper.",
-        "Add the rest of the water. Simmer 10–15 minutes, until the vegetables are soft.",
-        "Add the kale, cabbage, and lemon juice for the last 2–3 minutes."
-      ]
-    }
-  },
-  {
     "title": "Coleslaw",
     "external_links": [
       {
@@ -1521,20 +1362,6 @@
     ],
     "picture_links": [],
     "quick_recipe": "4 cups shredded cabbage\n1 carrot, shredded\n1/3 cup mayonnaise\n1 tablespoon apple cider vinegar\n1 teaspoon Dijon mustard\n1 teaspoon sugar or honey\nsalt and pepper\n\nWhisk the dressing\nToss with the cabbage and carrot\nChill 30 minutes",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Corn",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1jtaQymLiWybN0sTCawUTaAwrqtFLZzV3Czzxn0AF2oI/edit?tab=t.0"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]On the Cob:[[/u]]\nBoil on stovetop\nCrisp-tender corn: 4-6 minutes\nSofter corn: 6-8 minutes",
     "has_quick_recipe": true,
     "note": null
   },
@@ -1692,67 +1519,6 @@
     }
   },
   {
-    "title": "Fermented Beets",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://ladyleeshome.com/fermenting-beets/#mv-creation-102-jtr"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/15kRKR4_0RRMYKk8J42cGeGj-7YCiYEWycnZd4gwGxbA/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "enough beets to fill a quart jar\n1 tablespoon mustard seeds\n1 tablespoon salt per cup of non-chlorinated water\n\nPeel and slice the beets\nPack the jar, leaving 1–1 1/2 inches of headspace. Add the mustard seeds\nDissolve the salt in water and pour it over the beets. Keep them submerged\nFerment at room temperature a few days, until bubbly. Burp the jar daily if it is sealed tight",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Fermented Onions",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.youtube.com/watch?v=pRQzusfirJ8&ab_channel=CleanFoodLiving"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1bFhKV_3kmTooPyjoOEYTv-veDe37gjcbdIOsTgu_cg8/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "2 onions, sliced\n1 tablespoon salt\n2 cups water\n1 clove garlic\npeppercorns, optional\n\nDissolve the salt in the water\nPack the onions and garlic in a jar. Cover with brine and keep them submerged\nFerment at room temperature 5–7 days. Burp the jar daily\nRefrigerate",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Fermented Pickles with Garlic and Dill",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.feastingathome.com/fermented-pickles/"
-      },
-      {
-        "text": "Recipe_2",
-        "url": "https://cleanfoodliving.net/fermented-pickles/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/13Oo-Qp-MAFQG7GiXexb9WfkjP_PUPKAo5s6GpQTLwBo/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 pound small cucumbers\n3 tablespoons salt\n1 quart water\n4 cloves garlic\na handful of dill\n\nDissolve the salt in the water\nPack the cucumbers, garlic, and dill in a jar. Cover with brine and keep them submerged\nFerment at room temperature 3–7 days, until sour. Burp daily\nRefrigerate",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
     "title": "Flour Tortillas",
     "external_links": [
       {
@@ -1885,20 +1651,6 @@
     ],
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 pound frozen vegetables\n1 tablespoon olive oil\n1 onion, diced\n1 tablespoon + 1 teaspoon minced garlic\n4 to 6 cups broth or water\nsalt and pepper\n\n[[u]]Option 1: Broth[[/u]]\nUse vegetable or chicken broth.\nSauté the onion and garlic in the oil for a few minutes.\nPour in the broth and add the frozen vegetables straight from the freezer. A can of diced tomatoes is optional.\nSimmer 10 to 15 minutes, until the vegetables are tender, then season with salt and pepper.\n\n[[u]]Option 2: Water[[/u]]\nUse water, and boost it so the soup does not taste thin.\nDissolve bouillon in the water, or add a splash of soy sauce, Worcestershire, nutritional yeast, or a spoon of miso.\nSauté plenty of onion and garlic first, and add a spoon of tomato paste or a can of diced tomatoes.\nSeason with Italian seasoning, a bay leaf, thyme, or smoked paprika, plus salt and pepper.\nFinish with a squeeze of lemon or a splash of vinegar.\n\n[[u]]Add-ins:[[/u]]\nStir in canned beans, cooked rice, pasta, or diced potatoes.\nBlend the soup and finish with coconut milk, cream, or blended cashews.\nAdd leafy greens near the end so they stay bright.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Garbanzo Beans",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1BrRzlXXKrjb8P8JC0itvIn5ba1n40CVGDBWys4ahaDY/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 pound dried chickpeas\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with fresh water. Add the salt and aromatics\nSimmer 1 1/2–2 hours, until tender",
     "has_quick_recipe": true,
     "note": null
   },
@@ -2092,29 +1844,6 @@
     ],
     "picture_links": [],
     "quick_recipe": "Oven: 400 deg\nTime: 12-15 minutes",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Harissa Butter Beans",
-    "external_links": [
-      {
-        "text": "Video",
-        "url": "https://www.youtube.com/watch?v=9MSNo0tsMPY"
-      },
-      {
-        "text": "Recipe",
-        "url": "https://www.sweetgreensvegan.com/recipecards1/creamyharissabutterbeans"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/19Qf8skOPcSOry1IOcA3HF9tODaX-DBW38a4o8QhStWg/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "2 cans butter beans, drained\n2 tablespoons olive oil\n3 cloves garlic\n2 tablespoons harissa\n1/2 cup coconut milk or water\n1 tablespoon lemon juice\nsalt\nparsley or cilantro\n\nCook the garlic in the oil. Stir in the harissa\nAdd the beans and coconut milk. Simmer 8–10 minutes\nFinish with lemon juice and herbs",
     "has_quick_recipe": true,
     "note": null
   },
@@ -2338,25 +2067,6 @@
     }
   },
   {
-    "title": "Kanji",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.indishious.com/en/recipes/kanji/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1TXcKFImtNQves7x1wYuu05bQvJU7p1RSULJQdyS9ZnQ/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "2 carrots, cut into sticks\n1 beet, cut into sticks\n1 tablespoon mustard seeds\n1 tablespoon salt\n4 cups water\n\nCrush the mustard seeds\nStir the salt into the water. Add the vegetables and mustard\nCover loosely and ferment at room temperature 3–5 days, until tangy\nRefrigerate",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
     "title": "Kefir Water (Probiotic Drink)",
     "external_links": [],
     "google_doc_links": [
@@ -2371,25 +2081,6 @@
     ],
     "picture_links": [],
     "quick_recipe": "a little less than 1 cup sugar\n3 dates\n1 tablespoon molasses\n2 very ripe bananas\nspring water, to fill a gallon jar\nwater kefir grains\n\nAdd the sugar, dates, molasses, and bananas to the jar\nFill with spring water. Cover with a towel and keep it dark\nFerment at 75 degrees for 3 days",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Kombucha",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.reddit.com/r/Kombucha/comments/5b1ztm/reddit_master_kombucha_recipe/?rdt=61632"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1WYPu8RcRjSLychGbHj9WOObuCtxNR_hpugszGaXODPc/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 gallon water\n1 cup sugar\n8 bags black tea\n1 scoby and 2 cups starter kombucha\n\nBoil the water and sugar. Steep the tea, then cool to room temperature\nAdd the starter and scoby. Cover with a cloth\nFerment 7–14 days, until it tastes as tart as you want\nBottle with a little fruit or juice for 2–3 days, then refrigerate",
     "has_quick_recipe": true,
     "note": null
   },
@@ -2409,25 +2100,6 @@
     ],
     "picture_links": [],
     "quick_recipe": "1 pound chicken, bite-size\n1/2 cup potato starch or cornstarch\nsalt\noil, for frying\n2 tablespoons gochujang\n2 tablespoons honey\n1 tablespoon soy sauce\n1 tablespoon ketchup\n2 cloves garlic\nsesame seeds\n\nToss the chicken with salt and starch\nFry at 350 degrees until crisp, about 4–5 minutes\nSimmer the gochujang, honey, soy sauce, ketchup, and garlic\nToss the chicken in the sauce and sprinkle with sesame seeds",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Kvass (Probiotic Drink)",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.thechoppingblock.com/blog/kvass-sweet-refreshing-and-good-for-your-gut"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1fICvcZn7VaVOzKzRS-vOJsiK7yjpsy2ilkNZ5NCnpbA/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 pound fresh fruit or fruit scraps\n1/4 cup sugar\n3–4 cups water\n\nPut the fruit in a clean jar\nDissolve the sugar in the water and pour it over the fruit\nFerment at room temperature 1–4 days, stirring daily\nRefrigerate",
     "has_quick_recipe": true,
     "note": null
   },
@@ -2771,48 +2443,6 @@
     "note": null
   },
   {
-    "title": "Pickled Red Onions",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.youtube.com/watch?v=ifRpwe3wiJU&ab_channel=Smokin%27Joe%27sPitBBQ"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/13d-i6SNTt6yHlUi1D6E51q4fngCM5tTdGhvqItyakc8/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 red onion, thinly sliced\n1/2 cup vinegar\n1/2 cup water\n1 tablespoon sugar\n1 teaspoon salt\n\nHeat the vinegar, water, sugar, and salt until dissolved\nPour over the onion\nCool, then refrigerate at least 30 minutes",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Pickles",
-    "external_links": [
-      {
-        "text": "Garlic and Dill",
-        "url": "https://www.feastingathome.com/fermented-pickles/"
-      },
-      {
-        "text": "Sweet Pickles",
-        "url": "https://myfermentedfoods.com/sweet-pickle-recipe/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1ZLkNy4aVj9uUIg5N7kaqOhn5koP0fNI3tz07yKf4IFA/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 1/4 cups distilled white vinegar\n3 tablespoons kosher salt\n2 tablespoons sugar\n2 cups cold water\n1 3/4–2 pounds Kirby cucumbers, halved or speared\n2 tablespoons coriander seeds\n6 garlic cloves, halved\n1 teaspoon mustard seeds\n1/4 teaspoon red pepper flakes\n16 dill sprigs\n\nHeat the vinegar, salt, and sugar until dissolved. Stir in the cold water and chill\nPack the cucumbers, spices, and brine into two quart jars\nRefrigerate about 24 hours\nKeeps about 1 month",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
     "title": "Pierogi",
     "external_links": [
       {
@@ -2828,25 +2458,6 @@
     ],
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n6 cups All-Purpose Flour\n2 large Eggs, beaten\n6 tablespoons Olive oil\n2 teaspoons Salt\n2 cups Cold Water, divided\n3 ¾ pounds Baking (or Russet) Potatoes\n1 medium White Onion, finely diced\n⅓ cup Salted Butter, softened and divided\n4 ½ cups Shredded Cheddar Cheese\nSalt, to taste\nWhite Pepper, to taste, OR Black Pepper, very fine\n1 Onion, thinly sliced\n3 tablespoons salted butter, or as needed, for frying\nSour Cream (optional, for serving)\n\n[[u]]Instructions:[[/u]]\n[[u]]Dough:[[/u]]\n  In a large bowl add:\n    Flour\n    Eggs\n    Oil\n    Salt\n    1 ½ cups of water.\n  Mix well to form a dough, adding more water if needed.\n  Knead the dough on a flat surface for about 4 to 5 minutes or until it becomes smooth and pliable.\n  Cover the dough with plastic wrap and let it rest at room temperature for at least 30 minutes - 1 hour.\n[[u]]Filling:[[/u]]\n  Peel the potatoes and cut them into 2-inch cubes.\n  Place them in a large pot of salted water and bring to a boil.\n  Cook the potatoes for 15 minutes or until fork tender.\n  While the potatoes are cooking, in a medium skillet over medium-low heat, cook the onions in 2 tablespoons butter until tender without browning.\n  Once the potatoes are cooked:\n    Place them in a large bowl and mash them.\n    Add:\n      Onions\n      Cheese\n      Remaining butter.\n    Continue mashing until the potatoes become very smooth.\n    Note: Taste filling and season with salt and pepper to taste.\n[[u]]Assembly:[[/u]]\n  Using half of the dough, roll it out ⅛\" thick.\n  Cut out circles of dough using a 3\" cookie or biscuit cutter.\n  Note: A second option for the dough is to pinch off a piece and roll it into a circle about 3 inches in diameter and ⅛ inch thick (I weigh all of my dough and divide it into 65 equal pieces).\n  Scoop 1 ½ tablespoons of filling and roll into a ball, place on the pierogi dough. Fold the dough over to form a semi-circle and pinch the edges closed. Place on a baking sheet. Repeat.\n    Note: Ensure the part pinched together is pinched quite thin, so the dough isn’t too thick. Pinch the edge so it is about the same thickness as the dough. You can trim the excess with kitchen scissors if desired.\n  Note: The pierogi can either be cooked or frozen at this point.\n[[u]]Cook:[[/u]]\n  Heat 3 tablespoons butter in a large skillet.\n  Add diced onions and cook on medium-low heat until tender.\n  Remove onions from the pan and set aside for serving.\n  Bring a large pot of salted water to a boil.\n  Gently add pierogies and cook until they float, about 2 to 4 minutes.\n  Remove with a slotted spoon.\n  Transfer pierogies to the hot skillet (adding more butter if needed) and cook until browned on each side, about 5 minutes.\nServe warm with onions and sour cream.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Pinto Beans",
-    "external_links": [
-      {
-        "text": "Stove Top Recipe",
-        "url": "https://www.isabeleats.com/how-to-cook-pinto-beans-on-the-stove/#recipe"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1pCV-8ggG5nmmS2n8nFtBlZNLyOFhZ1-gtU64jnl5v5g/edit?tab=t.0"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "Before cooking:\nLook through the dried beans and pick out anything that doesn’t look like a bean (sometimes a rock or something else from the bulk aisle sneaks in).\nSoak the beans for at least 8 hours\n\nStovetop:\nPlace the soaked, drained, and rinsed pinto beans into a large pot.\nAdd salt, bay leaf, garlic cloves, and onion half.\nCover with 2 inches of water.\nBring to a boil.\nReduce the heat and simmer until the beans reach your desired softness, 45 to 60 minutes.\n\nRoasting:\nAfter cooking the beans via stovetop:\n  Oven: 400 degrees\n  Time: 20 - 30 minutes",
     "has_quick_recipe": true,
     "note": null
   },
@@ -2885,25 +2496,6 @@
     ],
     "picture_links": [],
     "quick_recipe": "2 pounds potatoes, cubed\n4 hard-boiled eggs, chopped\n1/2 cup mayonnaise\n1 tablespoon yellow mustard\n2 ribs celery, diced\n1/4 cup diced onion or pickles\nsalt and pepper\n\nBoil the potatoes until tender. Cool\nStir in the eggs, mayonnaise, mustard, celery, onion, salt, and pepper\nChill",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Potatoes (French Fries)",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.delish.com/cooking/recipe-ideas/a35769848/oven-baked-fries-recipe/?utm_source=google&utm_medium=cpc&utm_campaign=mgu_ga_del_md_dsa_prog_org_us_23653384253&gad_source=1&gad_campaignid=23653384253&gbraid=0AAAAACq-IPxXljnjaQZoRGgd-kpmEyW7r&gclid=Cj0KCQjwsdnNBhC4ARIsAA_3heinKNozT_prao-SNWkY4zU6jJR2v3yY-8DNxUepIxHH5mQIpp315cgaAlU-EALw_wcB"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1HDUOAOd2sNd3RJK90rcPbDdt84lafgtvunAnaAnjN9A/edit?tab=t.0"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "Brush baking sheet with 1 tablespoon olive oil\nOven: 375 deg\nTime: 45 minutes\n  Flip halfway through",
     "has_quick_recipe": true,
     "note": null
   },
@@ -3231,47 +2823,6 @@
     }
   },
   {
-    "title": "Salsa Verde Fresca",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Jason_Recipe",
-        "url": "https://docs.google.com/document/d/1B_nSxTaNhwCKD0QwQ4AFn0xVb9sjpaA70g6_-7MIx8Q/edit"
-      },
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1-XojZoApxBecLN-AYvV9Fq9P79fBRpC22W-IqiI3KCE/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 pound tomatillos, husked\n1 jalapeño\n1/2 onion\n2 cloves garlic\n1 cup cilantro\njuice of 1 lime\nsalt\n\nBoil or roast the tomatillos and jalapeño until soft\nBlend with the onion, garlic, cilantro, lime, and salt",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Sauerkraut",
-    "external_links": [
-      {
-        "text": "Tyler Tolman Recipe",
-        "url": "https://www.tylertolman.com/sauerkraut-fermented-food-that-restores-gut-flora/"
-      },
-      {
-        "text": "Food Smart Colorado",
-        "url": "https://foodsmartcolorado.colostate.edu/recipes/preservation/understanding-and-making-sauerkraut/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1LxQEtK7tcYZXMlSHSUZGQl2NJCXeagQhZwU7RXQgzRU/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 small cabbage, about 2 pounds\n1 tablespoon salt\n\nShred the cabbage and toss it with the salt\nMassage until it releases liquid\nPack it into a jar until the brine covers it. Keep it submerged\nFerment at room temperature 1–4 weeks, until sour. Burp daily\nRefrigerate",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
     "title": "Sesame Chicken",
     "external_links": [
       {
@@ -3377,33 +2928,6 @@
     ],
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 pounds Baby Gold Potatoes\n4 tablespoons Unsalted Butter\n2 minced Garlic Cloves\n6 ounces Shredded Cheddar Cheese\n4 strips cooked Bacon, chopped\n2 tablespoons thinly sliced Chives\nSalt, to taste\nPepper, to taste\n\n[[u]]Instructions:[[/u]]\nPlace potatoes into a large pot and fill with water until potatoes are completely submerged.\nSeason with 2 tablespoons salt.\nPlace pot over high heat and boil potatoes until barely fork tender, about 12-15 minutes (once water begins to boil).\nDrain potatoes into a colander and set aside.\nPreheat oven to 400˚F.\nIn a small saucepan, melt butter over medium heat.\nAdd garlic and gently fry for 30 seconds. Remove from heat.\nBrush bottom of sheet pan with garlic butter.\nAdd potatoes to sheet pan in a single layer\nGently ‘smash’ each one until flat.\nBrush tops of potatoes with remaining garlic butter.\nTransfer baking sheet to oven and roast for 15 minutes.\nRemove sheet pan from oven and:\n  Flip each potato.\n  Top each potato with a small amount of shredded cheese and chopped bacon.\nPlace sheet pan back into oven until cheese melts, 5 to 6 minutes.\nTop each potato with sliced chives and lightly season with salt and pepper.\nServe.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Sourdough Bread",
-    "external_links": [
-      {
-        "text": "Sourdough Starter Recipe  ScratchMadeSouthern",
-        "url": "https://scratchmadesouthern.com/2024/01/08/sourdough-starter/"
-      },
-      {
-        "text": "Sourdough Bread Recipe",
-        "url": "https://www.theclevercarrot.com/2014/01/sourdough-bread-a-beginners-guide/#sourdough-recipe"
-      },
-      {
-        "text": "Seeded Sourdough",
-        "url": "https://www.theperfectloaf.com/seeded-sourdough/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1TqPjEBYemTrkDKNBkkgLvhjlLfAkeNoYS-kMNuykD80/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1/2 cup active starter\n1 1/2 cups water\n4 cups flour\n2 teaspoons salt\n\nBaked\nMix the starter, water, and flour. Rest 30 minutes\nAdd the salt. Fold the dough every 30 minutes for 2 hours\nRise until puffy, about 4–8 hours\nShape, then refrigerate overnight\nOven: 450 degrees, in a covered pot\nTime: 20 minutes covered, then 20–25 minutes uncovered",
     "has_quick_recipe": true,
     "note": null
   },
@@ -3552,25 +3076,6 @@
     "note": null
   },
   {
-    "title": "Sweet Potato Fries",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://cooking.nytimes.com/recipes/1014647-sweet-potato-fries"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1sNtV0ieAvR8-pIULXId_jRClWWJI9FlIVy3uQEhjv6c/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 pounds Sweet Potatoes, peeled\n2 tablespoons Olive Oil\n1 teaspoon Garlic Powder\n1 teaspoon Paprika\n1 teaspoon Salt\n1/2 teaspoon Black Pepper\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 400°F.\nCut the sweet potatoes into sticks about 1/4 to 1/2 inch wide and 3 inches long.\nToss the sticks with the olive oil.\nMix the garlic powder, paprika, salt, and pepper, then toss that with the potatoes.\nSpread them in one layer on 2 rimmed baking sheets.\nBake until the bottoms are brown and crisp, about 15 minutes. Flip and bake until the other side is crisp, about 10 minutes.\nServe hot.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
     "title": "Taco Soup",
     "external_links": [],
     "google_doc_links": [
@@ -3585,44 +3090,6 @@
     "note": null
   },
   {
-    "title": "Taqueria Style Pickled Jalapeños",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.youtube.com/watch?v=Il8fMQltlJ0&ab_channel=TheFrugalChef"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1SOQ-bHQuIxBAsTua7gdB7AXwPK-FatT8Cs53rnM7c2I/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "8 jalapeños, sliced\n1/2 onion, sliced\n1 carrot, sliced\n1 cup vinegar\n1 cup water\n1 tablespoon salt\n1 teaspoon oregano\n1 tablespoon oil\n\nSear the jalapeños in the oil\nAdd the onion, carrot, vinegar, water, salt, and oregano\nSimmer 5 minutes\nCool and refrigerate",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Tater Tots",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://damndelicious.net/2015/04/10/homemade-tater-tots/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1L8V5L1Kgxf7RHeKvQSOiNuBHMJcuSgWcGDa06iL2Jz0/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "2 large potatoes\n1 teaspoon salt\n1 tablespoon oil\n\nBaked\nGrate the potatoes and squeeze out the water\nToss with salt and oil. Form into tots\nOven: 425 degrees\nTime: 20–25 minutes, flip halfway",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
     "title": "Tilapia",
     "external_links": [],
     "google_doc_links": [
@@ -3633,25 +3100,6 @@
     ],
     "picture_links": [],
     "quick_recipe": "Oven:\n375 deg - 14-16 min\n400 deg - 10-12 min",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Tofu",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.loveandlemons.com/how-to-cook-tofu/#wprm-recipe-container-42518"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1K_AmGzd410XWpUBY0ysX0fUGK6b0dUr4fPaQOMEBF2w/edit?tab=t.0"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Preparation:[[/u]]\nPress tofu hard (minimum of 20–30 minutes)\n  More water removed = more crisp.\nPlace tofu on a plain baking sheet.\nSprinkle tofu with cornstarch and toss gently until lightly coated.\nDrizzle ~½–1 tsp of olive oil on a baking sheet and spread thin.\n  Oil should coat the baking sheet, not the tofu.\n[[u]]Bake in Oven:[[/u]]\nOven: 425 degrees\nTime: 30 minutes",
     "has_quick_recipe": true,
     "note": null
   },
@@ -3784,6 +3232,24 @@
     "note": null
   },
   {
+    "title": "Vegan Black Beans",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Recipe",
+        "url": "https://docs.google.com/document/d/1J9ILnAWqAIRRYXkrO9iVRC_MoPPtb0hZHt3ih5nXHos/edit?tab=t.0"
+      },
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1tSCvoO24Iw66hugreu54TRXhO1FAGmJSq1CmsWPOTak/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 pound dried black beans\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with a few inches of water. Add the salt and aromatics\nBoil, then simmer 60–90 minutes, until tender",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
     "title": "Vegan Breakfast Sandwiches",
     "external_links": [],
     "google_doc_links": [
@@ -3836,6 +3302,24 @@
     "note": null
   },
   {
+    "title": "Vegan Cauliflower",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Recipe",
+        "url": "https://docs.google.com/document/d/1ddP3yONfE7ymuP7PsYvhdr39foNh9LvNN5g_FrPBUTE/edit?tab=t.0"
+      },
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1gnWmZ7AeCfnZeFEZH80LOL4cQn9LEs5zmwQ33LwWoSo/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 cauliflower, in florets\n1 tablespoon olive oil\nsalt and pepper\n\nBaked\nToss the florets with oil, salt, and pepper\nOven: 425 degrees\nTime: 20–25 minutes, until browned",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
     "title": "Vegan Chickpea Curry",
     "external_links": [
       {
@@ -3855,6 +3339,25 @@
     "note": null
   },
   {
+    "title": "Vegan Chickpeas",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.inspiredtaste.net/26952/how-to-cook-dried-chickpeas/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1FCRUQDJVCyeINIYDLWPx93AaiOxl6ATlSxduawrap28/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "Before cooking:\nLook through the dried beans and pick out anything that doesn’t look like a bean (sometimes a rock or something else from the bulk aisle sneaks in).\nSoak the beans for at least 8 hours\n\nStovetop:\nPlace the soaked, drained, and rinsed chickpeas into a large pot.\nAdd salt, bay leaf, garlic cloves, and onion half.\nCover with several inches of water.\nBring to a boil.\nReduce the heat and simmer until the beans reach your desired softness, 1 ½ to 2 hours.\n  For firmer beans, perfect for salads, simmer with the lid off.\n  For softer, creamier beans, ideal for hummus, simmer with the lid slightly ajar.\n\nRoasting:\nAfter cooking the beans via stovetop:\n  Oven: 425 degrees\n  Time: 25 - 35 minutes",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
     "title": "Vegan Chocolate Chip Cookies",
     "external_links": [
       {
@@ -3870,6 +3373,124 @@
     ],
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 tablespoon ground Flaxseed\n2 1/2 tablespoons Water\n1/2 cup vegan Butter, softened\n1 1/4 cups packed Brown Sugar\n2 teaspoons Vanilla\n1 1/2 cups Flour\n2 teaspoons Cornstarch\n1 teaspoon Baking Soda\n1/4 teaspoon Salt\n1 cup vegan Chocolate Chips\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 350°F and line two baking sheets.\nStir the flaxseed and water. Let it sit while you mix.\nBeat the vegan butter and brown sugar 1 to 2 minutes. Mix in the vanilla and flax mixture.\nMix in the flour, cornstarch, baking soda, and salt just until combined. Stir in the chocolate chips.\nRoll 1 to 2 tablespoon balls onto the pans.\nBake 10 minutes, until barely golden at the edges. Cool 5 minutes on the pan.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Cleansing Detox Soup",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.theglowingfridge.com/cleansing-detox-soup/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1ODJCiNgDJVLCQjvuqaNPRJjEgT6PA29gD7A9lzhd9KY/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1/4 cup water (or vegetable broth)\n1/2 of a red onion, diced\n2 cloves garlic, minced\n3 celery stalks, diced\n3 medium carrots, diced\n1 small head of broccoli, florets\n1 cup chopped tomatoes\n1 tablespoon fresh ginger, peeled and minced\n1 teaspoon turmeric (I used powdered)\n1/4 teaspoon cinnamon\n1/8 teaspoon cayenne pepper, or to taste (optional)\nfine-grain sea salt and black pepper, to taste\n6 cup water (or 4 cups vegetable broth + 2 cups water)\n2 cup kale, de-stemmed and torn in pieces\n1 cup purple cabbage, chopped\n1/2 ce from 1/2 of a small lemon (or a whole lemon, depending how much lemon flavor you prefer)\n\nCook the onion and garlic in a little water for 2 minutes.\nAdd the celery, carrots, broccoli, tomatoes, and ginger. Cook 3 minutes.\nStir in the turmeric, cinnamon, cayenne, salt, and pepper.\nAdd the rest of the water. Simmer 10–15 minutes, until the vegetables are soft.\nAdd the kale, cabbage, and lemon juice for the last 2–3 minutes.",
+    "has_quick_recipe": true,
+    "note": null,
+    "scalable": {
+      "servings": 4,
+      "yieldLabel": "Servings",
+      "ingredients": [
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "name": "water (or vegetable broth)"
+        },
+        {
+          "amount": 0.5,
+          "name": "of a red onion, diced"
+        },
+        {
+          "amount": 2,
+          "name": "cloves garlic, minced"
+        },
+        {
+          "amount": 3,
+          "name": "celery stalks, diced"
+        },
+        {
+          "amount": 3,
+          "name": "medium carrots, diced"
+        },
+        {
+          "amount": 1,
+          "name": "small head of broccoli, florets"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "name": "chopped tomatoes"
+        },
+        {
+          "amount": 1,
+          "unit": "tablespoon",
+          "name": "fresh ginger, peeled and minced"
+        },
+        {
+          "amount": 1,
+          "unit": "teaspoon",
+          "name": "turmeric (I used powdered)"
+        },
+        {
+          "amount": 0.25,
+          "unit": "teaspoon",
+          "name": "cinnamon"
+        },
+        {
+          "amount": 0.125,
+          "unit": "teaspoon",
+          "name": "cayenne pepper, or to taste (optional)"
+        },
+        {
+          "name": "fine-grain sea salt and black pepper, to taste"
+        },
+        {
+          "amount": 6,
+          "unit": "cup",
+          "name": "water (or 4 cups vegetable broth + 2 cups water)"
+        },
+        {
+          "amount": 2,
+          "unit": "cup",
+          "name": "kale, de-stemmed and torn in pieces"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "name": "purple cabbage, chopped"
+        },
+        {
+          "amount": 0.5,
+          "name": "ce from 1/2 of a small lemon (or a whole lemon, depending how much lemon flavor you prefer)"
+        }
+      ],
+      "steps": [
+        "Cook the onion and garlic in a little water for 2 minutes.",
+        "Add the celery, carrots, broccoli, tomatoes, and ginger. Cook 3 minutes.",
+        "Stir in the turmeric, cinnamon, cayenne, salt, and pepper.",
+        "Add the rest of the water. Simmer 10–15 minutes, until the vegetables are soft.",
+        "Add the kale, cabbage, and lemon juice for the last 2–3 minutes."
+      ]
+    }
+  },
+  {
+    "title": "Vegan Corn",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1jtaQymLiWybN0sTCawUTaAwrqtFLZzV3Czzxn0AF2oI/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]On the Cob:[[/u]]\nBoil on stovetop\nCrisp-tender corn: 4-6 minutes\nSofter corn: 6-8 minutes",
     "has_quick_recipe": true,
     "note": null
   },
@@ -4005,6 +3626,161 @@
     }
   },
   {
+    "title": "Vegan Fermented Beets",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://ladyleeshome.com/fermenting-beets/#mv-creation-102-jtr"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/15kRKR4_0RRMYKk8J42cGeGj-7YCiYEWycnZd4gwGxbA/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "enough beets to fill a quart jar\n1 tablespoon mustard seeds\n1 tablespoon salt per cup of non-chlorinated water\n\nPeel and slice the beets\nPack the jar, leaving 1–1 1/2 inches of headspace. Add the mustard seeds\nDissolve the salt in water and pour it over the beets. Keep them submerged\nFerment at room temperature a few days, until bubbly. Burp the jar daily if it is sealed tight",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Fermented Onions",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.youtube.com/watch?v=pRQzusfirJ8&ab_channel=CleanFoodLiving"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1bFhKV_3kmTooPyjoOEYTv-veDe37gjcbdIOsTgu_cg8/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "2 onions, sliced\n1 tablespoon salt\n2 cups water\n1 clove garlic\npeppercorns, optional\n\nDissolve the salt in the water\nPack the onions and garlic in a jar. Cover with brine and keep them submerged\nFerment at room temperature 5–7 days. Burp the jar daily\nRefrigerate",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Fermented Pickles with Garlic and Dill",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.feastingathome.com/fermented-pickles/"
+      },
+      {
+        "text": "Recipe_2",
+        "url": "https://cleanfoodliving.net/fermented-pickles/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/13Oo-Qp-MAFQG7GiXexb9WfkjP_PUPKAo5s6GpQTLwBo/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 pound small cucumbers\n3 tablespoons salt\n1 quart water\n4 cloves garlic\na handful of dill\n\nDissolve the salt in the water\nPack the cucumbers, garlic, and dill in a jar. Cover with brine and keep them submerged\nFerment at room temperature 3–7 days, until sour. Burp daily\nRefrigerate",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Garbanzo Beans",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1BrRzlXXKrjb8P8JC0itvIn5ba1n40CVGDBWys4ahaDY/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 pound dried chickpeas\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with fresh water. Add the salt and aromatics\nSimmer 1 1/2–2 hours, until tender",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Harissa Butter Beans",
+    "external_links": [
+      {
+        "text": "Video",
+        "url": "https://www.youtube.com/watch?v=9MSNo0tsMPY"
+      },
+      {
+        "text": "Recipe",
+        "url": "https://www.sweetgreensvegan.com/recipecards1/creamyharissabutterbeans"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/19Qf8skOPcSOry1IOcA3HF9tODaX-DBW38a4o8QhStWg/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "2 cans butter beans, drained\n2 tablespoons olive oil\n3 cloves garlic\n2 tablespoons harissa\n1/2 cup coconut milk or water\n1 tablespoon lemon juice\nsalt\nparsley or cilantro\n\nCook the garlic in the oil. Stir in the harissa\nAdd the beans and coconut milk. Simmer 8–10 minutes\nFinish with lemon juice and herbs",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Kanji",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.indishious.com/en/recipes/kanji/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1TXcKFImtNQves7x1wYuu05bQvJU7p1RSULJQdyS9ZnQ/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "2 carrots, cut into sticks\n1 beet, cut into sticks\n1 tablespoon mustard seeds\n1 tablespoon salt\n4 cups water\n\nCrush the mustard seeds\nStir the salt into the water. Add the vegetables and mustard\nCover loosely and ferment at room temperature 3–5 days, until tangy\nRefrigerate",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Kombucha",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.reddit.com/r/Kombucha/comments/5b1ztm/reddit_master_kombucha_recipe/?rdt=61632"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1WYPu8RcRjSLychGbHj9WOObuCtxNR_hpugszGaXODPc/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 gallon water\n1 cup sugar\n8 bags black tea\n1 scoby and 2 cups starter kombucha\n\nBoil the water and sugar. Steep the tea, then cool to room temperature\nAdd the starter and scoby. Cover with a cloth\nFerment 7–14 days, until it tastes as tart as you want\nBottle with a little fruit or juice for 2–3 days, then refrigerate",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Kvass (Probiotic Drink)",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.thechoppingblock.com/blog/kvass-sweet-refreshing-and-good-for-your-gut"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1fICvcZn7VaVOzKzRS-vOJsiK7yjpsy2ilkNZ5NCnpbA/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 pound fresh fruit or fruit scraps\n1/4 cup sugar\n3–4 cups water\n\nPut the fruit in a clean jar\nDissolve the sugar in the water and pour it over the fruit\nFerment at room temperature 1–4 days, stirring daily\nRefrigerate",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
     "title": "Vegan Lentil Soup",
     "external_links": [
       {
@@ -4062,6 +3838,86 @@
     "note": null
   },
   {
+    "title": "Vegan Pickled Red Onions",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.youtube.com/watch?v=ifRpwe3wiJU&ab_channel=Smokin%27Joe%27sPitBBQ"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/13d-i6SNTt6yHlUi1D6E51q4fngCM5tTdGhvqItyakc8/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 red onion, thinly sliced\n1/2 cup vinegar\n1/2 cup water\n1 tablespoon sugar\n1 teaspoon salt\n\nHeat the vinegar, water, sugar, and salt until dissolved\nPour over the onion\nCool, then refrigerate at least 30 minutes",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Pickles",
+    "external_links": [
+      {
+        "text": "Garlic and Dill",
+        "url": "https://www.feastingathome.com/fermented-pickles/"
+      },
+      {
+        "text": "Sweet Pickles",
+        "url": "https://myfermentedfoods.com/sweet-pickle-recipe/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1ZLkNy4aVj9uUIg5N7kaqOhn5koP0fNI3tz07yKf4IFA/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 1/4 cups distilled white vinegar\n3 tablespoons kosher salt\n2 tablespoons sugar\n2 cups cold water\n1 3/4–2 pounds Kirby cucumbers, halved or speared\n2 tablespoons coriander seeds\n6 garlic cloves, halved\n1 teaspoon mustard seeds\n1/4 teaspoon red pepper flakes\n16 dill sprigs\n\nHeat the vinegar, salt, and sugar until dissolved. Stir in the cold water and chill\nPack the cucumbers, spices, and brine into two quart jars\nRefrigerate about 24 hours\nKeeps about 1 month",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Pinto Beans",
+    "external_links": [
+      {
+        "text": "Stove Top Recipe",
+        "url": "https://www.isabeleats.com/how-to-cook-pinto-beans-on-the-stove/#recipe"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1pCV-8ggG5nmmS2n8nFtBlZNLyOFhZ1-gtU64jnl5v5g/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "Before cooking:\nLook through the dried beans and pick out anything that doesn’t look like a bean (sometimes a rock or something else from the bulk aisle sneaks in).\nSoak the beans for at least 8 hours\n\nStovetop:\nPlace the soaked, drained, and rinsed pinto beans into a large pot.\nAdd salt, bay leaf, garlic cloves, and onion half.\nCover with 2 inches of water.\nBring to a boil.\nReduce the heat and simmer until the beans reach your desired softness, 45 to 60 minutes.\n\nRoasting:\nAfter cooking the beans via stovetop:\n  Oven: 400 degrees\n  Time: 20 - 30 minutes",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Potatoes (French Fries)",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.delish.com/cooking/recipe-ideas/a35769848/oven-baked-fries-recipe/?utm_source=google&utm_medium=cpc&utm_campaign=mgu_ga_del_md_dsa_prog_org_us_23653384253&gad_source=1&gad_campaignid=23653384253&gbraid=0AAAAACq-IPxXljnjaQZoRGgd-kpmEyW7r&gclid=Cj0KCQjwsdnNBhC4ARIsAA_3heinKNozT_prao-SNWkY4zU6jJR2v3yY-8DNxUepIxHH5mQIpp315cgaAlU-EALw_wcB"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1HDUOAOd2sNd3RJK90rcPbDdt84lafgtvunAnaAnjN9A/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "Brush baking sheet with 1 tablespoon olive oil\nOven: 375 deg\nTime: 45 minutes\n  Flip halfway through",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
     "title": "Vegan Recipe Websites",
     "external_links": [
       {
@@ -4094,6 +3950,47 @@
     "note": null
   },
   {
+    "title": "Vegan Salsa Verde Fresca",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Jason_Recipe",
+        "url": "https://docs.google.com/document/d/1B_nSxTaNhwCKD0QwQ4AFn0xVb9sjpaA70g6_-7MIx8Q/edit"
+      },
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1-XojZoApxBecLN-AYvV9Fq9P79fBRpC22W-IqiI3KCE/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 pound tomatillos, husked\n1 jalapeño\n1/2 onion\n2 cloves garlic\n1 cup cilantro\njuice of 1 lime\nsalt\n\nBoil or roast the tomatillos and jalapeño until soft\nBlend with the onion, garlic, cilantro, lime, and salt",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Sauerkraut",
+    "external_links": [
+      {
+        "text": "Tyler Tolman Recipe",
+        "url": "https://www.tylertolman.com/sauerkraut-fermented-food-that-restores-gut-flora/"
+      },
+      {
+        "text": "Food Smart Colorado",
+        "url": "https://foodsmartcolorado.colostate.edu/recipes/preservation/understanding-and-making-sauerkraut/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1LxQEtK7tcYZXMlSHSUZGQl2NJCXeagQhZwU7RXQgzRU/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 small cabbage, about 2 pounds\n1 tablespoon salt\n\nShred the cabbage and toss it with the salt\nMassage until it releases liquid\nPack it into a jar until the brine covers it. Keep it submerged\nFerment at room temperature 1–4 weeks, until sour. Burp daily\nRefrigerate",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
     "title": "Vegan Shepherd's Pie",
     "external_links": [
       {
@@ -4109,6 +4006,33 @@
     ],
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 small head Cauliflower, or 3 cups riced Cauliflower\n1 cup Walnuts\n8 ounces Mushrooms\n2 tablespoons Olive Oil\n1 small Onion, diced\n3 tablespoons Soy Sauce\n1 teaspoon vegan Worcestershire\n1 teaspoon dried Basil\n1 teaspoon Onion Powder\n1/2 teaspoon Garlic Powder\nSalt\n1 cup frozen Peas, thawed\n1 cup frozen Corn, thawed\n7 Russet Potatoes, about 2 1/2 pounds\n1 cup raw Cashews\n3/4 cup Water\n\n[[u]]Instructions:[[/u]]\nBoil the peeled potatoes until tender, about 15 minutes. Drain.\nSoak the cashews in hot water 5 minutes, drain, and blend with 3/4 cup water until smooth. Mash the potatoes with the cashew cream and salt.\nPulse the cauliflower, walnuts, and mushrooms into small pieces. Do not turn them into paste.\nCook the onion in the oil 2 to 3 minutes. Add the cauliflower mixture, soy sauce, Worcestershire, basil, onion powder, and garlic powder. Cook 15 to 20 minutes. Salt to taste.\nHeat the oven to 400°F. Spread the vegetable mixture in a greased 9x13 dish. Add the peas and corn, then the mashed potatoes.\nBake 25 minutes. Broil about 2 minutes if you want the top browner.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Sourdough Bread",
+    "external_links": [
+      {
+        "text": "Sourdough Starter Recipe  ScratchMadeSouthern",
+        "url": "https://scratchmadesouthern.com/2024/01/08/sourdough-starter/"
+      },
+      {
+        "text": "Sourdough Bread Recipe",
+        "url": "https://www.theclevercarrot.com/2014/01/sourdough-bread-a-beginners-guide/#sourdough-recipe"
+      },
+      {
+        "text": "Seeded Sourdough",
+        "url": "https://www.theperfectloaf.com/seeded-sourdough/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1TqPjEBYemTrkDKNBkkgLvhjlLfAkeNoYS-kMNuykD80/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1/2 cup active starter\n1 1/2 cups water\n4 cups flour\n2 teaspoons salt\n\nBaked\nMix the starter, water, and flour. Rest 30 minutes\nAdd the salt. Fold the dough every 30 minutes for 2 hours\nRise until puffy, about 4–8 hours\nShape, then refrigerate overnight\nOven: 450 degrees, in a covered pot\nTime: 20 minutes covered, then 20–25 minutes uncovered",
     "has_quick_recipe": true,
     "note": null
   },
@@ -4147,6 +4071,25 @@
     ],
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 large Sweet Potato\n1 tablespoon Olive Oil, for the potato\n1 teaspoon Paprika\n1/2 teaspoon Garlic Powder\n1/2 teaspoon Salt\n1/2 batch Cilantro Lime Rice, or Mexican cauliflower rice\n1 can Black Beans\n1 teaspoon Mexican Chili Powder (regular chili powder works)\n2 Red Bell Peppers\n1 Red Onion\n1 tablespoon Olive Oil, for the onion and peppers\n1 cup Corn (fire roasted if you have it)\n1 Avocado\n1/2 cup runny Tahini\n1/4 cup Water (more or less; the dressing thickens as it sits)\n1–2 tablespoons Hot Sauce\n1/2 teaspoon Garlic Powder\nJuice of 1/2 Lime or lemon\nSalt\n1 batch Cashew Queso (optional, instead of the tahini dressing)\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 400°F.\nPeel the sweet potato and cut it into large chunks. The skin can stay on.\nToss it with 1 tablespoon of olive oil, the paprika, garlic powder, and salt.\nSpread it on a parchment-lined baking sheet.\nSlice the onion and peppers into thin strips and add them to the sheet.\nDrizzle the other tablespoon of olive oil over the onion and peppers.\nBake 30 minutes, until a fork slides into the potatoes.\nDuring the last 5 minutes, drain the black beans but do not rinse them.\nWarm the beans in a pan with the chili powder and salt over low heat.\nBuild the bowls on the rice. Top with the roasted vegetables, beans, corn, and avocado.\nWhisk the tahini, water, hot sauce, garlic powder, lime juice, and salt. Drizzle it on, or use the cashew queso instead.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Sweet Potato Fries",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://cooking.nytimes.com/recipes/1014647-sweet-potato-fries"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1sNtV0ieAvR8-pIULXId_jRClWWJI9FlIVy3uQEhjv6c/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 pounds Sweet Potatoes, peeled\n2 tablespoons Olive Oil\n1 teaspoon Garlic Powder\n1 teaspoon Paprika\n1 teaspoon Salt\n1/2 teaspoon Black Pepper\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 400°F.\nCut the sweet potatoes into sticks about 1/4 to 1/2 inch wide and 3 inches long.\nToss the sticks with the olive oil.\nMix the garlic powder, paprika, salt, and pepper, then toss that with the potatoes.\nSpread them in one layer on 2 rimmed baking sheets.\nBake until the bottoms are brown and crisp, about 15 minutes. Flip and bake until the other side is crisp, about 10 minutes.\nServe hot.",
     "has_quick_recipe": true,
     "note": null
   },
@@ -4225,6 +4168,63 @@
         "For shells, drape the tortillas over the oven rack. Oven: 400 degrees. Time: 5–7 minutes."
       ]
     }
+  },
+  {
+    "title": "Vegan Taqueria Style Pickled Jalapeños",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.youtube.com/watch?v=Il8fMQltlJ0&ab_channel=TheFrugalChef"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1SOQ-bHQuIxBAsTua7gdB7AXwPK-FatT8Cs53rnM7c2I/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "8 jalapeños, sliced\n1/2 onion, sliced\n1 carrot, sliced\n1 cup vinegar\n1 cup water\n1 tablespoon salt\n1 teaspoon oregano\n1 tablespoon oil\n\nSear the jalapeños in the oil\nAdd the onion, carrot, vinegar, water, salt, and oregano\nSimmer 5 minutes\nCool and refrigerate",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Tater Tots",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://damndelicious.net/2015/04/10/homemade-tater-tots/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1L8V5L1Kgxf7RHeKvQSOiNuBHMJcuSgWcGDa06iL2Jz0/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "2 large potatoes\n1 teaspoon salt\n1 tablespoon oil\n\nBaked\nGrate the potatoes and squeeze out the water\nToss with salt and oil. Form into tots\nOven: 425 degrees\nTime: 20–25 minutes, flip halfway",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Tofu",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.loveandlemons.com/how-to-cook-tofu/#wprm-recipe-container-42518"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1K_AmGzd410XWpUBY0ysX0fUGK6b0dUr4fPaQOMEBF2w/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Preparation:[[/u]]\nPress tofu hard (minimum of 20–30 minutes)\n  More water removed = more crisp.\nPlace tofu on a plain baking sheet.\nSprinkle tofu with cornstarch and toss gently until lightly coated.\nDrizzle ~½–1 tsp of olive oil on a baking sheet and spread thin.\n  Oil should coat the baking sheet, not the tofu.\n[[u]]Bake in Oven:[[/u]]\nOven: 425 degrees\nTime: 30 minutes",
+    "has_quick_recipe": true,
+    "note": null
   },
   {
     "title": "White Chicken Chili",
