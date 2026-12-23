@@ -128,96 +128,6 @@
     "note": null
   },
   {
-    "title": "Balsamic Grilled Vegetable Burgers (Vegan)",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.thefullhelping.com/balsamic-grilled-vegetable-burgers/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1A_q6OnyFHe0L-00H5DCqMmGAgi1hCknc5Mt7QOTqImI/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "For the marinade:\n1/2 cup balsamic vinegar\n1/3 cup olive oil\n2 tablespoons soy sauce, tamari, or liquid aminos\n2 tablespoons maple or agave syrup\n2 teaspoons Italian seasoning or dried oregano\n1–2 cloves minced garlic (optional and to taste)\nFor the burgers:\n2 large or 4 small portobello mushroom caps, stems trimmed and gills removed\n1 small eggplant or 1 baby eggplant, sliced crosswise into 1/2 inch slices\n1 large or 2 small red bell peppers, cut into 2-inch strips\n1 large or 2 small red onions, sliced crosswise into 1/2-inch slices\n4 burger buns, toasted\n\nWhisk the marinade.\nMarinate the vegetables at least 4 hours, or overnight.\nGrill over medium-high, 6–10 minutes, turning until tender.\nOr roast at 425 degrees for 25–35 minutes, flipping halfway.\nPile onto toasted buns.",
-    "has_quick_recipe": true,
-    "note": null,
-    "scalable": {
-      "servings": 4,
-      "yieldLabel": "Servings",
-      "ingredients": [
-        {
-          "header": true,
-          "name": "For the marinade:"
-        },
-        {
-          "amount": 0.5,
-          "unit": "cup",
-          "name": "balsamic vinegar"
-        },
-        {
-          "amount": 0.3333,
-          "unit": "cup",
-          "name": "olive oil"
-        },
-        {
-          "amount": 2,
-          "unit": "tablespoons",
-          "name": "soy sauce, tamari, or liquid aminos"
-        },
-        {
-          "amount": 2,
-          "unit": "tablespoons",
-          "name": "maple or agave syrup"
-        },
-        {
-          "amount": 2,
-          "unit": "teaspoons",
-          "name": "Italian seasoning or dried oregano"
-        },
-        {
-          "amount": 1,
-          "amountTo": 2,
-          "name": "cloves minced garlic (optional and to taste)"
-        },
-        {
-          "header": true,
-          "name": "For the burgers:"
-        },
-        {
-          "amount": 2,
-          "name": "large or 4 small portobello mushroom caps, stems trimmed and gills removed"
-        },
-        {
-          "amount": 1,
-          "name": "small eggplant or 1 baby eggplant, sliced crosswise into 1/2 inch slices"
-        },
-        {
-          "amount": 1,
-          "name": "large or 2 small red bell peppers, cut into 2-inch strips"
-        },
-        {
-          "amount": 1,
-          "name": "large or 2 small red onions, sliced crosswise into 1/2-inch slices"
-        },
-        {
-          "amount": 4,
-          "name": "burger buns, toasted"
-        }
-      ],
-      "steps": [
-        "Whisk the marinade.",
-        "Marinate the vegetables at least 4 hours, or overnight.",
-        "Grill over medium-high, 6–10 minutes, turning until tender.",
-        "Or roast at 425 degrees for 25–35 minutes, flipping halfway.",
-        "Pile onto toasted buns."
-      ]
-    }
-  },
-  {
     "title": "Banana Bread",
     "external_links": [
       {
@@ -505,25 +415,6 @@
     ],
     "picture_links": [],
     "quick_recipe": "1/2 cup butter\n1 cup sugar\n2 eggs\n1 teaspoon vanilla\n1/2 cup cocoa\n1 cup flour\n1/2 teaspoon salt\n1 cup chocolate chips\n\nBaked\nMix the butter, sugar, eggs, and vanilla\nStir in the cocoa, flour, salt, and chips\nOven: 350 degrees\nTime: 8–10 minutes",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Buffalo Cauliflower Wings (Vegan)",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.loveandlemons.com/buffalo-cauliflower-wings/#wprm-recipe-container-66209"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1l5Bh09H8F41NEugDKJ5h5fcz2FRIyku3M6ZLxrIk2D0/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "2/3 cup flour\n1/4 cup cornstarch\n1 teaspoon garlic powder\n1 teaspoon onion powder\n1 teaspoon paprika\n1/2 teaspoon salt\n3/4 cup water\n1 cauliflower, in large florets\nbuffalo sauce\n\nBaked\nWhisk the dry ingredients and water. Coat the florets\nOven: 450 degrees\nTime: 10 minutes, flip, then 10 minutes more\nBrush with buffalo sauce\nTime: 12–15 minutes more, until crisp",
     "has_quick_recipe": true,
     "note": null
   },
@@ -1683,137 +1574,6 @@
     "quick_recipe": "1 onion, chopped\n2 cloves garlic\n1 tablespoon curry powder\n1 butternut squash, peeled and cubed\n4 cups broth\n1/2 cup coconut milk\nsalt\n\nCook the onion and garlic. Stir in the curry powder\nAdd the squash and broth. Simmer until soft\nBlend. Stir in the coconut milk",
     "has_quick_recipe": true,
     "note": null
-  },
-  {
-    "title": "Dumpling Soup (Vegan)",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.drveganblog.com/easy-dumpling-soup/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1ZJjIn3I2jSNTPqFA9iIS9G7mI9fKdMl5tEca15rjfBA/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "Flavor Base:\n1 tbsp curry paste (red, green, or yellow)\n2 cloves garlic (minced)\n1 tsp ginger (grated)\n2 tbsp parsley (finely chopped)\n2 tbsp tahini\n3 tbsp soy sauce\n3 tbsp hot oil (chili oil or neutral oil)\nSoup:\n150 g noodles (cellophane, ramen, udon, or soba 5.3 oz)\n2 heads bok choy (halved or chopped)\n8–10 gyoza (dumplings, fresh or frozen)\n750 ml hot unsalted noodle cooking water\nOptional Toppings:\n30 g Scallions (or 1 oz, thinly sliced)\n1 tbsp Sesame seeds (or 15 g)\n1 tbsp Chili oil or chili crisp (or 15 ml)\nLime wedges\nSeaweed sheets (nori)\n\nPour the hot oil over the garlic and ginger. Stir in the curry paste, parsley, tahini, and soy sauce.\nBoil the noodles. Add the bok choy for the last 2 minutes. Save the cooking water.\nCook the dumplings until tender.\nWhisk about 3 cups of the hot water into the flavor base. Add more to taste.\nDivide the noodles, bok choy, and dumplings. Pour on the broth and add toppings.",
-    "has_quick_recipe": true,
-    "note": null,
-    "scalable": {
-      "servings": 4,
-      "yieldLabel": "Servings",
-      "ingredients": [
-        {
-          "header": true,
-          "name": "Flavor Base:"
-        },
-        {
-          "amount": 1,
-          "unit": "tbsp",
-          "name": "curry paste",
-          "note": "red, green, or yellow"
-        },
-        {
-          "amount": 2,
-          "unit": "cloves",
-          "name": "garlic",
-          "note": "minced"
-        },
-        {
-          "amount": 1,
-          "unit": "tsp",
-          "name": "ginger",
-          "note": "grated"
-        },
-        {
-          "amount": 2,
-          "unit": "tbsp",
-          "name": "parsley",
-          "note": "finely chopped"
-        },
-        {
-          "amount": 2,
-          "unit": "tbsp",
-          "name": "tahini"
-        },
-        {
-          "amount": 3,
-          "unit": "tbsp",
-          "name": "soy sauce"
-        },
-        {
-          "amount": 3,
-          "unit": "tbsp",
-          "name": "hot oil",
-          "note": "chili oil or neutral oil"
-        },
-        {
-          "header": true,
-          "name": "Soup:"
-        },
-        {
-          "amount": 150,
-          "unit": "g",
-          "name": "noodles",
-          "note": "cellophane, ramen, udon, or soba 5.3 oz"
-        },
-        {
-          "amount": 2,
-          "name": "heads bok choy",
-          "note": "halved or chopped"
-        },
-        {
-          "amount": 8,
-          "amountTo": 10,
-          "name": "gyoza",
-          "note": "dumplings, fresh or frozen"
-        },
-        {
-          "amount": 750,
-          "unit": "ml",
-          "name": "hot unsalted noodle cooking water"
-        },
-        {
-          "header": true,
-          "name": "Optional Toppings:"
-        },
-        {
-          "amount": 30,
-          "unit": "g",
-          "name": "Scallions",
-          "note": "or 1 oz, thinly sliced"
-        },
-        {
-          "amount": 1,
-          "unit": "tbsp",
-          "name": "Sesame seeds",
-          "note": "or 15 g"
-        },
-        {
-          "amount": 1,
-          "unit": "tbsp",
-          "name": "Chili oil or chili crisp",
-          "note": "or 15 ml"
-        },
-        {
-          "name": "Lime wedges"
-        },
-        {
-          "name": "Seaweed sheets",
-          "note": "nori"
-        }
-      ],
-      "steps": [
-        "Pour the hot oil over the garlic and ginger. Stir in the curry paste, parsley, tahini, and soy sauce.",
-        "Boil the noodles. Add the bok choy for the last 2 minutes. Save the cooking water.",
-        "Cook the dumplings until tender.",
-        "Whisk about 3 cups of the hot water into the flavor base. Add more to taste.",
-        "Divide the noodles, bok choy, and dumplings. Pour on the broth and add toppings."
-      ]
-    }
   },
   {
     "title": "Dumplings",
@@ -3400,20 +3160,6 @@
     "note": null
   },
   {
-    "title": "Salad (Vegan)",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1g9RKfUOPl7b7CdPlg1tlsjILNjB55clxQMrfwWhjhGs/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "6 cups mixed greens\ncucumber, tomato, or other vegetables\n3 tablespoons olive oil\n1 tablespoon lemon juice or vinegar\n1 teaspoon Dijon mustard\nsalt and pepper\n\nWhisk the oil, lemon juice, mustard, salt, and pepper\nToss with the greens and vegetables",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
     "title": "Salmon",
     "external_links": [
       {
@@ -3806,44 +3552,6 @@
     "note": null
   },
   {
-    "title": "Sweet Potato and Black Bean Tacos (Vegan)",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://cookieandkate.com/sweet-potato-black-bean-tacos/#tasty-recipes-24190-jump-target"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1-OcNYLcSiFlaUPZYkRRXVcZdCneZO2NWzB6qp8dpe94/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "2 sweet potatoes, cubed\n1 tablespoon olive oil\n1 teaspoon chili powder\nsalt\n1 can black beans, drained\n8 tortillas\ncabbage, lime, and avocado\n\nBaked\nToss the sweet potatoes with oil, chili powder, and salt\nOven: 425 degrees\nTime: 25 minutes\nWarm the beans\nFill the tortillas with the potatoes, beans, cabbage, lime, and avocado",
-    "has_quick_recipe": true,
-    "note": "from Mrs. Alcorn: I do not make the avocado-pepita dip too much work for me.  I just cut up avocados to add to the tacos."
-  },
-  {
-    "title": "Sweet Potato Burrito Bowl (Vegan)",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://eatwithclarity.com/sweet-potato-black-bean-burrito-bowl/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/17Ey2HSgbYvc-_TUGy7VUh5CvWIWX39axauhGMcSnwbQ/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 large Sweet Potato\n1 tablespoon Olive Oil, for the potato\n1 teaspoon Paprika\n1/2 teaspoon Garlic Powder\n1/2 teaspoon Salt\n1/2 batch Cilantro Lime Rice, or Mexican cauliflower rice\n1 can Black Beans\n1 teaspoon Mexican Chili Powder (regular chili powder works)\n2 Red Bell Peppers\n1 Red Onion\n1 tablespoon Olive Oil, for the onion and peppers\n1 cup Corn (fire roasted if you have it)\n1 Avocado\n1/2 cup runny Tahini\n1/4 cup Water (more or less; the dressing thickens as it sits)\n1–2 tablespoons Hot Sauce\n1/2 teaspoon Garlic Powder\nJuice of 1/2 Lime or lemon\nSalt\n1 batch Cashew Queso (optional, instead of the tahini dressing)\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 400°F.\nPeel the sweet potato and cut it into large chunks. The skin can stay on.\nToss it with 1 tablespoon of olive oil, the paprika, garlic powder, and salt.\nSpread it on a parchment-lined baking sheet.\nSlice the onion and peppers into thin strips and add them to the sheet.\nDrizzle the other tablespoon of olive oil over the onion and peppers.\nBake 30 minutes, until a fork slides into the potatoes.\nDuring the last 5 minutes, drain the black beans but do not rinse them.\nWarm the beans in a pan with the chili powder and salt over low heat.\nBuild the bowls on the rice. Top with the roasted vegetables, beans, corn, and avocado.\nWhisk the tahini, water, hot sauce, garlic powder, lime juice, and salt. Drizzle it on, or use the cashew queso instead.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
     "title": "Sweet Potato Fries",
     "external_links": [
       {
@@ -3875,82 +3583,6 @@
     "quick_recipe": "[[u]]Ingredients[[/u]]\n1½ pounds ground beef (or 1½ pounds plant-based beef to make vegan)\n1 can black beans\n1 can corn (drained)\n1 cans stewed tomatoes - I used diced or crushed tomatoes\n1 8 oz can tomato sauce\n1 onion - chopped\n2 packages taco seasoning\n\n[[u]]Instructions[[/u]]\nBrown chopped onion and ground beef together.\nDrain well.\nOnce drained, add all the above and stir well.\nCook on low, stirring frequently for approx. an hour.\n  [[u]]Note[[/u]]: You can also use a crock pot on low for 1-2 hours.\nServe with (optional, if desired):\n  Cheese\n  Salsa\n  Sour cream\n  Taco chips or scoop chips\n\nNote: Freezes well.",
     "has_quick_recipe": true,
     "note": null
-  },
-  {
-    "title": "Tacos (Vegan)",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://eatplant-based.com/vegan-tacos/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/191YKX9o94badzTaRupljesqfHGwIfOJUQ0kmpdijSyw/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 1/2 cups cooked beans (black, kidney, pinto, white beans, or combination)\n1 cup fire-roasted tomatoes\n1/2 cup cooked bulgur (or 1/4 cup uncooked)\ntablespoon taco seasoning\n6 corn tortillas (oil-free)\ndiced veggies (lettuce, tomato, onions, cilantro)\n1 cup salsa (optional)\nvegan cheese sauce (optional)\nchipotle sauce (optional)\n\nRinse canned beans.\nHeat the beans, tomatoes, bulgur, and taco seasoning. If the bulgur is raw, add 1/2 cup water and cook until tender.\nChop the vegetables.\nFill the tortillas and add salsa or sauce.\nFor shells, drape the tortillas over the oven rack. Oven: 400 degrees. Time: 5–7 minutes.",
-    "has_quick_recipe": true,
-    "note": null,
-    "scalable": {
-      "servings": 6,
-      "yieldLabel": "Tacos",
-      "ingredients": [
-        {
-          "amount": 1.5,
-          "unit": "cups",
-          "name": "cooked beans",
-          "note": "black, kidney, pinto, white beans, or combination"
-        },
-        {
-          "amount": 1,
-          "unit": "cup",
-          "name": "fire-roasted tomatoes"
-        },
-        {
-          "amount": 0.5,
-          "unit": "cup",
-          "name": "cooked bulgur",
-          "note": "or 1/4 cup uncooked"
-        },
-        {
-          "unit": "tablespoon",
-          "name": "taco seasoning"
-        },
-        {
-          "amount": 6,
-          "name": "corn tortillas",
-          "note": "oil-free"
-        },
-        {
-          "name": "diced veggies",
-          "note": "lettuce, tomato, onions, cilantro"
-        },
-        {
-          "amount": 1,
-          "unit": "cup",
-          "name": "salsa",
-          "note": "optional"
-        },
-        {
-          "name": "vegan cheese sauce",
-          "note": "optional"
-        },
-        {
-          "name": "chipotle sauce",
-          "note": "optional"
-        }
-      ],
-      "steps": [
-        "Rinse canned beans.",
-        "Heat the beans, tomatoes, bulgur, and taco seasoning. If the bulgur is raw, add 1/2 cup water and cook until tender.",
-        "Chop the vegetables.",
-        "Fill the tortillas and add salsa or sauce.",
-        "For shells, drape the tortillas over the oven rack. Oven: 400 degrees. Time: 5–7 minutes."
-      ]
-    }
   },
   {
     "title": "Taqueria Style Pickled Jalapeños",
@@ -4043,6 +3675,115 @@
     "note": null
   },
   {
+    "title": "Vegan Balsamic Grilled Vegetable Burgers",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.thefullhelping.com/balsamic-grilled-vegetable-burgers/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1A_q6OnyFHe0L-00H5DCqMmGAgi1hCknc5Mt7QOTqImI/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "For the marinade:\n1/2 cup balsamic vinegar\n1/3 cup olive oil\n2 tablespoons soy sauce, tamari, or liquid aminos\n2 tablespoons maple or agave syrup\n2 teaspoons Italian seasoning or dried oregano\n1–2 cloves minced garlic (optional and to taste)\nFor the burgers:\n2 large or 4 small portobello mushroom caps, stems trimmed and gills removed\n1 small eggplant or 1 baby eggplant, sliced crosswise into 1/2 inch slices\n1 large or 2 small red bell peppers, cut into 2-inch strips\n1 large or 2 small red onions, sliced crosswise into 1/2-inch slices\n4 burger buns, toasted\n\nWhisk the marinade.\nMarinate the vegetables at least 4 hours, or overnight.\nGrill over medium-high, 6–10 minutes, turning until tender.\nOr roast at 425 degrees for 25–35 minutes, flipping halfway.\nPile onto toasted buns.",
+    "has_quick_recipe": true,
+    "note": null,
+    "scalable": {
+      "servings": 4,
+      "yieldLabel": "Servings",
+      "ingredients": [
+        {
+          "header": true,
+          "name": "For the marinade:"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "name": "balsamic vinegar"
+        },
+        {
+          "amount": 0.3333,
+          "unit": "cup",
+          "name": "olive oil"
+        },
+        {
+          "amount": 2,
+          "unit": "tablespoons",
+          "name": "soy sauce, tamari, or liquid aminos"
+        },
+        {
+          "amount": 2,
+          "unit": "tablespoons",
+          "name": "maple or agave syrup"
+        },
+        {
+          "amount": 2,
+          "unit": "teaspoons",
+          "name": "Italian seasoning or dried oregano"
+        },
+        {
+          "amount": 1,
+          "amountTo": 2,
+          "name": "cloves minced garlic (optional and to taste)"
+        },
+        {
+          "header": true,
+          "name": "For the burgers:"
+        },
+        {
+          "amount": 2,
+          "name": "large or 4 small portobello mushroom caps, stems trimmed and gills removed"
+        },
+        {
+          "amount": 1,
+          "name": "small eggplant or 1 baby eggplant, sliced crosswise into 1/2 inch slices"
+        },
+        {
+          "amount": 1,
+          "name": "large or 2 small red bell peppers, cut into 2-inch strips"
+        },
+        {
+          "amount": 1,
+          "name": "large or 2 small red onions, sliced crosswise into 1/2-inch slices"
+        },
+        {
+          "amount": 4,
+          "name": "burger buns, toasted"
+        }
+      ],
+      "steps": [
+        "Whisk the marinade.",
+        "Marinate the vegetables at least 4 hours, or overnight.",
+        "Grill over medium-high, 6–10 minutes, turning until tender.",
+        "Or roast at 425 degrees for 25–35 minutes, flipping halfway.",
+        "Pile onto toasted buns."
+      ]
+    }
+  },
+  {
+    "title": "Vegan Banana Pudding",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-banana-pudding/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1wpm9dmHYAxip4E-BsYYLohKydKYrUGwoTXEBLqZv2Ks/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n3 cups full-fat Oat Milk\n1/2 cup Cornstarch\n1/2 cup Sugar\n1 teaspoon Vanilla\n1 container (9 ounces) Coco Whip, or other vegan whipped topping\n9 ounces vegan Vanilla Wafers\n4 to 6 barely ripe Bananas, sliced\n\n[[u]]Instructions:[[/u]]\nWhisk the oat milk and cornstarch until smooth.\nStir that into a pot with the sugar. Cook over medium-high, whisking, until it thickens, about 5 minutes.\nTake it off the heat and stir in the vanilla. Cover and chill about 2 hours.\nBeat in the Coco Whip.\nLayer one third of the wafers, bananas, and custard in a dish. Repeat two more times.\nChill at least 4 hours before serving.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
     "title": "Vegan Breakfast Sandwiches",
     "external_links": [],
     "google_doc_links": [
@@ -4053,6 +3794,270 @@
     ],
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 pack Dave's Killer Bread Organic Killer Classic English Muffins\n1 pack Beyond Meat Beyond Breakfast Sausage Original Plant-Based Breakfast Patties\n16 oz JUST Egg Plant Based Egg OR 2 JUST Egg Frozen Folded Patties\n1 pack Violife Just Like Smoked Gouda Round Slices\n\n[[u]]Instructions:[[/u]]\n[[u]]Option 1: Using the JUST Egg Plant Based Egg:[[/u]]\nLine your baking pan with parchment paper or aluminum foil.\nGrease the pan well with oil.\nPour the shaken 16 oz bottle of JUST Egg onto the parchment paper.\nSeason with salt and pepper.\nPreheat oven to 375°F (190°C).\nArrange the 6 frozen Beyond Sausage patties on the pan.\nBake for 15–18 minutes, flipping the sausage patties halfway through at the 8-minute mark, until the egg is completely set and the sausage is browned and hot.\nPull the pan out, place 1 slice of Violife Smoked Gouda on top of each sausage patty, and let residual heat melt it for 1–2 minutes (or return to the oven for 1 minute).\nSlice the baked JUST Egg sheet into 6 even squares.\nSlice open the english muffins.\nAssemble the sandwiches: Stack 1 square of JUST Egg and 1 cheesy Beyond Sausage patty onto each toasted English muffin.\nOptional crispiness: Lightly brush or spray the tops of the English muffins with a tiny bit of oil or vegan butter if you want extra golden-brown toasting.\nPut the sandwiches in the oven for 5 - 8 minutes to warm everything through.\n\n[[u]]Option 2: Using the JUST Egg Frozen Folded Patties:[[/u]]\nLine your baking pan with parchment paper or aluminum foil.\nGrease the pan well with oil.\nPreheat oven to 375°F (190°C).\nArrange the 6 frozen Beyond Sausage patties on the pan.\nBake for 15–18 minutes, flipping the sausage patties halfway through at the 8-minute mark.\nMicrowave the JUST Egg Frozen Folded Patties based on instructions printed on box.\nSlice open the english muffins.\nAssemble the sandwiches: Place 1 slice of Violife Smoked Gouda, 1 JUST Egg Patty, 1 Beyond Sausage Patty onto each English muffin.\nOptional crispiness: Lightly brush or spray the tops of the English muffins with a tiny bit of oil or vegan butter if you want extra golden-brown toasting.\nPut the sandwiches in the oven for 5 - 8 minutes to warm everything through.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Brownies",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-brownies/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1Cd1-cf0tMbGiXF_4XLYX8kwhAZT0FHBxEY9GVsAy3So/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n4 tablespoons ground Flax\n1/2 cup Water\n1/2 cup vegan Butter, melted\n1 cup Sugar\n1 cup packed Brown Sugar\n1 tablespoon Vanilla\n1 cup Flour\n1 cup unsweetened Cocoa Powder\n1/2 teaspoon Salt\n1 teaspoon Baking Powder\n1 cup vegan Chocolate Chips\n\n[[u]]Instructions:[[/u]]\nStir the flax and water. Let it thicken. Heat the oven to 350°F and line a 7x11 pan with parchment.\nWhisk the melted vegan butter and sugars. Whisk in the flax mixture and vanilla.\nStir in the flour, cocoa, salt, and baking powder just until combined.\nFold in half the chocolate chips. Spread the batter in the pan and sprinkle the rest of the chips on top.\nBake 35 to 40 minutes. They will look soft and firm up as they cool.\nCool 15 minutes in the pan, then lift them out and cool 15 to 30 minutes more before slicing.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Buffalo Cauliflower Wings",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.loveandlemons.com/buffalo-cauliflower-wings/#wprm-recipe-container-66209"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1l5Bh09H8F41NEugDKJ5h5fcz2FRIyku3M6ZLxrIk2D0/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "2/3 cup flour\n1/4 cup cornstarch\n1 teaspoon garlic powder\n1 teaspoon onion powder\n1 teaspoon paprika\n1/2 teaspoon salt\n3/4 cup water\n1 cauliflower, in large florets\nbuffalo sauce\n\nBaked\nWhisk the dry ingredients and water. Coat the florets\nOven: 450 degrees\nTime: 10 minutes, flip, then 10 minutes more\nBrush with buffalo sauce\nTime: 12–15 minutes more, until crisp",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Chickpea Curry",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/chickpea-curry/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1lYb21aEcVv582YC82rOU5U61MuGQD05us9n3boZZTbY/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 tablespoons Olive Oil\n1 large Onion, sliced or diced\n3 cloves Garlic, minced\n2 tablespoons mild Curry Paste\n1 can (15 ounces) crushed Tomatoes\n1 can (13.5 ounces) full-fat Coconut Milk\n2 cans (15 ounces) Chickpeas, drained and rinsed\nJuice of 1/2 Lime\n1 teaspoon Sugar\n1/2 teaspoon Salt, plus more to taste\n2 cups baby Spinach\nCooked Rice, for serving\n\n[[u]]Instructions:[[/u]]\nHeat the oil and cook the onion about 5 minutes.\nAdd the garlic and curry paste. Cook 1 to 2 minutes.\nAdd the tomatoes, coconut milk, and chickpeas. Simmer about 10 minutes.\nStir in the lime, sugar, salt, and spinach. Cook until the spinach wilts.\nServe over rice.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Chocolate Chip Cookies",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-chocolate-chip-cookies/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1MGaaRX3DC4A49wH4wNL-me-JZnOWYVMd_boOS_O07Jw/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 tablespoon ground Flaxseed\n2 1/2 tablespoons Water\n1/2 cup vegan Butter, softened\n1 1/4 cups packed Brown Sugar\n2 teaspoons Vanilla\n1 1/2 cups Flour\n2 teaspoons Cornstarch\n1 teaspoon Baking Soda\n1/4 teaspoon Salt\n1 cup vegan Chocolate Chips\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 350°F and line two baking sheets.\nStir the flaxseed and water. Let it sit while you mix.\nBeat the vegan butter and brown sugar 1 to 2 minutes. Mix in the vanilla and flax mixture.\nMix in the flour, cornstarch, baking soda, and salt just until combined. Stir in the chocolate chips.\nRoll 1 to 2 tablespoon balls onto the pans.\nBake 10 minutes, until barely golden at the edges. Cool 5 minutes on the pan.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Dumpling Soup",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.drveganblog.com/easy-dumpling-soup/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1ZJjIn3I2jSNTPqFA9iIS9G7mI9fKdMl5tEca15rjfBA/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "Flavor Base:\n1 tbsp curry paste (red, green, or yellow)\n2 cloves garlic (minced)\n1 tsp ginger (grated)\n2 tbsp parsley (finely chopped)\n2 tbsp tahini\n3 tbsp soy sauce\n3 tbsp hot oil (chili oil or neutral oil)\nSoup:\n150 g noodles (cellophane, ramen, udon, or soba 5.3 oz)\n2 heads bok choy (halved or chopped)\n8–10 gyoza (dumplings, fresh or frozen)\n750 ml hot unsalted noodle cooking water\nOptional Toppings:\n30 g Scallions (or 1 oz, thinly sliced)\n1 tbsp Sesame seeds (or 15 g)\n1 tbsp Chili oil or chili crisp (or 15 ml)\nLime wedges\nSeaweed sheets (nori)\n\nPour the hot oil over the garlic and ginger. Stir in the curry paste, parsley, tahini, and soy sauce.\nBoil the noodles. Add the bok choy for the last 2 minutes. Save the cooking water.\nCook the dumplings until tender.\nWhisk about 3 cups of the hot water into the flavor base. Add more to taste.\nDivide the noodles, bok choy, and dumplings. Pour on the broth and add toppings.",
+    "has_quick_recipe": true,
+    "note": null,
+    "scalable": {
+      "servings": 4,
+      "yieldLabel": "Servings",
+      "ingredients": [
+        {
+          "header": true,
+          "name": "Flavor Base:"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "name": "curry paste",
+          "note": "red, green, or yellow"
+        },
+        {
+          "amount": 2,
+          "unit": "cloves",
+          "name": "garlic",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "name": "ginger",
+          "note": "grated"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "name": "parsley",
+          "note": "finely chopped"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "name": "tahini"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "name": "soy sauce"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "name": "hot oil",
+          "note": "chili oil or neutral oil"
+        },
+        {
+          "header": true,
+          "name": "Soup:"
+        },
+        {
+          "amount": 150,
+          "unit": "g",
+          "name": "noodles",
+          "note": "cellophane, ramen, udon, or soba 5.3 oz"
+        },
+        {
+          "amount": 2,
+          "name": "heads bok choy",
+          "note": "halved or chopped"
+        },
+        {
+          "amount": 8,
+          "amountTo": 10,
+          "name": "gyoza",
+          "note": "dumplings, fresh or frozen"
+        },
+        {
+          "amount": 750,
+          "unit": "ml",
+          "name": "hot unsalted noodle cooking water"
+        },
+        {
+          "header": true,
+          "name": "Optional Toppings:"
+        },
+        {
+          "amount": 30,
+          "unit": "g",
+          "name": "Scallions",
+          "note": "or 1 oz, thinly sliced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "name": "Sesame seeds",
+          "note": "or 15 g"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "name": "Chili oil or chili crisp",
+          "note": "or 15 ml"
+        },
+        {
+          "name": "Lime wedges"
+        },
+        {
+          "name": "Seaweed sheets",
+          "note": "nori"
+        }
+      ],
+      "steps": [
+        "Pour the hot oil over the garlic and ginger. Stir in the curry paste, parsley, tahini, and soy sauce.",
+        "Boil the noodles. Add the bok choy for the last 2 minutes. Save the cooking water.",
+        "Cook the dumplings until tender.",
+        "Whisk about 3 cups of the hot water into the flavor base. Add more to taste.",
+        "Divide the noodles, bok choy, and dumplings. Pour on the broth and add toppings."
+      ]
+    }
+  },
+  {
+    "title": "Vegan Lentil Soup",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.budgetbytes.com/mediterranean-lentil-soup/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1rZQgmU6SsxjNIyxtxicE7Hz5NTQl9OHzQb3ED5fAass/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 tablespoons Olive Oil\n1 large Onion, diced\n2 Carrots, diced\n3 stalks Celery, diced\n5 cloves Garlic, crushed\n2 teaspoons Cumin\n1 teaspoon Cinnamon\n1 cup brown or green Lentils, rinsed\n8 cups Vegetable Broth\n4 ounces Lemon Juice\n3 cups chopped Kale\n1 teaspoon Salt\n2 teaspoons Black Pepper\n\n[[u]]Instructions:[[/u]]\nCook the onion, carrots, and celery in the oil until tender, about 6 to 7 minutes. Season with the salt and pepper.\nStir in the garlic, cumin, and cinnamon for about 1 minute. Add the lentils and toast them 1 to 2 minutes.\nAdd the broth and lemon juice. Boil, then simmer until the lentils are tender, 30 to 45 minutes.\nStir in the kale. Taste and add more salt, pepper, or lemon if you want.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Mac and Cheese",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-mac-and-cheese/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1YZ5RhropmoXBu4HYFfgYL3idFwrcCR6CqqHgJ9aEWQg/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 1/2 cups raw Cashews\n2 cups Water\n3 tablespoons Lemon Juice\n1/2 cup Nutritional Yeast\n1/4 teaspoon Turmeric\n1/2 teaspoon Garlic Powder\n1 1/2 teaspoons Salt\n1 bag (7 ounces) shredded vegan Cheddar, optional\n12 ounces Elbow Pasta\n1 1/2 cups Panko, optional\n4 tablespoons vegan Butter, melted, optional\n1/4 teaspoon smoked Paprika, optional\n\n[[u]]Instructions:[[/u]]\nCover the cashews with boiling water for 5 minutes, then drain.\nCook the pasta and drain it.\nBlend the cashews, water, lemon juice, nutritional yeast, turmeric, garlic powder, salt, and vegan cheese until smooth. If you skip the vegan cheese, use 1 cup water.\nFor the stovetop version, stir the sauce into the pasta and serve.\nTo bake it, heat the oven to 350°F. Toss the pasta with the sauce in a greased 9x13 dish. Mix the panko, melted vegan butter, and paprika, sprinkle it on top, and bake 15 minutes.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Mashed Potatoes",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-mashed-potatoes/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1tQoD0mxuQn0Gtgwy3CQTb7HKKxiN5RJq99F1edmq3sk/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n7 Russet Potatoes, about 2 1/2 pounds\n1 cup raw Cashews\n3/4 cup Water\n1 to 2 teaspoons Salt\nGarlic or Chives, optional\n\n[[u]]Instructions:[[/u]]\nPeel and chop the potatoes. Cover them with water, add 1 teaspoon salt, and boil until tender, about 15 minutes. Drain.\nCover the cashews with boiling water for 5 minutes. Drain and blend with 3/4 cup water until smooth.\nMash the potatoes and mix in the cashew cream. Salt to taste.\nAdd garlic or chives if you want.",
     "has_quick_recipe": true,
     "note": null
   },
@@ -4073,6 +4078,153 @@
     "quick_recipe": null,
     "has_quick_recipe": false,
     "note": null
+  },
+  {
+    "title": "Vegan Salad",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1g9RKfUOPl7b7CdPlg1tlsjILNjB55clxQMrfwWhjhGs/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "6 cups mixed greens\ncucumber, tomato, or other vegetables\n3 tablespoons olive oil\n1 tablespoon lemon juice or vinegar\n1 teaspoon Dijon mustard\nsalt and pepper\n\nWhisk the oil, lemon juice, mustard, salt, and pepper\nToss with the greens and vegetables",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Shepherd's Pie",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-shepherds-pie/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1D3nfKEWekcDiQQ1bTjzgY7cCELqE3p3JykKT2m8Hms8/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 small head Cauliflower, or 3 cups riced Cauliflower\n1 cup Walnuts\n8 ounces Mushrooms\n2 tablespoons Olive Oil\n1 small Onion, diced\n3 tablespoons Soy Sauce\n1 teaspoon vegan Worcestershire\n1 teaspoon dried Basil\n1 teaspoon Onion Powder\n1/2 teaspoon Garlic Powder\nSalt\n1 cup frozen Peas, thawed\n1 cup frozen Corn, thawed\n7 Russet Potatoes, about 2 1/2 pounds\n1 cup raw Cashews\n3/4 cup Water\n\n[[u]]Instructions:[[/u]]\nBoil the peeled potatoes until tender, about 15 minutes. Drain.\nSoak the cashews in hot water 5 minutes, drain, and blend with 3/4 cup water until smooth. Mash the potatoes with the cashew cream and salt.\nPulse the cauliflower, walnuts, and mushrooms into small pieces. Do not turn them into paste.\nCook the onion in the oil 2 to 3 minutes. Add the cauliflower mixture, soy sauce, Worcestershire, basil, onion powder, and garlic powder. Cook 15 to 20 minutes. Salt to taste.\nHeat the oven to 400°F. Spread the vegetable mixture in a greased 9x13 dish. Add the peas and corn, then the mashed potatoes.\nBake 25 minutes. Broil about 2 minutes if you want the top browner.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Sweet Potato and Black Bean Tacos",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://cookieandkate.com/sweet-potato-black-bean-tacos/#tasty-recipes-24190-jump-target"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1-OcNYLcSiFlaUPZYkRRXVcZdCneZO2NWzB6qp8dpe94/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "2 sweet potatoes, cubed\n1 tablespoon olive oil\n1 teaspoon chili powder\nsalt\n1 can black beans, drained\n8 tortillas\ncabbage, lime, and avocado\n\nBaked\nToss the sweet potatoes with oil, chili powder, and salt\nOven: 425 degrees\nTime: 25 minutes\nWarm the beans\nFill the tortillas with the potatoes, beans, cabbage, lime, and avocado",
+    "has_quick_recipe": true,
+    "note": "from Mrs. Alcorn: I do not make the avocado-pepita dip too much work for me.  I just cut up avocados to add to the tacos."
+  },
+  {
+    "title": "Vegan Sweet Potato Burrito Bowl",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://eatwithclarity.com/sweet-potato-black-bean-burrito-bowl/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/17Ey2HSgbYvc-_TUGy7VUh5CvWIWX39axauhGMcSnwbQ/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 large Sweet Potato\n1 tablespoon Olive Oil, for the potato\n1 teaspoon Paprika\n1/2 teaspoon Garlic Powder\n1/2 teaspoon Salt\n1/2 batch Cilantro Lime Rice, or Mexican cauliflower rice\n1 can Black Beans\n1 teaspoon Mexican Chili Powder (regular chili powder works)\n2 Red Bell Peppers\n1 Red Onion\n1 tablespoon Olive Oil, for the onion and peppers\n1 cup Corn (fire roasted if you have it)\n1 Avocado\n1/2 cup runny Tahini\n1/4 cup Water (more or less; the dressing thickens as it sits)\n1–2 tablespoons Hot Sauce\n1/2 teaspoon Garlic Powder\nJuice of 1/2 Lime or lemon\nSalt\n1 batch Cashew Queso (optional, instead of the tahini dressing)\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 400°F.\nPeel the sweet potato and cut it into large chunks. The skin can stay on.\nToss it with 1 tablespoon of olive oil, the paprika, garlic powder, and salt.\nSpread it on a parchment-lined baking sheet.\nSlice the onion and peppers into thin strips and add them to the sheet.\nDrizzle the other tablespoon of olive oil over the onion and peppers.\nBake 30 minutes, until a fork slides into the potatoes.\nDuring the last 5 minutes, drain the black beans but do not rinse them.\nWarm the beans in a pan with the chili powder and salt over low heat.\nBuild the bowls on the rice. Top with the roasted vegetables, beans, corn, and avocado.\nWhisk the tahini, water, hot sauce, garlic powder, lime juice, and salt. Drizzle it on, or use the cashew queso instead.",
+    "has_quick_recipe": true,
+    "note": null
+  },
+  {
+    "title": "Vegan Tacos",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://eatplant-based.com/vegan-tacos/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/191YKX9o94badzTaRupljesqfHGwIfOJUQ0kmpdijSyw/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 1/2 cups cooked beans (black, kidney, pinto, white beans, or combination)\n1 cup fire-roasted tomatoes\n1/2 cup cooked bulgur (or 1/4 cup uncooked)\ntablespoon taco seasoning\n6 corn tortillas (oil-free)\ndiced veggies (lettuce, tomato, onions, cilantro)\n1 cup salsa (optional)\nvegan cheese sauce (optional)\nchipotle sauce (optional)\n\nRinse canned beans.\nHeat the beans, tomatoes, bulgur, and taco seasoning. If the bulgur is raw, add 1/2 cup water and cook until tender.\nChop the vegetables.\nFill the tortillas and add salsa or sauce.\nFor shells, drape the tortillas over the oven rack. Oven: 400 degrees. Time: 5–7 minutes.",
+    "has_quick_recipe": true,
+    "note": null,
+    "scalable": {
+      "servings": 6,
+      "yieldLabel": "Tacos",
+      "ingredients": [
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "name": "cooked beans",
+          "note": "black, kidney, pinto, white beans, or combination"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "name": "fire-roasted tomatoes"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "name": "cooked bulgur",
+          "note": "or 1/4 cup uncooked"
+        },
+        {
+          "unit": "tablespoon",
+          "name": "taco seasoning"
+        },
+        {
+          "amount": 6,
+          "name": "corn tortillas",
+          "note": "oil-free"
+        },
+        {
+          "name": "diced veggies",
+          "note": "lettuce, tomato, onions, cilantro"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "name": "salsa",
+          "note": "optional"
+        },
+        {
+          "name": "vegan cheese sauce",
+          "note": "optional"
+        },
+        {
+          "name": "chipotle sauce",
+          "note": "optional"
+        }
+      ],
+      "steps": [
+        "Rinse canned beans.",
+        "Heat the beans, tomatoes, bulgur, and taco seasoning. If the bulgur is raw, add 1/2 cup water and cook until tender.",
+        "Chop the vegetables.",
+        "Fill the tortillas and add salsa or sauce.",
+        "For shells, drape the tortillas over the oven rack. Oven: 400 degrees. Time: 5–7 minutes."
+      ]
+    }
   },
   {
     "title": "White Chicken Chili",
