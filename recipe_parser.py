@@ -108,6 +108,32 @@ class RecipeParser:
                 recipe['quick_recipe'] = raw.strip()
                 recipe['has_quick_recipe'] = True
 
+    def _apply_vegan_flags(self):
+        """Mark vegan recipes and swaps. The daily fetch rebuilds recipes.json."""
+        path = os.path.join(os.path.dirname(self.recipe_urls_file) or '.', 'vegan_flags.json')
+        if not os.path.exists(path):
+            return
+        try:
+            with open(path, 'r') as f:
+                flags = json.load(f)
+        except (OSError, json.JSONDecodeError):
+            return
+        if not isinstance(flags, dict):
+            return
+        by_title = {title.lower(): flag for title, flag in flags.items() if isinstance(flag, dict)}
+        for recipe in self.recipes:
+            flag = by_title.get(recipe['title'].lower())
+            if not flag:
+                recipe['vegan'] = False
+                recipe.pop('vegan_swaps', None)
+                continue
+            recipe['vegan'] = bool(flag.get('vegan'))
+            swaps = flag.get('swaps')
+            if isinstance(swaps, list) and swaps:
+                recipe['vegan_swaps'] = swaps
+            else:
+                recipe.pop('vegan_swaps', None)
+
     def _load_recipe_urls(self) -> Dict[str, str]:
         """Load recipe URLs from JSON file if it exists."""
         if os.path.exists(self.recipe_urls_file):
@@ -511,6 +537,7 @@ class RecipeParser:
                                     break  # Use first Quick Recipe link found
             
             self._apply_added_quick_recipes()
+            self._apply_vegan_flags()
             return self.recipes
         
         except Exception as e:

@@ -176,6 +176,67 @@
             display: block;
         }
         
+        .diet-filter {
+            display: flex;
+            gap: 8px;
+            margin: 12px 0 4px;
+        }
+
+        .diet-filter button {
+            border: 2px solid #667eea;
+            background: white;
+            color: #445;
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .diet-filter button[aria-pressed="true"] {
+            background: #667eea;
+            color: white;
+        }
+
+        .vegan-badge {
+            display: inline-block;
+            margin-left: 8px;
+            padding: 1px 7px;
+            border-radius: 999px;
+            background: #e5f6ea;
+            color: #1d7a3a;
+            font-size: 0.75em;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            vertical-align: middle;
+        }
+
+        .vegan-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0 0 12px;
+            font-weight: 600;
+        }
+
+        .vegan-option[hidden],
+        #recipe-vegan-badge[hidden] {
+            display: none;
+        }
+
+        .swap-unused {
+            color: #9aa0ad;
+            text-decoration: line-through;
+        }
+
+        .swap-used {
+            font-weight: 700;
+        }
+
+        .ingredient-line.is-unused,
+        .step-line.is-unused {
+            opacity: 0.55;
+        }
+
         .recipe-suggestion-item {
             display: block;
             padding: 14px 15px;
@@ -575,6 +636,25 @@
             color: #e8eaef;
         }
 
+        html[data-theme="dark"] .diet-filter button {
+            background: #1c1f2a;
+            color: #e8eaef;
+        }
+
+        html[data-theme="dark"] .diet-filter button[aria-pressed="true"] {
+            background: #667eea;
+            color: white;
+        }
+
+        html[data-theme="dark"] .vegan-badge {
+            background: #1d3b2a;
+            color: #b7efc5;
+        }
+
+        html[data-theme="dark"] .swap-unused {
+            color: #8b90a0;
+        }
+
         html[data-theme="dark"] .recipe-combobox-input {
             color: #e8eaef;
         }
@@ -637,6 +717,11 @@
         
         <div class="dropdown-container" id="recipe-container">
             <label for="recipe-input">Choose a Recipe:</label>
+            <div class="diet-filter" id="diet-filter" role="group" aria-label="Recipe filter">
+                <button type="button" data-diet="all" aria-pressed="true">All</button>
+                <button type="button" data-diet="vegan" aria-pressed="false">Vegan</button>
+                <button type="button" data-diet="not-vegan" aria-pressed="false">Not vegan</button>
+            </div>
             <div class="recipe-combobox">
                 <div class="recipe-combobox-inner" id="recipe-combobox-inner">
                     <input type="text" id="recipe-input" class="recipe-combobox-input" placeholder="Type or select a recipe..." autocomplete="off" aria-label="Search or select recipe" />
@@ -652,6 +737,11 @@
             
             <div id="recipe-details" style="display: none;">
                 <div class="recipe-link" id="recipe-link-section"></div>
+                <div id="recipe-vegan-badge" hidden><span class="vegan-badge">Vegan</span></div>
+                <label class="vegan-option" id="vegan-option" hidden>
+                    <input type="checkbox" id="vegan-option-toggle">
+                    Vegan option
+                </label>
                 
                 <div class="section" id="quick-recipe-section" style="display: none;">
                     <div class="quick-recipe-head">
@@ -798,6 +888,10 @@
 
         let recipes = [];
         let recipeTitles = [];
+        let dietFilter = 'all';
+        const veganOptionToggle = document.getElementById('vegan-option-toggle');
+        const veganOptionRow = document.getElementById('vegan-option');
+        const recipeVeganBadge = document.getElementById('recipe-vegan-badge');
         const ACTIVITY_KEY = 'recipe-activity';
         const VIEW_KEY = 'recipe-view';
         const ACTIVITY_URL = 'https://script.google.com/macros/s/AKfycbyOZD4uj0RSBBOwII25DKlFDPEJbPo6dQwQseIehdygjyiT2hcsDIUoz_gO5xEtVhH4/exec';
@@ -873,8 +967,15 @@
             return usageCount(activity[title]) > 0;
         }
 
+        function matchesDiet(recipe) {
+            if (dietFilter === 'vegan') return !!(recipe && recipe.vegan);
+            if (dietFilter === 'not-vegan') return !(recipe && recipe.vegan);
+            return true;
+        }
+
         function renderMostUsed() {
             const ranked = recipes
+                .filter(recipe => matchesDiet(recipe))
                 .map(recipe => ({ recipe, count: usageCount(activity[recipe.title]) }))
                 .filter(item => item.count > 0)
                 .sort((a, b) => b.count - a.count || (activity[b.recipe.title].lastAt || 0) - (activity[a.recipe.title].lastAt || 0))
@@ -887,6 +988,12 @@
                 button.type = 'button';
                 button.className = 'try-recently-title';
                 button.textContent = recipe.title;
+                if (recipe.vegan) {
+                    const badge = document.createElement('span');
+                    badge.className = 'vegan-badge';
+                    badge.textContent = 'Vegan';
+                    button.appendChild(badge);
+                }
                 button.addEventListener('click', () => showRecipeFromList(recipe.title));
                 const times = document.createElement('span');
                 times.className = 'most-used-count';
@@ -1274,7 +1381,7 @@
                 return { base: 6, min: 6, step: 6, label: 'Sandwiches', unit: '' };
             }
             if (title === 'Eggs') return { base: 10, min: 1, step: 1, label: 'Eggs', unit: '' };
-            if (title === 'Vegan Sweet Potato Fries') return { base: 4, min: 4, step: 4, high: 6, label: 'Servings', unit: '' };
+            if (title === 'Sweet Potato Fries') return { base: 4, min: 4, step: 4, high: 6, label: 'Servings', unit: '' };
             return null;
         }
 
@@ -1737,7 +1844,17 @@
             if (parsed.ingredientIndex < 0) {
                 quickRecipeModes.hidden = true;
                 quickRecipeSection.classList.remove('shopping', 'cooking');
-                fillFormattedText(quickRecipeContent, stripListDashes(text));
+                const swapRecipe = recipeByTitle(title);
+                if (swapRecipe && swapRecipe.vegan_swaps) {
+                    quickRecipeContent.replaceChildren();
+                    stripListDashes(text).split('\n').forEach(line => {
+                        const row = document.createElement('div');
+                        if (!fillSwapText(row, stripMarks(line), swapRecipe)) fillFormattedText(row, line);
+                        quickRecipeContent.appendChild(row);
+                    });
+                } else {
+                    fillFormattedText(quickRecipeContent, stripListDashes(text));
+                }
                 return;
             }
 
@@ -1775,6 +1892,13 @@
                 });
                 const textWrap = document.createElement('div');
                 textWrap.className = 'ingredient-text';
+                const swapRecipe = recipeByTitle(title);
+                if (swapRecipe && swapRecipe.vegan_swaps && fillSwapText(textWrap, plainLine.replace(/^- /, ''), swapRecipe)) {
+                    if (textWrap.dataset.unused) row.classList.add('is-unused');
+                    row.append(check, textWrap);
+                    list.appendChild(row);
+                    return;
+                }
                 const words = [];
                 const body = normalizeFractions(plainLine.replace(/^- /, ''));
                 const pieces = [];
@@ -1890,7 +2014,11 @@
                         });
                         const textWrap = document.createElement('div');
                         textWrap.className = 'step-text';
-                        fillFormattedText(textWrap, stripListDash(line.trim()));
+                        const swapRecipe = recipeByTitle(title);
+                        if (!(swapRecipe && swapRecipe.vegan_swaps && fillSwapText(textWrap, stripMarks(stripListDash(line.trim())), swapRecipe))) {
+                            fillFormattedText(textWrap, stripListDash(line.trim()));
+                        }
+                        if (textWrap.dataset.unused) row.classList.add('is-unused');
                         row.append(check, textWrap);
                         block.appendChild(row);
                     });
@@ -2010,7 +2138,7 @@
         function renderTryRecently(excludeTitle) {
             const excluded = (excludeTitle || '').toLowerCase();
             const picks = shuffle(
-                recipes.filter(recipe => recipe.title.toLowerCase() !== excluded && !hasOpened(recipe.title))
+                recipes.filter(recipe => recipe.title.toLowerCase() !== excluded && !hasOpened(recipe.title) && matchesDiet(recipe))
             ).slice(0, 5);
             tryRecentlyHeading.textContent = picks.length === 5
                 ? 'Have you tried any of these 5 recently?'
@@ -2026,6 +2154,12 @@
                 titleButton.type = 'button';
                 titleButton.className = 'try-recently-title';
                 titleButton.textContent = recipe.title;
+                if (recipe.vegan) {
+                    const badge = document.createElement('span');
+                    badge.className = 'vegan-badge';
+                    badge.textContent = 'Vegan';
+                    titleButton.appendChild(badge);
+                }
                 titleButton.addEventListener('click', () => showRecipeFromList(recipe.title));
                 titleButton.addEventListener('contextmenu', (event) => {
                     if (openLinkedRecipe(event, recipe)) event.preventDefault();
@@ -2193,6 +2327,11 @@
             recipeDetails.style.display = 'block';
             loading.style.display = 'none';
             
+            recipeVeganBadge.hidden = !recipe.vegan;
+            const hasSwaps = Array.isArray(recipe.vegan_swaps) && recipe.vegan_swaps.length > 0;
+            veganOptionRow.hidden = !hasSwaps;
+            veganOptionToggle.checked = hasSwaps && veganOptionSelected(recipe.title);
+
             recipeLinkSection.innerHTML = '';
             recipeLinks(recipe).forEach(linkInfo => {
                 if (isQuickRecipeLink(linkInfo)) return;
@@ -2296,10 +2435,113 @@
             recordActivity(recipe.title, 'visit');
         }
 
+        function recipeByTitle(title) {
+            return recipes.find(recipe => recipe.title === title);
+        }
+
+        function visibleRecipeTitles() {
+            return recipeTitles.filter(title => matchesDiet(recipeByTitle(title)));
+        }
+
+        function veganOptionSelected(title) {
+            return localStorage.getItem('recipe-vegan-option:' + title) === '1';
+        }
+
+        function matchingSwap(line, recipe) {
+            const swaps = (recipe && recipe.vegan_swaps) || [];
+            const lower = String(line || '').toLowerCase();
+            return swaps.find(swap => swap && swap.find && lower.includes(String(swap.find).toLowerCase()));
+        }
+
+        function appendGreyed(container, before, unusedText, after) {
+            const unused = document.createElement('span');
+            unused.className = 'swap-unused';
+            unused.textContent = unusedText;
+            container.append(before, unused, after);
+        }
+
+        function fillSwapText(container, line, recipe) {
+            const swap = matchingSwap(line, recipe);
+            if (!swap) return false;
+            const veganOn = veganOptionSelected(recipe.title);
+            const find = String(swap.find);
+            const index = line.toLowerCase().indexOf(find.toLowerCase());
+            if (index < 0) return false;
+            const matched = line.slice(index, index + find.length);
+            const dedicated = line.trim().toLowerCase().startsWith(find.toLowerCase());
+            if (swap.drop) {
+                if (!veganOn) {
+                    container.textContent = line;
+                    return true;
+                }
+                if (dedicated) {
+                    appendGreyed(container, '', line, '');
+                    container.dataset.unused = '1';
+                    return true;
+                }
+                appendGreyed(container, line.slice(0, index), matched, line.slice(index + find.length));
+                return true;
+            }
+            const replace = String(swap.replace || '');
+            const writtenChoice = ' or ' + replace;
+            if (replace && find.toLowerCase().endsWith(writtenChoice.toLowerCase()) && line.toLowerCase().includes(find.toLowerCase())) {
+                if (!veganOn) {
+                    container.textContent = line;
+                    return true;
+                }
+                const keepIndex = index + find.length - replace.length;
+                appendGreyed(container, line.slice(0, index), line.slice(index, keepIndex), line.slice(keepIndex));
+                return true;
+            }
+            if (/vegetable or chicken broth/i.test(line) && replace.toLowerCase() === 'vegetable broth') {
+                if (!veganOn) {
+                    container.textContent = line;
+                    return true;
+                }
+                const phrase = line.match(/ or chicken/i)[0];
+                const at = line.toLowerCase().indexOf(phrase.toLowerCase());
+                appendGreyed(container, line.slice(0, at), phrase, line.slice(at + phrase.length));
+                return true;
+            }
+            const alreadyHasReplacement = replace && line.toLowerCase().includes(replace.toLowerCase());
+            const paren = line.match(/\(or [^)]*\)/i);
+            const findInParen = !!(paren && paren[0].toLowerCase().includes(find.toLowerCase()));
+            if (alreadyHasReplacement || findInParen) {
+                if (!veganOn) {
+                    container.textContent = line;
+                    return true;
+                }
+                if (findInParen) {
+                    const parenIndex = line.toLowerCase().indexOf(paren[0].toLowerCase());
+                    appendGreyed(container, line.slice(0, parenIndex), paren[0], line.slice(parenIndex + paren[0].length));
+                    return true;
+                }
+                const orFind = ' or ' + find;
+                const orIndex = line.toLowerCase().indexOf(orFind.toLowerCase());
+                if (orIndex >= 0) {
+                    appendGreyed(container, line.slice(0, orIndex), line.slice(orIndex, orIndex + orFind.length), line.slice(orIndex + orFind.length));
+                    return true;
+                }
+                appendGreyed(container, line.slice(0, index), matched, line.slice(index + find.length));
+                return true;
+            }
+            const before = line.slice(0, index);
+            const after = line.slice(index + find.length).replace(/\s*\(or [^)]*\)/i, '');
+            const original = document.createElement('span');
+            original.className = veganOn ? 'swap-unused' : 'swap-used';
+            original.textContent = matched;
+            const replacement = document.createElement('span');
+            replacement.className = veganOn ? 'swap-used' : 'swap-unused';
+            replacement.textContent = replace;
+            container.append(before, original, ' / ', replacement, after);
+            return true;
+        }
+
         function filterRecipes(query) {
+            const titles = visibleRecipeTitles();
             const q = (query || '').trim().toLowerCase();
-            if (!q) return recipeTitles;
-            return recipeTitles.filter(t => t.toLowerCase().includes(q));
+            if (!q) return titles;
+            return titles.filter(t => t.toLowerCase().includes(q));
         }
 
         function restoreView() {
@@ -2328,6 +2570,13 @@
                     const item = document.createElement('div');
                     item.className = 'recipe-suggestion-item';
                     item.textContent = title;
+                    const listed = recipeByTitle(title);
+                    if (listed && listed.vegan) {
+                        const badge = document.createElement('span');
+                        badge.className = 'vegan-badge';
+                        badge.textContent = 'Vegan';
+                        item.appendChild(badge);
+                    }
                     item.dataset.recipe = title;
                     item.addEventListener('click', () => selectRecipe(title));
                     recipeSuggestions.appendChild(item);
@@ -2368,7 +2617,7 @@
 
         function openSuggestions() {
             const matches = filterRecipes(recipeInput.value);
-            showSuggestions(matches.length > 0 ? matches : recipeTitles);
+            showSuggestions(matches.length > 0 ? matches : visibleRecipeTitles());
             recipeComboboxInner.classList.add('focused');
         }
 
@@ -2420,6 +2669,26 @@
                 return;
             }
             items.forEach((el, i) => el.classList.toggle('highlighted', i === idx));
+        });
+
+        document.getElementById('diet-filter').addEventListener('click', (event) => {
+            const button = event.target.closest('button[data-diet]');
+            if (!button) return;
+            dietFilter = button.dataset.diet;
+            document.querySelectorAll('#diet-filter button').forEach(item => {
+                item.setAttribute('aria-pressed', item === button ? 'true' : 'false');
+            });
+            showSuggestions(filterRecipes(recipeInput.value));
+            renderMostUsed();
+            renderTryRecently(recipeInput.value.trim());
+        });
+
+        veganOptionToggle.addEventListener('change', () => {
+            const title = recipeInput.value.trim();
+            if (!title) return;
+            localStorage.setItem('recipe-vegan-option:' + title, veganOptionToggle.checked ? '1' : '0');
+            const recipe = recipes.find(item => item.title.toLowerCase() === title.toLowerCase());
+            if (recipe) displayRecipe(recipe);
         });
 
         document.addEventListener('visibilitychange', () => {

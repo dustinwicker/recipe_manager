@@ -14,6 +14,7 @@ ENV/
 !recipe_urls.json
 !data/recipes.json
 !added_quick_recipes.json
+!vegan_flags.json
 
 # IDE
 .vscode/

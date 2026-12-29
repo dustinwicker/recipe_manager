@@ -1,0 +1,188 @@
+{
+  "Balsamic Grilled Vegetable Burgers (Vegan)": {
+    "vegan": true
+  },
+  "Buffalo Cauliflower Wings (Vegan)": {
+    "vegan": true
+  },
+  "Dumpling Soup (Vegan)": {
+    "vegan": true
+  },
+  "Salad (Vegan)": {
+    "vegan": true
+  },
+  "Sweet Potato and Black Bean Tacos (Vegan)": {
+    "vegan": true
+  },
+  "Sweet Potato Burrito Bowl (Vegan)": {
+    "vegan": true
+  },
+  "Tacos (Vegan)": {
+    "vegan": true
+  },
+  "Vegan Breakfast Sandwiches": {
+    "vegan": true
+  },
+  "Banana Pudding Option 1": {
+    "vegan": true
+  },
+  "Banana Pudding Option 2": {
+    "vegan": true
+  },
+  "Banana Pudding Option 3": {
+    "vegan": true
+  },
+  "Brownies": {
+    "vegan": true
+  },
+  "Chickpea Curry": {
+    "vegan": true
+  },
+  "Chocolate Chip Cookies": {
+    "vegan": true
+  },
+  "Lentil Soup": {
+    "vegan": true
+  },
+  "Mac and Cheese": {
+    "vegan": true
+  },
+  "Mashed Potatoes": {
+    "vegan": true
+  },
+  "Cauliflower Shepherd's Pie": {
+    "vegan": true
+  },
+  "Black Beans": {
+    "vegan": true
+  },
+  "Cauliflower": {
+    "vegan": true
+  },
+  "Chickpeas": {
+    "vegan": true
+  },
+  "Cleansing Detox Soup": {
+    "vegan": true
+  },
+  "Corn": {
+    "vegan": true
+  },
+  "Fermented Beets": {
+    "vegan": true
+  },
+  "Fermented Onions": {
+    "vegan": true
+  },
+  "Fermented Pickles with Garlic and Dill": {
+    "vegan": true
+  },
+  "Garbanzo Beans": {
+    "vegan": true
+  },
+  "Harissa Butter Beans": {
+    "vegan": true
+  },
+  "Kanji": {
+    "vegan": true
+  },
+  "Kombucha": {
+    "vegan": true
+  },
+  "Kvass (Probiotic Drink)": {
+    "vegan": true
+  },
+  "Pickled Red Onions": {
+    "vegan": true
+  },
+  "Pickles": {
+    "vegan": true
+  },
+  "Pinto Beans": {
+    "vegan": true
+  },
+  "Potatoes (French Fries)": {
+    "vegan": true
+  },
+  "Salsa Verde Fresca": {
+    "vegan": true
+  },
+  "Sauerkraut": {
+    "vegan": true
+  },
+  "Sourdough Bread": {
+    "vegan": true
+  },
+  "Sweet Potato Fries": {
+    "vegan": true
+  },
+  "Taqueria Style Pickled Jalapeños": {
+    "vegan": true
+  },
+  "Tater Tots": {
+    "vegan": true
+  },
+  "Tofu": {
+    "vegan": true
+  },
+  "Taco Soup": {
+    "vegan": false,
+    "swaps": [
+      {
+        "find": "ground beef",
+        "replace": "plant-based beef"
+      },
+      {
+        "find": "Cheese",
+        "drop": true
+      },
+      {
+        "find": "Sour cream",
+        "drop": true
+      }
+    ]
+  },
+  "Baked Sweet Potato": {
+    "vegan": false,
+    "swaps": [
+      {
+        "find": "Butter or vegan butter",
+        "replace": "vegan butter"
+      },
+      {
+        "find": "Greek yogurt or tzatziki",
+        "drop": true
+      }
+    ]
+  },
+  "Chili (Vegan or Not)": {
+    "vegan": false,
+    "swaps": [
+      {
+        "find": "ground beef",
+        "replace": "Meatless Original Crumbles"
+      },
+      {
+        "find": "For beef",
+        "drop": true
+      }
+    ]
+  },
+  "Frozen Vegetables Soup": {
+    "vegan": false,
+    "swaps": [
+      {
+        "find": "chicken broth",
+        "replace": "vegetable broth"
+      },
+      {
+        "find": "Worcestershire",
+        "drop": true
+      },
+      {
+        "find": "cream",
+        "replace": "coconut milk"
+      }
+    ]
+  }
+}

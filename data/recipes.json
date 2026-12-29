@@ -16,7 +16,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n7 tart Apples, peeled, cored, and sliced\n4 teaspoons Lemon Juice\n1/2 teaspoon Vanilla\n1 cup Brown Sugar\n1 cup Rolled Oats\n1/2 teaspoon Cinnamon\n1/2 cup Butter, at room temperature\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 375°F.\nToss the apples with the lemon juice and vanilla. Spread them in a 9x13 pan.\nMix the brown sugar, oats, and cinnamon. Cut in the butter until the topping is crumbly.\nSprinkle it over the apples.\nBake 45 minutes, until the topping is crunchy and the apples are tender.\nServe warm, with ice cream or whipped cream if you want it.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Bagel B*****s",
@@ -35,7 +36,8 @@
     ],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 block Velveeta Cheese (or old English cheese).\n1 pound Sausage.\n1 pack of English Muffins.\n\n[[u]]Instructions:[[/u]]\nChop up sausage and cook in a pan until it is almost done.\nAdd velveeta (all blocked up) and melt everything together\nPut on the muffins.\nPreheat oven to 350 F.\nCook for 10 minutes in oven.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Baked Beans w/ Cheese Bake",
@@ -49,7 +51,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 pound ground beef\n1 small onion – chopped.\n16 ounce can baked beans (I use Bush’s Original)\n1 green pepper – chopped.\n½ cup BBQ sauce\n1-2 cups shredded cheddar cheese.\n[[u]]Instructions:[[/u]]\nBrown ground beef, green pepper, and onion together. Drain grease.\nMix with baked beans and BBQ sauce.\nPour in casserole dish.\nBake at 350 degrees for 35 minutes.\nPut shredded cheese on top and return to oven just long enough to melt the cheese.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Baked Potato Soup",
@@ -68,7 +71,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n6 slices Bacon, chopped\n1 small Onion, diced\n2 tablespoons Flour\n2 cloves Garlic, minced\n3 cups Chicken Broth\n1/2 teaspoon Salt\n1/4 teaspoon Black Pepper\n3 cups Mashed Potatoes\n1 1/4 cups shredded sharp Cheddar, divided\n1/2 cup Buttermilk\n1/3 cup Sour Cream, plus more for serving\n2 Green Onions, chopped\n\n[[u]]Instructions:[[/u]]\nCook the bacon until crisp. Set it aside and leave the drippings in the pot.\nCook the onion in the drippings until soft, about 5 minutes.\nStir in the garlic and flour for 1 minute.\nWhisk in the broth, salt, and pepper. Simmer 5 minutes.\nStir in the mashed potatoes and simmer 5 minutes more.\nStir in the buttermilk, 1 cup of the cheese, half the bacon, and the sour cream.\nTop each bowl with the rest of the cheese and bacon, more sour cream, and the green onions.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Baked Sweet and Sour Chicken",
@@ -87,7 +91,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 1/2 pounds chicken, bite-size\n1/3 cup cornstarch\n1 bell pepper, chunked\n1 cup pineapple chunks\n1/3 cup pineapple juice\n3 tablespoons ketchup\n2 tablespoons rice vinegar\n2 tablespoons soy sauce\n2 tablespoons brown sugar\n1 teaspoon garlic\n\n[[u]]Instructions:[[/u]]\nToss the chicken with cornstarch\nOven: 400 degrees\nTime: 20 minutes, flip halfway\nSimmer the sauce ingredients until thick\nToss the chicken, pepper, and pineapple with the sauce",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Baked Sweet Potato",
@@ -106,7 +111,18 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\nSweet Potatoes\nButter or vegan butter (optional, topping)\nSea salt (optional, topping)\nChives (optional, topping)\nGreek yogurt or tzatziki (optional, topping)\nGuacamole (optional, topping)\nCreamy avocado cilantro lime dressing (optional, topping)\n\n[[u]]Instructions:[[/u]]\nPlace a piece of aluminium foil on a baking sheet.\nUse a fork to poke holes into the sweet potatoes,\nSet them on the baking sheet.\nPreheat the oven to 425°F.\nRoast for 40 to 50 minutes, or until puffed up and soft inside when pierced with a fork.\nServe with (optional) desired toppings.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false,
+    "vegan_swaps": [
+      {
+        "find": "Butter or vegan butter",
+        "replace": "vegan butter"
+      },
+      {
+        "find": "Greek yogurt or tzatziki",
+        "drop": true
+      }
+    ]
   },
   {
     "title": "Baked Ziti",
@@ -125,7 +141,99 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 pound Italian Sausage\n1 small Onion, diced\n1 jar (28 ounces) Pasta Sauce\n1 can (14.5 ounces) Diced Tomatoes\n1/2 cup Water\n2 teaspoons Italian Seasoning\n16 ounces Ziti\n15 ounces Ricotta\n1 Egg\n2 tablespoons chopped Parsley\n2 cups shredded Mozzarella, divided\n1/4 cup shredded Parmesan\nSalt and Pepper\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 375°F. Grease a 9x13 pan.\nBrown the sausage and onion. Drain the fat.\nAdd the sauce, tomatoes, water, and Italian seasoning. Simmer uncovered about 12 minutes. Season to taste.\nBoil the ziti in salted water until just al dente. Drain well.\nMix the ricotta, egg, parsley, 1 cup of the mozzarella, and the Parmesan.\nSpread 1 cup of sauce in the pan. Add half the ziti, all of the ricotta mixture, and half of the remaining sauce.\nAdd the rest of the ziti and sauce. Top with the rest of the mozzarella.\nBake 25 to 30 minutes, until bubbly.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Balsamic Grilled Vegetable Burgers (Vegan)",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.thefullhelping.com/balsamic-grilled-vegetable-burgers/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1A_q6OnyFHe0L-00H5DCqMmGAgi1hCknc5Mt7QOTqImI/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "For the marinade:\n1/2 cup balsamic vinegar\n1/3 cup olive oil\n2 tablespoons soy sauce, tamari, or liquid aminos\n2 tablespoons maple or agave syrup\n2 teaspoons Italian seasoning or dried oregano\n1–2 cloves minced garlic (optional and to taste)\nFor the burgers:\n2 large or 4 small portobello mushroom caps, stems trimmed and gills removed\n1 small eggplant or 1 baby eggplant, sliced crosswise into 1/2 inch slices\n1 large or 2 small red bell peppers, cut into 2-inch strips\n1 large or 2 small red onions, sliced crosswise into 1/2-inch slices\n4 burger buns, toasted\n\nWhisk the marinade.\nMarinate the vegetables at least 4 hours, or overnight.\nGrill over medium-high, 6–10 minutes, turning until tender.\nOr roast at 425 degrees for 25–35 minutes, flipping halfway.\nPile onto toasted buns.",
+    "has_quick_recipe": true,
+    "note": null,
+    "scalable": {
+      "servings": 4,
+      "yieldLabel": "Servings",
+      "ingredients": [
+        {
+          "header": true,
+          "name": "For the marinade:"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "name": "balsamic vinegar"
+        },
+        {
+          "amount": 0.3333,
+          "unit": "cup",
+          "name": "olive oil"
+        },
+        {
+          "amount": 2,
+          "unit": "tablespoons",
+          "name": "soy sauce, tamari, or liquid aminos"
+        },
+        {
+          "amount": 2,
+          "unit": "tablespoons",
+          "name": "maple or agave syrup"
+        },
+        {
+          "amount": 2,
+          "unit": "teaspoons",
+          "name": "Italian seasoning or dried oregano"
+        },
+        {
+          "amount": 1,
+          "amountTo": 2,
+          "name": "cloves minced garlic (optional and to taste)"
+        },
+        {
+          "header": true,
+          "name": "For the burgers:"
+        },
+        {
+          "amount": 2,
+          "name": "large or 4 small portobello mushroom caps, stems trimmed and gills removed"
+        },
+        {
+          "amount": 1,
+          "name": "small eggplant or 1 baby eggplant, sliced crosswise into 1/2 inch slices"
+        },
+        {
+          "amount": 1,
+          "name": "large or 2 small red bell peppers, cut into 2-inch strips"
+        },
+        {
+          "amount": 1,
+          "name": "large or 2 small red onions, sliced crosswise into 1/2-inch slices"
+        },
+        {
+          "amount": 4,
+          "name": "burger buns, toasted"
+        }
+      ],
+      "steps": [
+        "Whisk the marinade.",
+        "Marinate the vegetables at least 4 hours, or overnight.",
+        "Grill over medium-high, 6–10 minutes, turning until tender.",
+        "Or roast at 425 degrees for 25–35 minutes, flipping halfway.",
+        "Pile onto toasted buns."
+      ]
+    },
+    "vegan": true
   },
   {
     "title": "Banana Bread",
@@ -144,7 +252,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 to 3 very ripe Bananas, mashed (about 1 1/4 to 1 1/2 cups)\n1/3 cup Butter, melted\n1/2 teaspoon Baking Soda\n1 pinch Salt\n3/4 cup Sugar\n1 Egg, beaten\n1 teaspoon Vanilla\n1 1/2 cups Flour\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 350°F. Butter an 8x4-inch loaf pan.\nMash the bananas. Stir in the melted butter.\nMix in the baking soda, salt, sugar, egg, and vanilla, then the flour.\nPour the batter into the pan.\nBake 55 to 65 minutes, until a toothpick comes out clean. Tent with foil if the top browns before the center is done.\nCool in the pan a few minutes, then turn it out and cool before slicing.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Banana Pudding",
@@ -158,7 +267,68 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients[[/u]]\n1 can Sweetened Condensed Milk\n1 1/2 cups Cold Water\n1 package Instant Vanilla Pudding\n3 cups Heavy Cream\n1 box Nilla Wafers\n5 ripe Bananas, sliced\n\n[[u]]Instructions[[/u]]\nWhisk the milk, water, and pudding until smooth.\nChill until firm, 1–2 hours.\nWhip the cream to stiff peaks:\n  Blend on low for 10 - 20 seconds 1 time.\n  2-4 blend intervals for 5-10 seconds on medium or high.\nLayer pudding, wafers, and bananas, ending with pudding\nChill, then garnish with a few wafers",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Banana Pudding Option 1",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-banana-pudding/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1wpm9dmHYAxip4E-BsYYLohKydKYrUGwoTXEBLqZv2Ks/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n3 cups full-fat Oat Milk\n1/2 cup Cornstarch\n1/2 cup Sugar\n1 teaspoon Vanilla\n1 container (9 ounces) Coco Whip, or other vegan whipped topping\n9 ounces vegan Vanilla Wafers\n4 to 6 barely ripe Bananas, sliced\n\n[[u]]Instructions:[[/u]]\nWhisk the oat milk and cornstarch until smooth.\nStir that into a pot with the sugar. Cook over medium-high, whisking, until it thickens, about 5 minutes.\nTake it off the heat and stir in the vanilla. Cover and chill about 2 hours.\nBeat in the Coco Whip.\nLayer one third of the wafers, bananas, and custard in a dish. Repeat two more times.\nChill at least 4 hours before serving.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Banana Pudding Option 2",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.makingthymeforhealth.com/southern-style-vegan-banana-pudding/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1nb3Qvq8u6fPIhpK50V83lZl4T0HLsvfXVpzLPzVx7r4/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 1/2 cups unsweetened Soy Milk, or another plant milk\n4 tablespoons Cornstarch\n1/4 cup Sugar\n2 teaspoons Vanilla\n2 large Bananas, sliced\n12 to 15 vegan Vanilla Wafers\n1/2 cup Aquafaba, the liquid from a can of chickpeas\n1/4 teaspoon Cream of Tartar\na splash of Vanilla, for the topping\n2 tablespoons Sugar, for the topping\n\n[[u]]Instructions:[[/u]]\nWhisk 1/2 cup of the soy milk with the cornstarch and sugar until smooth.\nPour that into a pot with the rest of the soy milk. Cook over medium heat, whisking, until it thickens, about 2 minutes.\nTake it off the heat and stir in the vanilla. Cover and chill at least 3 hours.\nBeat the chilled pudding until smooth.\nCover the bottom of an 8x8 dish with the wafers. Add the bananas, then the pudding.\nBeat the aquafaba and cream of tartar until stiff peaks form, about 7 to 10 minutes. Beat in the sugar and vanilla.\nSpread the topping on the pudding. Broil 20 to 30 seconds, until the peaks are lightly golden.\nChill about 1 hour before serving. Coconut whipped cream can stand in for the topping.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Banana Pudding Option 3",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://myquietkitchen.com/vegan-banana-pudding/#recipe"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1_y4ofqiMehK34G0t64iOg7uQt0HvpcRHJIPPI6OtNTU/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 boxes instant vegan Vanilla Pudding\n2 2/3 to 4 cups unsweetened non-dairy Milk, almond if you have it\n9 ounces vegan Vanilla Wafers\n2 large barely ripe Bananas\n3 cups Coco Whip, thawed\n1 tablespoon Lemon Juice, optional\n\n[[u]]Instructions:[[/u]]\nCheck the pudding box. With Jell-O or Simply Desserts, use 1 1/3 cups milk per box so the pudding sets.\nPrepare one box of pudding with the milk. Beat it until it thickens, 1 to 2 minutes.\nLine an 8- or 9-inch dish with wafers. Add sliced banana from one banana, then the pudding.\nPrepare the second box of pudding the same way.\nAdd another layer of wafers, the second banana, and the pudding.\nChill at least 3 hours.\nTop with Coco Whip. If you add banana slices on top, toss them with the lemon juice first.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Beef and Broccoli",
@@ -177,7 +347,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 tablespoons Cornstarch\n1/4 cup Water, for the sauce\n1 teaspoon Sugar\n1 tablespoon dark Soy Sauce\n1 1/2 tablespoons light Soy Sauce\n1 tablespoon Shaoxing Wine\n1/8 teaspoon Chinese Five Spice\n1 teaspoon Sesame Oil\n1/8 teaspoon Black Pepper\n2 tablespoons Oil\n12 ounces Beef, sliced 1/4 inch thick\n1 clove Garlic, chopped\n1 teaspoon Ginger, chopped\n4 to 5 cups Broccoli florets, cooked briefly\n1 cup Water\n\n[[u]]Instructions:[[/u]]\nStir the cornstarch into the 1/4 cup water, then mix in the sugar, soy sauces, wine, five spice, sesame oil, and pepper.\nToss the beef with 2 tablespoons of that sauce.\nHeat the oil over high heat. Spread the beef in the pan and leave it 1 minute, then stir until it is just cooked. Add the garlic and ginger for about 30 seconds.\nPour in the rest of the sauce and 1 cup water.\nWhen it bubbles, add the broccoli. Simmer about 1 minute, until the sauce thickens.\nServe over rice.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Beef Stew",
@@ -186,7 +357,8 @@
     "picture_links": [],
     "quick_recipe": null,
     "has_quick_recipe": false,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Beet Smoothie",
@@ -204,7 +376,27 @@
     "picture_links": [],
     "quick_recipe": "1 small cooked beet\n1 banana\n1 cup frozen berries\n1 cup milk or yogurt\n1 teaspoon grated ginger\nhoney, to taste\n\nBlend until smooth",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Black Beans",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Recipe",
+        "url": "https://docs.google.com/document/d/1J9ILnAWqAIRRYXkrO9iVRC_MoPPtb0hZHt3ih5nXHos/edit?tab=t.0"
+      },
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1tSCvoO24Iw66hugreu54TRXhO1FAGmJSq1CmsWPOTak/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 pound dried black beans\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with a few inches of water. Add the salt and aromatics\nBoil, then simmer 60–90 minutes, until tender",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Bone Broth",
@@ -294,7 +486,8 @@
         "Strain, cool, and lift off the fat.",
         "Refrigerate about 5 days, or freeze up to 6 months."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Breakfast Burritos",
@@ -313,7 +506,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n8 ounces Cheddar, shredded\n1 Onion, diced\n1 Bell Pepper, diced\n2 tablespoons Butter, divided\nSalt and Pepper\n1 pound cooked Ham, diced\n12 Eggs\n8 large Flour Tortillas\n\n[[u]]Instructions:[[/u]]\nCook the onion and pepper in 1/2 tablespoon butter until soft. Season and set aside.\nBrown the ham in 1/2 tablespoon butter. Set aside.\nLightly whisk the eggs. Scramble them in the remaining butter until just set, still a little moist. Season.\nOnto each tortilla, add eggs, the peppers and onion, cheese, and ham.\nFold the bottom up, fold in the sides, and roll to close.\nWrap each one in parchment. Freeze in a bag for up to 3 months.\nThaw overnight, then microwave 1 to 2 minutes, or heat in a skillet until the tortilla is crisp and the center is warm.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Breakfast for dinner",
@@ -322,7 +516,8 @@
     "picture_links": [],
     "quick_recipe": null,
     "has_quick_recipe": false,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Breakfast Tater Tot Casserole",
@@ -341,7 +536,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients[[/u]]\n1 pound Hot Bulk Pork Sausage\n1 medium Onion, diced\n1 Red Bell Pepper, chopped\n1 Green Bell Pepper, chopped\n3 cloves Garlic, minced\n1 1/2 cups Sharp Cheddar, grated\n1 1/2 cups Pepper Jack, grated\n8 large Eggs\n2 cups Half-and-Half\n4 ounces Diced Green Chilies\n1 teaspoon Dried Parsley\n1/2 teaspoon Paprika\n1/2 teaspoon Ground Mustard\n1/2 teaspoon Dried Oregano\n1/2 teaspoon Salt\n1/2 teaspoon Pepper\n1 32-ounce bag Frozen Tater Tots, divided (don't thaw)\n\n[[u]]Instructions[[/u]]\nCook the sausage, onion, and peppers until the sausage is done and the onion is soft.\nAdd the garlic for 30 seconds.\nDrain and let it cool slightly.\nOil a 9x13 dish.\nWhisk the eggs, half-and-half, chilies, parsley, and seasonings.\nHeat the oven to 350°F.\nStir in half the tater tots and 3/4 cup of each cheese.\nPour on the eggs and top with the rest of the tots.\nBake uncovered for 70–80 minutes, until the eggs are set.\nAdd the remaining cheese and bake 5–10 minutes, until melted.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Broccoli Cheese Chowder",
@@ -360,7 +556,8 @@
     "picture_links": [],
     "quick_recipe": "2 tablespoons butter\n1 onion, chopped\n2 tablespoons flour\n3 cups broth\n2 cups diced potato\n4 cups broccoli florets\n1 cup milk\n2 cups shredded cheddar\nsalt and pepper\n\nCook the onion in the butter. Stir in the flour\nAdd the broth and potato. Simmer until the potato is tender\nAdd the broccoli and cook until just tender\nStir in the milk and cheese until melted",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Broccoli Feta Soup",
@@ -379,7 +576,8 @@
     "picture_links": [],
     "quick_recipe": "1 onion, chopped\n3 cloves garlic\n6 cups broccoli florets\n4 cups broth\n4 ounces feta\nsalt and pepper\n\nCook the onion and garlic\nAdd the broccoli and broth. Simmer until the broccoli is soft\nBlend with the feta. Season",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Brownie Cookies",
@@ -398,7 +596,48 @@
     "picture_links": [],
     "quick_recipe": "1/2 cup butter\n1 cup sugar\n2 eggs\n1 teaspoon vanilla\n1/2 cup cocoa\n1 cup flour\n1/2 teaspoon salt\n1 cup chocolate chips\n\nBaked\nMix the butter, sugar, eggs, and vanilla\nStir in the cocoa, flour, salt, and chips\nOven: 350 degrees\nTime: 8–10 minutes",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Brownies",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-brownies/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1Cd1-cf0tMbGiXF_4XLYX8kwhAZT0FHBxEY9GVsAy3So/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n4 tablespoons ground Flax\n1/2 cup Water\n1/2 cup vegan Butter, melted\n1 cup Sugar\n1 cup packed Brown Sugar\n1 tablespoon Vanilla\n1 cup Flour\n1 cup unsweetened Cocoa Powder\n1/2 teaspoon Salt\n1 teaspoon Baking Powder\n1 cup vegan Chocolate Chips\n\n[[u]]Instructions:[[/u]]\nStir the flax and water. Let it thicken. Heat the oven to 350°F and line a 7x11 pan with parchment.\nWhisk the melted vegan butter and sugars. Whisk in the flax mixture and vanilla.\nStir in the flour, cocoa, salt, and baking powder just until combined.\nFold in half the chocolate chips. Spread the batter in the pan and sprinkle the rest of the chips on top.\nBake 35 to 40 minutes. They will look soft and firm up as they cool.\nCool 15 minutes in the pan, then lift them out and cool 15 to 30 minutes more before slicing.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Buffalo Cauliflower Wings (Vegan)",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.loveandlemons.com/buffalo-cauliflower-wings/#wprm-recipe-container-66209"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1l5Bh09H8F41NEugDKJ5h5fcz2FRIyku3M6ZLxrIk2D0/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "2/3 cup flour\n1/4 cup cornstarch\n1 teaspoon garlic powder\n1 teaspoon onion powder\n1 teaspoon paprika\n1/2 teaspoon salt\n3/4 cup water\n1 cauliflower, in large florets\nbuffalo sauce\n\nBaked\nWhisk the dry ingredients and water. Coat the florets\nOven: 450 degrees\nTime: 10 minutes, flip, then 10 minutes more\nBrush with buffalo sauce\nTime: 12–15 minutes more, until crisp",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Buffalo Chicken Dip",
@@ -412,7 +651,8 @@
     "picture_links": [],
     "quick_recipe": "2 cans chunk chicken, drained\n3/4 cup hot sauce\n2 packages cream cheese, softened\n1 cup ranch dressing\n1 1/2 cups shredded cheddar\ncelery and crackers, for serving\n\nHeat the chicken and hot sauce, 3–5 minutes\nStir in the cream cheese and ranch until warm\nMix in half the cheddar and top with the rest\nSlow cooker on Low, about 35 minutes\nServe warm",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Burger and Fries",
@@ -431,7 +671,8 @@
     "picture_links": [],
     "quick_recipe": "1 pound ground beef\nsalt and pepper\n4 buns\ncheese, optional\n2 large potatoes\n1 tablespoon oil\n\nCut the potatoes into fries. Toss with oil, salt, and pepper\nOven: 425 degrees\nTime: 25–30 minutes, flip halfway\nSalt the beef and form 4 thin patties\nCook in a hot skillet, about 3 minutes a side. Add cheese and serve on the buns",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Candied Yams",
@@ -517,7 +758,8 @@
         "Cover and bake at 350 degrees for 40 minutes.",
         "Uncover, toss, and bake 30–40 minutes more, until tender and syrupy."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Caprese",
@@ -567,7 +809,47 @@
         "Overlap the tomato, mozzarella, and basil.",
         "Drizzle with olive oil. Season with salt and pepper."
       ]
-    }
+    },
+    "vegan": false
+  },
+  {
+    "title": "Cauliflower",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Recipe",
+        "url": "https://docs.google.com/document/d/1ddP3yONfE7ymuP7PsYvhdr39foNh9LvNN5g_FrPBUTE/edit?tab=t.0"
+      },
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1gnWmZ7AeCfnZeFEZH80LOL4cQn9LEs5zmwQ33LwWoSo/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 cauliflower, in florets\n1 tablespoon olive oil\nsalt and pepper\n\nBaked\nToss the florets with oil, salt, and pepper\nOven: 425 degrees\nTime: 20–25 minutes, until browned",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Cauliflower Shepherd's Pie",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-shepherds-pie/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1D3nfKEWekcDiQQ1bTjzgY7cCELqE3p3JykKT2m8Hms8/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 small head Cauliflower, or 3 cups riced Cauliflower\n1 cup Walnuts\n8 ounces Mushrooms\n2 tablespoons Olive Oil\n1 small Onion, diced\n3 tablespoons Soy Sauce\n1 teaspoon vegan Worcestershire\n1 teaspoon dried Basil\n1 teaspoon Onion Powder\n1/2 teaspoon Garlic Powder\nSalt\n1 cup frozen Peas, thawed\n1 cup frozen Corn, thawed\n7 Russet Potatoes, about 2 1/2 pounds\n1 cup raw Cashews\n3/4 cup Water\n\n[[u]]Instructions:[[/u]]\nBoil the peeled potatoes until tender, about 15 minutes. Drain.\nSoak the cashews in hot water 5 minutes, drain, and blend with 3/4 cup water until smooth. Mash the potatoes with the cashew cream and salt.\nPulse the cauliflower, walnuts, and mushrooms into small pieces. Do not turn them into paste.\nCook the onion in the oil 2 to 3 minutes. Add the cauliflower mixture, soy sauce, Worcestershire, basil, onion powder, and garlic powder. Cook 15 to 20 minutes. Salt to taste.\nHeat the oven to 400°F. Spread the vegetable mixture in a greased 9x13 dish. Add the peas and corn, then the mashed potatoes.\nBake 25 minutes. Broil about 2 minutes if you want the top browner.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Chanko Nabe",
@@ -748,7 +1030,8 @@
         "Add the meatballs and remaining meat and vegetables. Simmer about 10 minutes more.",
         "Serve with ponzu or sesame sauce. Finish the broth with rice or noodles for 2–3 minutes."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Chanko Nabe (Sumo Stew)",
@@ -929,7 +1212,8 @@
         "Add the meatballs and remaining meat and vegetables. Simmer about 10 minutes more.",
         "Serve with ponzu or sesame sauce. Finish the broth with rice or noodles for 2–3 minutes."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Cheese-Wrapped Chicken Taquitos",
@@ -948,7 +1232,8 @@
     "picture_links": [],
     "quick_recipe": "2 cups shredded cooked chicken\n1/2 teaspoon chili powder\n1/2 teaspoon cumin\nsalt\n8 slices cheese, or cheese slices large enough to wrap\n\nBaked\nMix the chicken and spices\nSpoon onto the cheese and roll into taquitos\nOven: 400 degrees\nTime: 10–12 minutes, until the cheese is crisp",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chicken Breast",
@@ -967,7 +1252,8 @@
     "picture_links": [],
     "quick_recipe": "Oven: 400 deg - 18-22 min\nSmall breasts (~5–6 oz): 18 minutes\nMedium (~7–8 oz): 20 minutes\nLarge (~9–10 oz): 22–25 minutes",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chicken Casserole",
@@ -986,7 +1272,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n3 cups cooked Chicken, chopped\n3 cups cooked Rice\n1 can Cream of Chicken Soup\n1/2 cup Milk\n1 1/2 cups shredded Cheddar\nSalt and Pepper\n\n[[u]]Instructions:[[/u]]\nStir the chicken, rice, soup, milk, salt, pepper, and 1 cup of the cheese.\nSpread it in a greased 9x13 pan.\nTop with the rest of the cheese.\nHeat the oven to 350°F.\nBake 25 minutes.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chicken Fajitas",
@@ -1005,7 +1292,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 3/4 pounds Chicken tenderloins or breasts\n1/4 cup Vegetable Oil\n3 cloves Garlic, minced\n1 tablespoon Lime Zest\n1 teaspoon Cumin\n3/4 teaspoon Oregano\n3/4 teaspoon Ancho Chile Powder\n1/2 teaspoon Smoked Paprika\n1 teaspoon Salt\n8 to 12 small Flour Tortillas\n2 tablespoons Oil\n1 large Red Onion, sliced 1/4 inch thick\n2 Bell Peppers, sliced 1/4 inch thick\n1/4 teaspoon Salt\n1/2 teaspoon Sugar\n\n[[u]]Instructions:[[/u]]\nMix the vegetable oil, garlic, lime zest, cumin, oregano, chile powder, paprika, and 1 teaspoon salt. Coat the chicken and refrigerate at least 8 hours, or overnight.\nGrill the chicken 2 to 3 minutes per side. Rest, then slice.\nCook the onion and peppers in the 2 tablespoons oil with 1/4 teaspoon salt and the sugar until softened and lightly browned.\nWarm the tortillas and fill them with the chicken and peppers.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chicken Noodle Soup",
@@ -1114,7 +1402,8 @@
         "Boil, add the noodles, and cook until just tender.",
         "Stir in the chicken and adjust the seasoning."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Chicken Parmesan",
@@ -1133,7 +1422,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n3 Chicken Breasts, halved into 6 thin pieces\n1 teaspoon Salt, plus more for the crumbs and egg\n1/2 teaspoon Black Pepper, plus more for the crumbs and egg\n1/2 teaspoon Italian Herbs, plus a little more for the egg\n1/3 cup Flour\n2 Eggs\n1 clove Garlic, minced\n1 1/2 cups Panko\n1/2 cup Parmesan, for the crumbs\nOil, for frying\n1 tablespoon Olive Oil\n2 cloves Garlic, minced\n1/4 cup Onion, finely chopped\n14 ounces Tomato Passata\n1/2 cup Chicken Broth\n2 cups shredded Mozzarella\n3/4 cup Parmesan, for the top\n\n[[u]]Instructions:[[/u]]\nSeason both sides of the chicken with the salt, pepper, and Italian herbs. Refrigerate 30 minutes.\nCook the onion and 2 cloves garlic in the olive oil until soft. Add the passata and broth and simmer about 10 minutes, until thickened.\nHeat the oven to 350°F.\nSet out the flour, the eggs beaten with 1 clove garlic, and the panko mixed with 1/2 cup Parmesan.\nCoat each piece in flour, then egg, then crumbs.\nFry in 2/3 inch of oil, about 2 minutes on the first side and 1 1/2 minutes on the second, until golden.\nSpoon sauce over most of each piece, leaving the edges bare. Top with mozzarella and the rest of the Parmesan.\nBake 15 minutes, until the cheese melts.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chicken Pot Pie",
@@ -1152,7 +1442,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 whole Chicken, about 3 1/2 pounds\n1 Onion, 1 Carrot, and 1 Celery stalk, for the stock\nSalt\n1/3 cup Butter\n1 Onion, chopped\n2 Carrots, sliced\n2 Celery stalks, sliced\n1/2 cup Flour\n4 cups Chicken Stock, from poaching the chicken\n1 cup Milk\n1/4 cup dry Sherry\n1 cup frozen Peas\n1 teaspoon dried Thyme\nBlack Pepper\nPie Crust, enough for the tops\n\n[[u]]Instructions:[[/u]]\nCover the chicken with water. Add the stock onion, carrot, celery, and a pinch of salt. Simmer until the chicken is cooked through.\nPull the meat off the bones and strain the stock.\nCook the chopped onion, carrots, and celery in the butter until softened.\nStir in the flour, then the stock, milk, and sherry. Simmer until the sauce thickens.\nStir in the chicken, peas, and thyme. Season with salt and pepper.\nSpoon it into a pie dish or into ramekins. Cover with crust.\nBake at 400°F until the crust is browned, about 25 minutes for ramekins.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chicken Salad",
@@ -1171,7 +1462,8 @@
     "picture_links": [],
     "quick_recipe": "2 cups cooked chicken, chopped\n1/2 cup mayonnaise\n1 rib celery, diced\n1 tablespoon lemon juice\n1 teaspoon Dijon mustard\nsalt and pepper\nfresh herbs, optional\n\nStir everything together\nChill",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chicken Thighs",
@@ -1190,7 +1482,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Baked[[/u]]\nOven: 400 degrees\nTime: 30-40 minutes",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chicken Tikka Masala",
@@ -1209,7 +1502,8 @@
     "picture_links": [],
     "quick_recipe": "1 1/2 pounds chicken, bite-size\n1/2 cup yogurt\n1 tablespoon garam masala\n1 teaspoon cumin\n1 onion, chopped\n3 cloves garlic\n1 tablespoon grated ginger\n1 can tomato sauce\n1/2 cup cream\nsalt\n\nToss the chicken with the yogurt, garam masala, and cumin\nCook the onion, garlic, and ginger. Add the tomato sauce\nAdd the chicken. Simmer until cooked through, about 20 minutes\nStir in the cream. Serve with rice",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chicken Tortilla Casserole",
@@ -1227,7 +1521,48 @@
     "picture_links": [],
     "quick_recipe": "3 cups shredded cooked chicken\n1 can enchilada sauce\n1 can black beans, drained\n1 cup corn\n8 corn tortillas, cut into strips\n2 cups shredded cheese\n\nBaked\nStir the chicken, sauce, beans, and corn\nLayer with the tortillas and half the cheese in a greased 9x13\nTop with the rest of the cheese\nOven: 350 degrees\nTime: 25 minutes",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Chickpea Curry",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/chickpea-curry/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1lYb21aEcVv582YC82rOU5U61MuGQD05us9n3boZZTbY/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 tablespoons Olive Oil\n1 large Onion, sliced or diced\n3 cloves Garlic, minced\n2 tablespoons mild Curry Paste\n1 can (15 ounces) crushed Tomatoes\n1 can (13.5 ounces) full-fat Coconut Milk\n2 cans (15 ounces) Chickpeas, drained and rinsed\nJuice of 1/2 Lime\n1 teaspoon Sugar\n1/2 teaspoon Salt, plus more to taste\n2 cups baby Spinach\nCooked Rice, for serving\n\n[[u]]Instructions:[[/u]]\nHeat the oil and cook the onion about 5 minutes.\nAdd the garlic and curry paste. Cook 1 to 2 minutes.\nAdd the tomatoes, coconut milk, and chickpeas. Simmer about 10 minutes.\nStir in the lime, sugar, salt, and spinach. Cook until the spinach wilts.\nServe over rice.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Chickpeas",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.inspiredtaste.net/26952/how-to-cook-dried-chickpeas/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1FCRUQDJVCyeINIYDLWPx93AaiOxl6ATlSxduawrap28/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "Before cooking:\nLook through the dried beans and pick out anything that doesn’t look like a bean (sometimes a rock or something else from the bulk aisle sneaks in).\nSoak the beans for at least 8 hours\n\nStovetop:\nPlace the soaked, drained, and rinsed chickpeas into a large pot.\nAdd salt, bay leaf, garlic cloves, and onion half.\nCover with several inches of water.\nBring to a boil.\nReduce the heat and simmer until the beans reach your desired softness, 1 ½ to 2 hours.\n  For firmer beans, perfect for salads, simmer with the lid off.\n  For softer, creamier beans, ideal for hummus, simmer with the lid slightly ajar.\n\nRoasting:\nAfter cooking the beans via stovetop:\n  Oven: 425 degrees\n  Time: 25 - 35 minutes",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Chili (Vegan or Not)",
@@ -1241,7 +1576,18 @@
     "picture_links": [],
     "quick_recipe": "Vegan Chili with Beans\n\n1 - Package Meatless Original Crumbles (or ½ to 1 lb ground beef)\nFor beef: Use 93/7 if possible and drain the grease off\n1 - small onion\n3 cans tomato soup\n1 can water\n3 cans Red Kidney Beans\n2 tsp Chili Powder.\n\nBrown meatless crumbles with chopped onion.\nPour in good-sized pot and add the other ingredients.\nStir well and let simmer 20 min.\nBe sure and stir often so will not stick to bottom of pot.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false,
+    "vegan_swaps": [
+      {
+        "find": "ground beef",
+        "replace": "Meatless Original Crumbles"
+      },
+      {
+        "find": "For beef",
+        "drop": true
+      }
+    ]
   },
   {
     "title": "Chili for Hot Dogs/Hamburgers",
@@ -1259,7 +1605,8 @@
     "picture_links": [],
     "quick_recipe": "1 pound ground beef\n1 small onion, chopped\n2 cloves garlic\n2 tablespoons chili powder\n1 teaspoon cumin\n1 cup tomato sauce\n1/2 cup water\nsalt\n\nBrown the beef and onion. Drain\nAdd the garlic, chili powder, and cumin\nStir in the tomato sauce and water\nSimmer 20 minutes. Serve on hot dogs or burgers",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chipotle Mayonnaise",
@@ -1273,7 +1620,8 @@
     "picture_links": [],
     "quick_recipe": "1 cup mayonnaise\n1 canned chipotle pepper in adobo\n2 teaspoons adobo sauce\n1 teaspoon lime juice\nsalt\n\nBlend until smooth\nKeep in the fridge up to a week",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chipotle Steak Bowl",
@@ -1287,7 +1635,28 @@
     "picture_links": [],
     "quick_recipe": "Ingredients:\n1 cups jasmine rice\n1 tablespoons neutral oil\n0.3 cups fresh cilantro, chopped\n1 lime\n1 ribeye steak\nChipotle peppers in adobo sauce\nCumin\nSalt\n\nDirections:\n1. Marinate 1 ribeye steak with chipotle peppers in adobo sauce. Cover and refrigerate overnight, or 1–2 hours before cooking.\n2. Sear the steak: Heat 1 tablespoons oil in a cast iron or pan over high heat. Sear steak for 2 minutes per side. Season with salt and cumin while cooking.\n3. 1 cup washed jasmine rice on the stovetop. Add 2 cups of water and drizzle of oil. Bring to a boil. Reduce heat to low, cover, and cook until water is fully absorbed and rice is tender.\n4. Finish the rice with a drizzle of oil then mix in 0.3 cups fresh cilantro, chopped, 0.5 teaspoons salt, and 1 lime, juiced.\n5. Plate & serve: Slice the ribeye against the grain and serve over the cilantro lime rice.s",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Chocolate Chip Cookies",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-chocolate-chip-cookies/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1MGaaRX3DC4A49wH4wNL-me-JZnOWYVMd_boOS_O07Jw/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 tablespoon ground Flaxseed\n2 1/2 tablespoons Water\n1/2 cup vegan Butter, softened\n1 1/4 cups packed Brown Sugar\n2 teaspoons Vanilla\n1 1/2 cups Flour\n2 teaspoons Cornstarch\n1 teaspoon Baking Soda\n1/4 teaspoon Salt\n1 cup vegan Chocolate Chips\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 350°F and line two baking sheets.\nStir the flaxseed and water. Let it sit while you mix.\nBeat the vegan butter and brown sugar 1 to 2 minutes. Mix in the vanilla and flax mixture.\nMix in the flour, cornstarch, baking soda, and salt just until combined. Stir in the chocolate chips.\nRoll 1 to 2 tablespoon balls onto the pans.\nBake 10 minutes, until barely golden at the edges. Cool 5 minutes on the pan.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Chocolate Mousse",
@@ -1306,7 +1675,8 @@
     "picture_links": [],
     "quick_recipe": "6 ounces chocolate, chopped\n1 1/2 cups cold heavy cream\n1 tablespoon sugar\npinch salt\n\nMelt the chocolate and let it cool slightly\nWhip the cream and sugar to soft peaks\nFold the chocolate into the cream\nChill at least 1 hour",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Chocolate Peanut Butter Balls",
@@ -1325,7 +1695,8 @@
     "picture_links": [],
     "quick_recipe": "1 cup peanut butter\n1/2 cup powdered sugar\n2 tablespoons butter, softened\n1 cup chocolate chips\n1 teaspoon oil\n\nMix the peanut butter, sugar, and butter. Roll into balls\nChill 30 minutes\nMelt the chocolate with the oil and coat the balls\nChill until set",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Cinnamon Roll Bread",
@@ -1344,7 +1715,113 @@
     "picture_links": [],
     "quick_recipe": "3 cups flour\n2 1/4 teaspoons yeast\n1 cup warm milk\n1/4 cup sugar\n1/4 cup butter, melted\n1 egg\n1 teaspoon salt\n1/3 cup brown sugar\n1 tablespoon cinnamon\n\nBaked\nMix the flour, yeast, milk, sugar, butter, egg, and salt into a soft dough\nRise until doubled, about 1 hour\nRoll out, spread with brown sugar and cinnamon, and roll up\nRise 30 minutes in a loaf pan\nOven: 350 degrees\nTime: 30–35 minutes",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Cleansing Detox Soup",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.theglowingfridge.com/cleansing-detox-soup/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1ODJCiNgDJVLCQjvuqaNPRJjEgT6PA29gD7A9lzhd9KY/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1/4 cup water (or vegetable broth)\n1/2 of a red onion, diced\n2 cloves garlic, minced\n3 celery stalks, diced\n3 medium carrots, diced\n1 small head of broccoli, florets\n1 cup chopped tomatoes\n1 tablespoon fresh ginger, peeled and minced\n1 teaspoon turmeric (I used powdered)\n1/4 teaspoon cinnamon\n1/8 teaspoon cayenne pepper, or to taste (optional)\nfine-grain sea salt and black pepper, to taste\n6 cup water (or 4 cups vegetable broth + 2 cups water)\n2 cup kale, de-stemmed and torn in pieces\n1 cup purple cabbage, chopped\n1/2 ce from 1/2 of a small lemon (or a whole lemon, depending how much lemon flavor you prefer)\n\nCook the onion and garlic in a little water for 2 minutes.\nAdd the celery, carrots, broccoli, tomatoes, and ginger. Cook 3 minutes.\nStir in the turmeric, cinnamon, cayenne, salt, and pepper.\nAdd the rest of the water. Simmer 10–15 minutes, until the vegetables are soft.\nAdd the kale, cabbage, and lemon juice for the last 2–3 minutes.",
+    "has_quick_recipe": true,
+    "note": null,
+    "scalable": {
+      "servings": 4,
+      "yieldLabel": "Servings",
+      "ingredients": [
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "name": "water (or vegetable broth)"
+        },
+        {
+          "amount": 0.5,
+          "name": "of a red onion, diced"
+        },
+        {
+          "amount": 2,
+          "name": "cloves garlic, minced"
+        },
+        {
+          "amount": 3,
+          "name": "celery stalks, diced"
+        },
+        {
+          "amount": 3,
+          "name": "medium carrots, diced"
+        },
+        {
+          "amount": 1,
+          "name": "small head of broccoli, florets"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "name": "chopped tomatoes"
+        },
+        {
+          "amount": 1,
+          "unit": "tablespoon",
+          "name": "fresh ginger, peeled and minced"
+        },
+        {
+          "amount": 1,
+          "unit": "teaspoon",
+          "name": "turmeric (I used powdered)"
+        },
+        {
+          "amount": 0.25,
+          "unit": "teaspoon",
+          "name": "cinnamon"
+        },
+        {
+          "amount": 0.125,
+          "unit": "teaspoon",
+          "name": "cayenne pepper, or to taste (optional)"
+        },
+        {
+          "name": "fine-grain sea salt and black pepper, to taste"
+        },
+        {
+          "amount": 6,
+          "unit": "cup",
+          "name": "water (or 4 cups vegetable broth + 2 cups water)"
+        },
+        {
+          "amount": 2,
+          "unit": "cup",
+          "name": "kale, de-stemmed and torn in pieces"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "name": "purple cabbage, chopped"
+        },
+        {
+          "amount": 0.5,
+          "name": "ce from 1/2 of a small lemon (or a whole lemon, depending how much lemon flavor you prefer)"
+        }
+      ],
+      "steps": [
+        "Cook the onion and garlic in a little water for 2 minutes.",
+        "Add the celery, carrots, broccoli, tomatoes, and ginger. Cook 3 minutes.",
+        "Stir in the turmeric, cinnamon, cayenne, salt, and pepper.",
+        "Add the rest of the water. Simmer 10–15 minutes, until the vegetables are soft.",
+        "Add the kale, cabbage, and lemon juice for the last 2–3 minutes."
+      ]
+    },
+    "vegan": true
   },
   {
     "title": "Coleslaw",
@@ -1363,7 +1840,23 @@
     "picture_links": [],
     "quick_recipe": "4 cups shredded cabbage\n1 carrot, shredded\n1/3 cup mayonnaise\n1 tablespoon apple cider vinegar\n1 teaspoon Dijon mustard\n1 teaspoon sugar or honey\nsalt and pepper\n\nWhisk the dressing\nToss with the cabbage and carrot\nChill 30 minutes",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Corn",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1jtaQymLiWybN0sTCawUTaAwrqtFLZzV3Czzxn0AF2oI/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]On the Cob:[[/u]]\nBoil on stovetop\nCrisp-tender corn: 4-6 minutes\nSofter corn: 6-8 minutes",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Crustless Quiche",
@@ -1381,7 +1874,8 @@
     "picture_links": [],
     "quick_recipe": "Vegetable\n6 eggs\n1/2 cup milk\n6–8 cooked breakfast sausage links, sliced\n8 ounces Swiss or Gruyere\nhalf a pack of arugula\n2–3 cloves garlic\n1 small onion, sliced\n8 ounces chopped portobello mushrooms\nsalt and pepper\nbutter\n\nCook the sausage and slice it. Cool\nSauté the onion and mushrooms in butter. Add the garlic and a pinch of salt\nStir in the arugula until it wilts. Cool\nWhisk the eggs, milk, 1/2 teaspoon salt, and pepper\nPut the vegetables and sausage in a greased 9-inch pie dish. Add the cheese, then the eggs\nOven: 350 degrees\nTime: 30–40 minutes, until the center is set\n\nBacon\n8 eggs\n2/3 cup milk\n3 ounces bacon bits\n8–12 ounces shredded cheddar\n1/2 teaspoon salt and black pepper\n\nWhisk the eggs, milk, salt, and pepper\nPut the bacon and cheese in a greased 9-inch pie dish. Add the eggs\nOven: 350 degrees\nTime: 30–40 minutes, until the center is set",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Curried Butternut Squash Soup",
@@ -1400,7 +1894,140 @@
     "picture_links": [],
     "quick_recipe": "1 onion, chopped\n2 cloves garlic\n1 tablespoon curry powder\n1 butternut squash, peeled and cubed\n4 cups broth\n1/2 cup coconut milk\nsalt\n\nCook the onion and garlic. Stir in the curry powder\nAdd the squash and broth. Simmer until soft\nBlend. Stir in the coconut milk",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Dumpling Soup (Vegan)",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.drveganblog.com/easy-dumpling-soup/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1ZJjIn3I2jSNTPqFA9iIS9G7mI9fKdMl5tEca15rjfBA/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "Flavor Base:\n1 tbsp curry paste (red, green, or yellow)\n2 cloves garlic (minced)\n1 tsp ginger (grated)\n2 tbsp parsley (finely chopped)\n2 tbsp tahini\n3 tbsp soy sauce\n3 tbsp hot oil (chili oil or neutral oil)\nSoup:\n150 g noodles (cellophane, ramen, udon, or soba 5.3 oz)\n2 heads bok choy (halved or chopped)\n8–10 gyoza (dumplings, fresh or frozen)\n750 ml hot unsalted noodle cooking water\nOptional Toppings:\n30 g Scallions (or 1 oz, thinly sliced)\n1 tbsp Sesame seeds (or 15 g)\n1 tbsp Chili oil or chili crisp (or 15 ml)\nLime wedges\nSeaweed sheets (nori)\n\nPour the hot oil over the garlic and ginger. Stir in the curry paste, parsley, tahini, and soy sauce.\nBoil the noodles. Add the bok choy for the last 2 minutes. Save the cooking water.\nCook the dumplings until tender.\nWhisk about 3 cups of the hot water into the flavor base. Add more to taste.\nDivide the noodles, bok choy, and dumplings. Pour on the broth and add toppings.",
+    "has_quick_recipe": true,
+    "note": null,
+    "scalable": {
+      "servings": 4,
+      "yieldLabel": "Servings",
+      "ingredients": [
+        {
+          "header": true,
+          "name": "Flavor Base:"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "name": "curry paste",
+          "note": "red, green, or yellow"
+        },
+        {
+          "amount": 2,
+          "unit": "cloves",
+          "name": "garlic",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "name": "ginger",
+          "note": "grated"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "name": "parsley",
+          "note": "finely chopped"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "name": "tahini"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "name": "soy sauce"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "name": "hot oil",
+          "note": "chili oil or neutral oil"
+        },
+        {
+          "header": true,
+          "name": "Soup:"
+        },
+        {
+          "amount": 150,
+          "unit": "g",
+          "name": "noodles",
+          "note": "cellophane, ramen, udon, or soba 5.3 oz"
+        },
+        {
+          "amount": 2,
+          "name": "heads bok choy",
+          "note": "halved or chopped"
+        },
+        {
+          "amount": 8,
+          "amountTo": 10,
+          "name": "gyoza",
+          "note": "dumplings, fresh or frozen"
+        },
+        {
+          "amount": 750,
+          "unit": "ml",
+          "name": "hot unsalted noodle cooking water"
+        },
+        {
+          "header": true,
+          "name": "Optional Toppings:"
+        },
+        {
+          "amount": 30,
+          "unit": "g",
+          "name": "Scallions",
+          "note": "or 1 oz, thinly sliced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "name": "Sesame seeds",
+          "note": "or 15 g"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "name": "Chili oil or chili crisp",
+          "note": "or 15 ml"
+        },
+        {
+          "name": "Lime wedges"
+        },
+        {
+          "name": "Seaweed sheets",
+          "note": "nori"
+        }
+      ],
+      "steps": [
+        "Pour the hot oil over the garlic and ginger. Stir in the curry paste, parsley, tahini, and soy sauce.",
+        "Boil the noodles. Add the bok choy for the last 2 minutes. Save the cooking water.",
+        "Cook the dumplings until tender.",
+        "Whisk about 3 cups of the hot water into the flavor base. Add more to taste.",
+        "Divide the noodles, bok choy, and dumplings. Pour on the broth and add toppings."
+      ]
+    },
+    "vegan": true
   },
   {
     "title": "Dumplings",
@@ -1414,7 +2041,8 @@
     "picture_links": [],
     "quick_recipe": null,
     "has_quick_recipe": false,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Easy Dakdoritang (Spicy Korean Chicken Stew)",
@@ -1428,7 +2056,8 @@
     "picture_links": [],
     "quick_recipe": null,
     "has_quick_recipe": false,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Egg Salad",
@@ -1447,7 +2076,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n8 Eggs\n1/2 cup Mayonnaise\n1/4 cup Chopped Green Onion\n1 teaspoon Yellow Mustard\n1/4 teaspoon Paprika\nSalt, to taste\nPepper, to taste\n\n[[u]]Instructions:[[/u]]\nPut the eggs in a saucepan and cover them with cold water.\nBring the water to a boil, then take the pan off the heat\nCover the pan and let the eggs stand for 10 - 12 minutes.\nCool the eggs, then peel and chop them.\nStir in the mayonnaise, green onion, and mustard.\nSeason with paprika, salt, and pepper.\nServe on bread, crackers, or greens.\n\n[[u]]Note:[[/u]] Leftovers keep in the fridge for up to 4 days.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Eggs",
@@ -1461,7 +2091,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\nOlive oil: 1 ½ to 2 tablespoons (swirl it slightly up the sides of the pot)\nBlack pepper: ¼ to ½ teaspoon\nSalt\nFresh garlic: 2 to 3 cloves, minced\nSoy sauce: 1 ½ to 2 teaspoons\nToasted sesame oil: ½ teaspoon (added at the very end)\nShredded Cheese: ¾ to 1 cup\n\n[[u]]Instructions:[[/u]]\nWhisk the eggs well black pepper and salt - keep salt light at first if adding soy sauce later.\nDo the water test:\n  Set the empty stainless steel pot over medium heat for about 1 to 2 minutes.\n  Flick a few drops of water onto the bottom - it's ready when the drops bead up and glide around instead of sizzling away immediately.\nTurn the heat down to low\nAdd olive oil and coat the base and lower sides\nPour in the eggs and let the bottom set for just a few seconds. Slowly push and fold the cooked curds toward the center so the raw egg runs into the open spots.\nStir in a small splash of soy sauce or a few drops of toasted sesame oil right near the end\n  Note: Sesame oil is strong, so add it off the heat or at the very last second to keep the aroma bright.\nPull the pot off the burner while the eggs still look slightly glossy and soft (when they are about 85% set, since residual heat in the pot will finish them.\n  Stir in the cheese.\nOrder of operations:\n  Fold in the cheese first as you pull the pot off the heat\n  Then drizzle in your soy sauce and sesame oil right after—taste before adding any extra salt, since both cheese and soy sauce are salty.\n\n[[u]]Flavor Options:[[/u]]\nSoy sauce and Sesame Oil:\n  Add a splash of soy sauce and a tiny drizzle of sesame oil at the end for an umami-rich, takeout-style scramble.\n  Fresh garlic sautéed briefly in the olive oil at the start makes the whole batch taste like egg fried rice.\nOlive Oil & Herbs:\n  Stick to olive oil, salt, and pepper, then finish with whatever dried or fresh herbs and spices you have on hand.\nGarlic works great with scrambled eggs, especially paired with the soy sauce, sesame oil, and olive oil you already have.\n  Fresh garlic (minced or grated): Add it to the warm olive oil for 20 to 30 seconds right before pouring in the eggs.\n    Keep the heat on low so it turns fragrant without browning, since burnt garlic tastes bitter.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Energy Bites",
@@ -1516,7 +2147,72 @@
         "Roll into balls.",
         "Freeze about 1 hour, until set. Keep in the fridge up to a week."
       ]
-    }
+    },
+    "vegan": false
+  },
+  {
+    "title": "Fermented Beets",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://ladyleeshome.com/fermenting-beets/#mv-creation-102-jtr"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/15kRKR4_0RRMYKk8J42cGeGj-7YCiYEWycnZd4gwGxbA/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "enough beets to fill a quart jar\n1 tablespoon mustard seeds\n1 tablespoon salt per cup of non-chlorinated water\n\nPeel and slice the beets\nPack the jar, leaving 1–1 1/2 inches of headspace. Add the mustard seeds\nDissolve the salt in water and pour it over the beets. Keep them submerged\nFerment at room temperature a few days, until bubbly. Burp the jar daily if it is sealed tight",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Fermented Onions",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.youtube.com/watch?v=pRQzusfirJ8&ab_channel=CleanFoodLiving"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1bFhKV_3kmTooPyjoOEYTv-veDe37gjcbdIOsTgu_cg8/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "2 onions, sliced\n1 tablespoon salt\n2 cups water\n1 clove garlic\npeppercorns, optional\n\nDissolve the salt in the water\nPack the onions and garlic in a jar. Cover with brine and keep them submerged\nFerment at room temperature 5–7 days. Burp the jar daily\nRefrigerate",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Fermented Pickles with Garlic and Dill",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.feastingathome.com/fermented-pickles/"
+      },
+      {
+        "text": "Recipe_2",
+        "url": "https://cleanfoodliving.net/fermented-pickles/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/13Oo-Qp-MAFQG7GiXexb9WfkjP_PUPKAo5s6GpQTLwBo/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 pound small cucumbers\n3 tablespoons salt\n1 quart water\n4 cloves garlic\na handful of dill\n\nDissolve the salt in the water\nPack the cucumbers, garlic, and dill in a jar. Cover with brine and keep them submerged\nFerment at room temperature 3–7 days, until sour. Burp daily\nRefrigerate",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Flour Tortillas",
@@ -1547,7 +2243,8 @@
     "picture_links": [],
     "quick_recipe": "3 cups flour\n1 teaspoon kosher salt\n1 1/4 teaspoons baking powder\n1 cup just-boiled water\n1/3 cup melted butter\n\nMix the flour, salt, and baking powder\nStir in the butter and water until no dry flour remains\nKnead about 30 seconds. Rest, covered, 15 minutes\nDivide into 8–10 pieces and roll them thin\nCook in a dry pan over medium-low, about 2 minutes a side, until bubbles form",
     "has_quick_recipe": true,
-    "note": "on Heat: Put on next dot after MED"
+    "note": "on Heat: Put on next dot after MED",
+    "vegan": false
   },
   {
     "title": "French Toast",
@@ -1614,7 +2311,8 @@
         "Cook in butter over medium heat, 4 minutes, then 3–4 minutes on the other side.",
         "Serve with maple syrup."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Frozen Vegetables",
@@ -1633,7 +2331,8 @@
     ],
     "quick_recipe": "[[u]]Instructions:[[/u]]\nOven: 425 - 450 degrees\nTime: 20 - 30 minutes\n\n[[u]]Flavor Profile Options:[[/u]]\nSavory Garlic & Herb:\nToss Before Baking:\n  1/2 teaspoon garlic powder\n  1/2 teaspoon onion powder\n  1/2 teaspoon salt\n  1/4 teaspoon black pepper\n  1/2 teaspoon Italian seasoning\nToss After Baking:\n  Fresh lemon juice\n  Grated Parmesan cheese\n\nSmoky & Bold\nToss Before Baking:\n  1/2 teaspoon smoked paprika\n  1/2 teaspoon garlic powder\n  1/2 teaspoon salt\n  1/4 teaspoon black pepper\n  Pinch of cayenne\nToss After Baking:\n  Balsamic glaze or a squeeze of lime\n\nGinger-Garlic Stir-Fry\nToss Before Baking:\n  1/2 teaspoon garlic powder\n  1/2 teaspoon ground ginger\n  1/4 teaspoon white or black pepper\n  1/4 teaspoon salt (go light on salt if using soy sauce later)\nToss After Baking:\n  1 teaspoon toasted sesame oil\n  1–2 teaspoons soy sauce\n  Sesame seeds\n\nLemon Pepper\nToss Before Baking:\n  1 teaspoon lemon pepper seasoning\n  1/4 teaspoon garlic powder\n  Pinch of salt (check if your lemon pepper already has salt)\nToss After Baking:\n  Fresh lemon zest\n  Red pepper flakes\n\nOption After Baking: Toss 1 - 2 cloves of fresh minced garlic (about 1 - 2 teaspoons) onto the veggies right as they come out",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Frozen Vegetables Soup",
@@ -1652,7 +2351,37 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 pound frozen vegetables\n1 tablespoon olive oil\n1 onion, diced\n1 tablespoon + 1 teaspoon minced garlic\n4 to 6 cups broth or water\nsalt and pepper\n\n[[u]]Option 1: Broth[[/u]]\nUse vegetable or chicken broth.\nSauté the onion and garlic in the oil for a few minutes.\nPour in the broth and add the frozen vegetables straight from the freezer. A can of diced tomatoes is optional.\nSimmer 10 to 15 minutes, until the vegetables are tender, then season with salt and pepper.\n\n[[u]]Option 2: Water[[/u]]\nUse water, and boost it so the soup does not taste thin.\nDissolve bouillon in the water, or add a splash of soy sauce, Worcestershire, nutritional yeast, or a spoon of miso.\nSauté plenty of onion and garlic first, and add a spoon of tomato paste or a can of diced tomatoes.\nSeason with Italian seasoning, a bay leaf, thyme, or smoked paprika, plus salt and pepper.\nFinish with a squeeze of lemon or a splash of vinegar.\n\n[[u]]Add-ins:[[/u]]\nStir in canned beans, cooked rice, pasta, or diced potatoes.\nBlend the soup and finish with coconut milk, cream, or blended cashews.\nAdd leafy greens near the end so they stay bright.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false,
+    "vegan_swaps": [
+      {
+        "find": "chicken broth",
+        "replace": "vegetable broth"
+      },
+      {
+        "find": "Worcestershire",
+        "drop": true
+      },
+      {
+        "find": "cream",
+        "replace": "coconut milk"
+      }
+    ]
+  },
+  {
+    "title": "Garbanzo Beans",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1BrRzlXXKrjb8P8JC0itvIn5ba1n40CVGDBWys4ahaDY/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 pound dried chickpeas\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with fresh water. Add the salt and aromatics\nSimmer 1 1/2–2 hours, until tender",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Greek Chicken and Lemon Rice",
@@ -1807,7 +2536,8 @@
         "Toss the feta with olive oil, lemon juice, and oregano. Stir half into the rice.",
         "Add the chicken and top with the rest of the feta."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Green Bean Casserole",
@@ -1826,7 +2556,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 can (10.5oz) Campbell's Condensed Cream of Mushroom Soup\n3/4 cups Milk\n1/8 tsp. McCormick Black Pepper, Ground\n2 cans Green Beans (Any style, drained)\n1 1/3 cups French's Crispy Fried Onions, Original (Divided)\n\n[[u]]Instructions:[[/u]]\nMix soup, milk and pepper in a 1 1/2-quart baking dish.\nStir in beans and 2/3 cup Crispy Fried Onions.\nBake at 350°F for 30 minutes or until hot. Stir.\nTop with remaining 2/3 cup onions.\n  Bake 5 minutes until the onions are golden brown.\n\n[[u]]Test Kitchen Tips[[/u]]: For a kick of spice, double the black pepper in this recipe to 1/4 teaspoon and prepare as directed. To feed a crowd, double the recipe and prepare in a 13x9-inch baking dish. Use an entire 6-ounce container of Crispy Fried Onions, reserving 1 1/3 cup for the topping. Increase cooking time to 40 minutes or until heated through.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Ground Beef (Loose) - For Tacos or Pasta Sauce",
@@ -1845,7 +2576,32 @@
     "picture_links": [],
     "quick_recipe": "Oven: 400 deg\nTime: 12-15 minutes",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Harissa Butter Beans",
+    "external_links": [
+      {
+        "text": "Video",
+        "url": "https://www.youtube.com/watch?v=9MSNo0tsMPY"
+      },
+      {
+        "text": "Recipe",
+        "url": "https://www.sweetgreensvegan.com/recipecards1/creamyharissabutterbeans"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/19Qf8skOPcSOry1IOcA3HF9tODaX-DBW38a4o8QhStWg/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "2 cans butter beans, drained\n2 tablespoons olive oil\n3 cloves garlic\n2 tablespoons harissa\n1/2 cup coconut milk or water\n1 tablespoon lemon juice\nsalt\nparsley or cilantro\n\nCook the garlic in the oil. Stir in the harissa\nAdd the beans and coconut milk. Simmer 8–10 minutes\nFinish with lemon juice and herbs",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Honey Chicken",
@@ -1921,7 +2677,8 @@
         "Sear the chicken in oil over medium-high, 3–5 minutes a side. Work in batches.",
         "Off the heat, add the sauce. Return the chicken and cook on medium until the sauce thickens and the chicken is cooked through."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Honey Garlic Crispy Chicken",
@@ -1944,7 +2701,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients[[/u]]\n1/2 lb Boneless Chicken Thighs, cut into 1-inch pieces\n1 cup Panko Bread Crumbs\n1 extra large Egg, whisked\n6 tablespoons Honey\n4 cloves Garlic, minced\n1 teaspoon Onion Powder\n1 1/2 tablespoons Low-Sodium Soy Sauce\n1 1/2 tablespoons Sriracha\n2 tablespoons Water, for the sauce\n1/4 cup Water, to mix with the cornstarch\n1/2 tablespoon Cornstarch\n1 tablespoon White Sesame Seeds (optional)\n1 tablespoon Scallions, chopped (optional)\n\n[[u]]Instructions[[/u]]\nLine a baking sheet with parchment paper.\nDip the chicken in the egg and roll it in the panko.\nHeat the oven to 400°F.\nBake for 15 - 20 minutes, until the coating is dark golden and crunchy.\nWhile it bakes, simmer the honey, garlic, onion powder, soy sauce, sriracha, and 2 tablespoons of water.\nStir the cornstarch into the 1/4 cup of water, add it, and cook until the sauce thickens.\nPour the sauce over the chicken just before serving.\nGarnish with sesame seeds and scallions (optional).",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Japanese Curry",
@@ -2064,7 +2822,28 @@
         "Simmer 5–10 minutes, until thick.",
         "Serve with rice."
       ]
-    }
+    },
+    "vegan": false
+  },
+  {
+    "title": "Kanji",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.indishious.com/en/recipes/kanji/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1TXcKFImtNQves7x1wYuu05bQvJU7p1RSULJQdyS9ZnQ/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "2 carrots, cut into sticks\n1 beet, cut into sticks\n1 tablespoon mustard seeds\n1 tablespoon salt\n4 cups water\n\nCrush the mustard seeds\nStir the salt into the water. Add the vegetables and mustard\nCover loosely and ferment at room temperature 3–5 days, until tangy\nRefrigerate",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Kefir Water (Probiotic Drink)",
@@ -2082,7 +2861,28 @@
     "picture_links": [],
     "quick_recipe": "a little less than 1 cup sugar\n3 dates\n1 tablespoon molasses\n2 very ripe bananas\nspring water, to fill a gallon jar\nwater kefir grains\n\nAdd the sugar, dates, molasses, and bananas to the jar\nFill with spring water. Cover with a towel and keep it dark\nFerment at 75 degrees for 3 days",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Kombucha",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.reddit.com/r/Kombucha/comments/5b1ztm/reddit_master_kombucha_recipe/?rdt=61632"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1WYPu8RcRjSLychGbHj9WOObuCtxNR_hpugszGaXODPc/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 gallon water\n1 cup sugar\n8 bags black tea\n1 scoby and 2 cups starter kombucha\n\nBoil the water and sugar. Steep the tea, then cool to room temperature\nAdd the starter and scoby. Cover with a cloth\nFerment 7–14 days, until it tastes as tart as you want\nBottle with a little fruit or juice for 2–3 days, then refrigerate",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Korean Popcorn Chicken",
@@ -2101,7 +2901,28 @@
     "picture_links": [],
     "quick_recipe": "1 pound chicken, bite-size\n1/2 cup potato starch or cornstarch\nsalt\noil, for frying\n2 tablespoons gochujang\n2 tablespoons honey\n1 tablespoon soy sauce\n1 tablespoon ketchup\n2 cloves garlic\nsesame seeds\n\nToss the chicken with salt and starch\nFry at 350 degrees until crisp, about 4–5 minutes\nSimmer the gochujang, honey, soy sauce, ketchup, and garlic\nToss the chicken in the sauce and sprinkle with sesame seeds",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Kvass (Probiotic Drink)",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.thechoppingblock.com/blog/kvass-sweet-refreshing-and-good-for-your-gut"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1fICvcZn7VaVOzKzRS-vOJsiK7yjpsy2ilkNZ5NCnpbA/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 pound fresh fruit or fruit scraps\n1/4 cup sugar\n3–4 cups water\n\nPut the fruit in a clean jar\nDissolve the sugar in the water and pour it over the fruit\nFerment at room temperature 1–4 days, stirring daily\nRefrigerate",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Lemon Squares",
@@ -2120,7 +2941,48 @@
     "picture_links": [],
     "quick_recipe": "1 cup flour\n1/4 cup powdered sugar\n1/2 cup butter\n3 eggs\n1 cup sugar\n1/3 cup lemon juice\n2 tablespoons flour\npowdered sugar, for the top\n\nBaked\nMix the crust flour, powdered sugar, and butter. Press into an 8-inch pan\nOven: 350 degrees\nTime: 15 minutes\nWhisk the eggs, sugar, lemon juice, and flour. Pour over the crust\nTime: 20 minutes more, until set\nCool, then dust with powdered sugar",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Lentil Soup",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.budgetbytes.com/mediterranean-lentil-soup/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1rZQgmU6SsxjNIyxtxicE7Hz5NTQl9OHzQb3ED5fAass/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 tablespoons Olive Oil\n1 large Onion, diced\n2 Carrots, diced\n3 stalks Celery, diced\n5 cloves Garlic, crushed\n2 teaspoons Cumin\n1 teaspoon Cinnamon\n1 cup brown or green Lentils, rinsed\n8 cups Vegetable Broth\n4 ounces Lemon Juice\n3 cups chopped Kale\n1 teaspoon Salt\n2 teaspoons Black Pepper\n\n[[u]]Instructions:[[/u]]\nCook the onion, carrots, and celery in the oil until tender, about 6 to 7 minutes. Season with the salt and pepper.\nStir in the garlic, cumin, and cinnamon for about 1 minute. Add the lentils and toast them 1 to 2 minutes.\nAdd the broth and lemon juice. Boil, then simmer until the lentils are tender, 30 to 45 minutes.\nStir in the kale. Taste and add more salt, pepper, or lemon if you want.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Mac and Cheese",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-mac-and-cheese/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1YZ5RhropmoXBu4HYFfgYL3idFwrcCR6CqqHgJ9aEWQg/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 1/2 cups raw Cashews\n2 cups Water\n3 tablespoons Lemon Juice\n1/2 cup Nutritional Yeast\n1/4 teaspoon Turmeric\n1/2 teaspoon Garlic Powder\n1 1/2 teaspoons Salt\n1 bag (7 ounces) shredded vegan Cheddar, optional\n12 ounces Elbow Pasta\n1 1/2 cups Panko, optional\n4 tablespoons vegan Butter, melted, optional\n1/4 teaspoon smoked Paprika, optional\n\n[[u]]Instructions:[[/u]]\nCover the cashews with boiling water for 5 minutes, then drain.\nCook the pasta and drain it.\nBlend the cashews, water, lemon juice, nutritional yeast, turmeric, garlic powder, salt, and vegan cheese until smooth. If you skip the vegan cheese, use 1 cup water.\nFor the stovetop version, stir the sauce into the pasta and serve.\nTo bake it, heat the oven to 350°F. Toss the pasta with the sauce in a greased 9x13 dish. Mix the panko, melted vegan butter, and paprika, sprinkle it on top, and bake 15 minutes.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Mashed Potato Cakes",
@@ -2139,7 +3001,28 @@
     "picture_links": [],
     "quick_recipe": "2 cups cold mashed potatoes\n1 egg\n1/4 cup flour\nsalt and pepper\noil or butter, for frying\n\nMix the potatoes, egg, flour, salt, and pepper\nForm into cakes\nFry in a little oil over medium, about 3–4 minutes a side, until browned",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Mashed Potatoes",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.noracooks.com/vegan-mashed-potatoes/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1tQoD0mxuQn0Gtgwy3CQTb7HKKxiN5RJq99F1edmq3sk/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n7 Russet Potatoes, about 2 1/2 pounds\n1 cup raw Cashews\n3/4 cup Water\n1 to 2 teaspoons Salt\nGarlic or Chives, optional\n\n[[u]]Instructions:[[/u]]\nPeel and chop the potatoes. Cover them with water, add 1 teaspoon salt, and boil until tender, about 15 minutes. Drain.\nCover the cashews with boiling water for 5 minutes. Drain and blend with 3/4 cup water until smooth.\nMash the potatoes and mix in the cashew cream. Salt to taste.\nAdd garlic or chives if you want.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Mayonnaise",
@@ -2158,7 +3041,8 @@
     "picture_links": [],
     "quick_recipe": "1 cup light-flavored oil\n1 large egg, room temperature\n1 garlic clove, minced\n1 teaspoon lemon juice\n2 teaspoons mustard powder\nsalt\n\nPour the oil into a jar. Crack in the egg and let it sink\nBlend on the yolk until the bottom turns creamy, then move the blender through the jar until it emulsifies\nBlend in the garlic, lemon juice, mustard powder, and salt",
     "has_quick_recipe": true,
-    "note": "Use ¾ cup as opposed to directed 1 cup"
+    "note": "Use ¾ cup as opposed to directed 1 cup",
+    "vegan": false
   },
   {
     "title": "Mexican Ground Beef Casserole",
@@ -2176,7 +3060,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 1/2 lb Ground Beef\nGreen Pepper\nRed Pepper\nOnion (these vegetables added so the beef is less dry)\n1 Taco Seasoning envelope\n3/4 cup Water\n1 can (16 ounces) Refried Beans\n1/2 cup Salsa\n6 Flour Tortillas (6 inches)\n2 cups Frozen Corn, thawed\n2 cups Shredded Cheddar Cheese\nShredded Lettuce (optional)\nChopped Tomatoes (optional)\nSliced Ripe Olives (optional)\nSour Cream (optional)\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 350°F.\nCook the beef with the peppers and onions until the beef is no longer pink. Then drain.\nStir in the taco seasoning and water. Bring it to a boil, then simmer uncovered for 5 minutes.\nMicrowave the refried beans and salsa, covered, for 1–2 minutes, until spreadable.\nGrease a round 2 1/2-quart dish.\nLay 3 tortillas in the bottom.\nLayer half the beef, bean mixture, corn, and cheese.\nRepeat the layers.\nBake uncovered for 40–45 minutes, until the cheese is melted.\nLet it stand for 5 minutes.\nServe with the lettuce, tomatoes, olives, and sour cream if you want them.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Mexican Rice",
@@ -2190,7 +3075,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 tablespoons Oil\n1/2 Large Onion, chopped\n2 cups Long Grain Rice\n3 cloves Garlic, minced\n1 can Diced Tomatoes and Green Chiles\n1 can whole Tomatoes\n2 cups Chicken Broth\n1 teaspoon Cumin\n1 teaspoon Salt\nCilantro\n\n[[u]]Instructions:[[/u]]\n(Rice Cooker Method)\nHeat the 2 tablespoons of oil in a skillet over medium heat.\nCook the onion for 3–4 minutes until softened.\nAdd the 2 cups of rice and garlic, stirring constantly for 3 minutes until the rice looks slightly opaque and smells nutty. (Optional)\nLoad the rice cooker with the:\n  Rice\n  Onion\n  Garlic\n  Drained/crushed tomatoes\n  1 teaspoon cumin\n  1 teaspoon salt.\n  Pour in your 2.25 cups of measured liquid (tomato juice + broth).\n  Give everything a quick, gentle stir to ensure the spices are distributed and no rice is stuck to the sides above the liquid line.\nFluff\nClose the lid and run your rice cooker's White Rice cycle.\nOnce it switches to \"Keep Warm,\" let it rest undisturbed for 10 minutes.\nOpen the lid, gently fluff with a fork, and top with fresh cilantro.\n\n[[u]]Quinoa option:[[/u]]\nUse 2 cups quinoa in place of the long grain rice. Rinse it and skip the toast.\nMeasure 4 cups of tomato juice plus broth instead of 2.25 cups. Still add the drained tomatoes.\nRun the white rice cycle, then rest it the same 10 minutes.\n\n[[u]]Altitude Note[[/u]]: Water boils at a lower temperature at higher elevations so rice cookers can sometimes click off a little bit early. Letting it sit on the \"Keep Warm\" setting for the full 10 minutes after cooking is essential for finishing the steam. If your rice is still slightly firm after resting, splash in 2 tablespoons of hot water, close the lid, and let it sit for 5 more minutes.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Mongolian Ground Beef Noodles",
@@ -2209,7 +3095,8 @@
     "picture_links": [],
     "quick_recipe": "8 ounces noodles\n1 pound ground beef\n3 cloves garlic\n1 teaspoon grated ginger\n1/4 cup soy sauce\n2 tablespoons brown sugar\n1 tablespoon rice vinegar\n1/2 cup water\nscallions\n\nCook the noodles\nBrown the beef. Add the garlic and ginger\nStir in the soy sauce, sugar, vinegar, and water. Simmer until glossy\nToss with the noodles and scallions",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Mushroom Soup",
@@ -2228,7 +3115,8 @@
     "picture_links": [],
     "quick_recipe": "1 onion, chopped\n1 pound mushrooms, sliced\n3 cloves garlic\n1/2 cup wild rice\n4 cups broth\n1/2 cup cream or coconut milk\nthyme, salt, and pepper\n\nCook the onion and mushrooms until browned. Add the garlic\nAdd the rice and broth. Simmer about 45 minutes, until the rice is tender\nStir in the cream. Season",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Naan",
@@ -2247,7 +3135,8 @@
     "picture_links": [],
     "quick_recipe": "2 cups flour\n1 tablespoon sugar\n1 teaspoon instant yeast\n1 teaspoon salt\n3 tablespoons plain yogurt\n2 tablespoons olive oil\n3/4 cup warm water\n2 tablespoons melted butter\n\nMix the dry ingredients\nStir in the yogurt, oil, and water. Knead just until it comes together\nRise until doubled, 1–1 1/2 hours\nDivide into pieces, roll thin, and cook in a hot dry pan until blistered\nBrush with butter",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Nashville Hot Chicken",
@@ -2383,7 +3272,8 @@
         "Stir the cayenne, paprika, brown sugar, chili powder, garlic powder, and salt into 3/4 cup of the fry oil.",
         "Brush the spicy oil on the chicken. Serve on white bread with pickles."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Oven Baked Catfish (Blue Catfish Filet)",
@@ -2402,7 +3292,8 @@
     "picture_links": [],
     "quick_recipe": "1 tablespoon olive oil\n2 pounds catfish fillets\n1/2 teaspoon salt\n1/2 teaspoon black pepper\n1 teaspoon smoked paprika\n2 teaspoons parsley\n2 tablespoons chives\n2 tablespoons butter\n4 tablespoons dry white wine\n\nBaked\nOil the pan. Season both sides of the fish\nTop with the herbs, butter, and wine\nOven: 350 degrees\nTime: 20 minutes",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Pecan Pie Bars",
@@ -2421,7 +3312,8 @@
     "picture_links": [],
     "quick_recipe": "1 cup flour\n1/3 cup brown sugar\n1/2 cup butter\n2 eggs\n1/2 cup corn syrup\n1/2 cup brown sugar\n2 tablespoons butter, melted\n1 teaspoon vanilla\n1 1/2 cups pecans\n\nBaked\nMix the flour, 1/3 cup brown sugar, and butter. Press into an 8-inch pan\nOven: 350 degrees\nTime: 12 minutes\nWhisk the eggs, corn syrup, brown sugar, melted butter, and vanilla. Stir in the pecans\nPour over the crust\nTime: 25 minutes, until set",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Philly Cheesesteak Egg Rolls",
@@ -2440,7 +3332,52 @@
     "picture_links": [],
     "quick_recipe": "1/2 pound steak, thinly sliced\n1 onion, sliced\n1 bell pepper, sliced\n4 slices provolone\n8 egg roll wrappers\nsalt and pepper\n\nBaked\nCook the steak, onion, and pepper. Season\nSpoon into the wrappers with the cheese. Roll and seal\nOven: 400 degrees\nTime: 15 minutes, until crisp",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Pickled Red Onions",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.youtube.com/watch?v=ifRpwe3wiJU&ab_channel=Smokin%27Joe%27sPitBBQ"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/13d-i6SNTt6yHlUi1D6E51q4fngCM5tTdGhvqItyakc8/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 red onion, thinly sliced\n1/2 cup vinegar\n1/2 cup water\n1 tablespoon sugar\n1 teaspoon salt\n\nHeat the vinegar, water, sugar, and salt until dissolved\nPour over the onion\nCool, then refrigerate at least 30 minutes",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Pickles",
+    "external_links": [
+      {
+        "text": "Garlic and Dill",
+        "url": "https://www.feastingathome.com/fermented-pickles/"
+      },
+      {
+        "text": "Sweet Pickles",
+        "url": "https://myfermentedfoods.com/sweet-pickle-recipe/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1ZLkNy4aVj9uUIg5N7kaqOhn5koP0fNI3tz07yKf4IFA/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 1/4 cups distilled white vinegar\n3 tablespoons kosher salt\n2 tablespoons sugar\n2 cups cold water\n1 3/4–2 pounds Kirby cucumbers, halved or speared\n2 tablespoons coriander seeds\n6 garlic cloves, halved\n1 teaspoon mustard seeds\n1/4 teaspoon red pepper flakes\n16 dill sprigs\n\nHeat the vinegar, salt, and sugar until dissolved. Stir in the cold water and chill\nPack the cucumbers, spices, and brine into two quart jars\nRefrigerate about 24 hours\nKeeps about 1 month",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Pierogi",
@@ -2459,7 +3396,28 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n6 cups All-Purpose Flour\n2 large Eggs, beaten\n6 tablespoons Olive oil\n2 teaspoons Salt\n2 cups Cold Water, divided\n3 ¾ pounds Baking (or Russet) Potatoes\n1 medium White Onion, finely diced\n⅓ cup Salted Butter, softened and divided\n4 ½ cups Shredded Cheddar Cheese\nSalt, to taste\nWhite Pepper, to taste, OR Black Pepper, very fine\n1 Onion, thinly sliced\n3 tablespoons salted butter, or as needed, for frying\nSour Cream (optional, for serving)\n\n[[u]]Instructions:[[/u]]\n[[u]]Dough:[[/u]]\n  In a large bowl add:\n    Flour\n    Eggs\n    Oil\n    Salt\n    1 ½ cups of water.\n  Mix well to form a dough, adding more water if needed.\n  Knead the dough on a flat surface for about 4 to 5 minutes or until it becomes smooth and pliable.\n  Cover the dough with plastic wrap and let it rest at room temperature for at least 30 minutes - 1 hour.\n[[u]]Filling:[[/u]]\n  Peel the potatoes and cut them into 2-inch cubes.\n  Place them in a large pot of salted water and bring to a boil.\n  Cook the potatoes for 15 minutes or until fork tender.\n  While the potatoes are cooking, in a medium skillet over medium-low heat, cook the onions in 2 tablespoons butter until tender without browning.\n  Once the potatoes are cooked:\n    Place them in a large bowl and mash them.\n    Add:\n      Onions\n      Cheese\n      Remaining butter.\n    Continue mashing until the potatoes become very smooth.\n    Note: Taste filling and season with salt and pepper to taste.\n[[u]]Assembly:[[/u]]\n  Using half of the dough, roll it out ⅛\" thick.\n  Cut out circles of dough using a 3\" cookie or biscuit cutter.\n  Note: A second option for the dough is to pinch off a piece and roll it into a circle about 3 inches in diameter and ⅛ inch thick (I weigh all of my dough and divide it into 65 equal pieces).\n  Scoop 1 ½ tablespoons of filling and roll into a ball, place on the pierogi dough. Fold the dough over to form a semi-circle and pinch the edges closed. Place on a baking sheet. Repeat.\n    Note: Ensure the part pinched together is pinched quite thin, so the dough isn’t too thick. Pinch the edge so it is about the same thickness as the dough. You can trim the excess with kitchen scissors if desired.\n  Note: The pierogi can either be cooked or frozen at this point.\n[[u]]Cook:[[/u]]\n  Heat 3 tablespoons butter in a large skillet.\n  Add diced onions and cook on medium-low heat until tender.\n  Remove onions from the pan and set aside for serving.\n  Bring a large pot of salted water to a boil.\n  Gently add pierogies and cook until they float, about 2 to 4 minutes.\n  Remove with a slotted spoon.\n  Transfer pierogies to the hot skillet (adding more butter if needed) and cook until browned on each side, about 5 minutes.\nServe warm with onions and sour cream.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Pinto Beans",
+    "external_links": [
+      {
+        "text": "Stove Top Recipe",
+        "url": "https://www.isabeleats.com/how-to-cook-pinto-beans-on-the-stove/#recipe"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1pCV-8ggG5nmmS2n8nFtBlZNLyOFhZ1-gtU64jnl5v5g/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "Before cooking:\nLook through the dried beans and pick out anything that doesn’t look like a bean (sometimes a rock or something else from the bulk aisle sneaks in).\nSoak the beans for at least 8 hours\n\nStovetop:\nPlace the soaked, drained, and rinsed pinto beans into a large pot.\nAdd salt, bay leaf, garlic cloves, and onion half.\nCover with 2 inches of water.\nBring to a boil.\nReduce the heat and simmer until the beans reach your desired softness, 45 to 60 minutes.\n\nRoasting:\nAfter cooking the beans via stovetop:\n  Oven: 400 degrees\n  Time: 20 - 30 minutes",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Pizza",
@@ -2478,7 +3436,8 @@
     "picture_links": [],
     "quick_recipe": "2 teaspoons yeast\n7/8–1 1/8 cups lukewarm water\n2 tablespoons olive oil\n3 cups all-purpose flour\n1 1/4 teaspoons salt\n\nIf using active dry yeast, dissolve it in 2 tablespoons of the water until foamy, about 15 minutes\nMix and knead into a soft dough, about 4–5 minutes\nRise until puffy, about 1 hour for instant yeast or 90 minutes for active dry\nShape, top, and bake",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Potato Salad",
@@ -2497,7 +3456,28 @@
     "picture_links": [],
     "quick_recipe": "2 pounds potatoes, cubed\n4 hard-boiled eggs, chopped\n1/2 cup mayonnaise\n1 tablespoon yellow mustard\n2 ribs celery, diced\n1/4 cup diced onion or pickles\nsalt and pepper\n\nBoil the potatoes until tender. Cool\nStir in the eggs, mayonnaise, mustard, celery, onion, salt, and pepper\nChill",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Potatoes (French Fries)",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.delish.com/cooking/recipe-ideas/a35769848/oven-baked-fries-recipe/?utm_source=google&utm_medium=cpc&utm_campaign=mgu_ga_del_md_dsa_prog_org_us_23653384253&gad_source=1&gad_campaignid=23653384253&gbraid=0AAAAACq-IPxXljnjaQZoRGgd-kpmEyW7r&gclid=Cj0KCQjwsdnNBhC4ARIsAA_3heinKNozT_prao-SNWkY4zU6jJR2v3yY-8DNxUepIxHH5mQIpp315cgaAlU-EALw_wcB"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1HDUOAOd2sNd3RJK90rcPbDdt84lafgtvunAnaAnjN9A/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "Brush baking sheet with 1 tablespoon olive oil\nOven: 375 deg\nTime: 45 minutes\n  Flip halfway through",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Pumpkin Miso Soup",
@@ -2511,7 +3491,8 @@
     "picture_links": [],
     "quick_recipe": null,
     "has_quick_recipe": false,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Quesadilla",
@@ -2530,7 +3511,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 Flour Tortillas\n1 cup Shredded Cheese\nCooked Chicken, Beans, or Vegetables\nOil or Butter\n\n[[u]]Instructions:[[/u]]\nHeat a skillet over medium heat.\nFill one tortilla with cheese and the filling.\nTop with the second tortilla.\nCook about 2–3 minutes a side, until the cheese melts and the outside is browned\nCut into wedges.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Quiche",
@@ -2548,7 +3530,8 @@
     "picture_links": [],
     "quick_recipe": "1 pie crust\n4 eggs\n1 cup cream or milk\n4 slices cooked bacon, chopped\n1 cup shredded cheese\nsalt and pepper\n\nBaked\nWhisk the eggs, cream, salt, and pepper\nPut the bacon and cheese in the crust. Add the eggs\nOven: 375 degrees\nTime: 35–45 minutes, until the center is set",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Quinoa",
@@ -2595,7 +3578,8 @@
         "Cover and simmer 15 minutes, until the liquid is gone.",
         "Rest, covered, 10 minutes. Fluff and serve."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Quinoa Fiesta Enchilada Bake (Vegan)",
@@ -2711,7 +3695,8 @@
         "Cover. Oven: 400 degrees. Time: 20–25 minutes.",
         "Top with avocado, scallions, and cilantro."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Restaurant-Style Egg Fried Rice",
@@ -2730,7 +3715,8 @@
     "picture_links": [],
     "quick_recipe": "3 cups cold cooked rice\n2 eggs\n2 tablespoons oil\n1 cup frozen peas and carrots\n2 tablespoons soy sauce\n1 teaspoon sesame oil\n2 scallions\n\nScramble the eggs in a hot wok and set them aside\nStir-fry the vegetables, then the rice, until hot\nAdd the eggs, soy sauce, sesame oil, and scallions",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Rockfish",
@@ -2749,7 +3735,23 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Baked[[/u]]\nOven: 425 degrees\nBake in the center of the preheated oven for 20 minutes (or until internal temperature is 140° F.\n  If fillets are thinner, check at 15 minutes",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Salad (Vegan)",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1g9RKfUOPl7b7CdPlg1tlsjILNjB55clxQMrfwWhjhGs/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "6 cups mixed greens\ncucumber, tomato, or other vegetables\n3 tablespoons olive oil\n1 tablespoon lemon juice or vinegar\n1 teaspoon Dijon mustard\nsalt and pepper\n\nWhisk the oil, lemon juice, mustard, salt, and pepper\nToss with the greens and vegetables",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Salmon",
@@ -2820,7 +3822,51 @@
         "Broil 3–4 minutes, until the top is lightly golden.",
         "Garnish with parsley, dill, and the lemon."
       ]
-    }
+    },
+    "vegan": false
+  },
+  {
+    "title": "Salsa Verde Fresca",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Jason_Recipe",
+        "url": "https://docs.google.com/document/d/1B_nSxTaNhwCKD0QwQ4AFn0xVb9sjpaA70g6_-7MIx8Q/edit"
+      },
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1-XojZoApxBecLN-AYvV9Fq9P79fBRpC22W-IqiI3KCE/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 pound tomatillos, husked\n1 jalapeño\n1/2 onion\n2 cloves garlic\n1 cup cilantro\njuice of 1 lime\nsalt\n\nBoil or roast the tomatillos and jalapeño until soft\nBlend with the onion, garlic, cilantro, lime, and salt",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Sauerkraut",
+    "external_links": [
+      {
+        "text": "Tyler Tolman Recipe",
+        "url": "https://www.tylertolman.com/sauerkraut-fermented-food-that-restores-gut-flora/"
+      },
+      {
+        "text": "Food Smart Colorado",
+        "url": "https://foodsmartcolorado.colostate.edu/recipes/preservation/understanding-and-making-sauerkraut/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1LxQEtK7tcYZXMlSHSUZGQl2NJCXeagQhZwU7RXQgzRU/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1 small cabbage, about 2 pounds\n1 tablespoon salt\n\nShred the cabbage and toss it with the salt\nMassage until it releases liquid\nPack it into a jar until the brine covers it. Keep it submerged\nFerment at room temperature 1–4 weeks, until sour. Burp daily\nRefrigerate",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Sesame Chicken",
@@ -2839,7 +3885,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients[[/u]]\n1 lb Chicken, bite-size\n3 tablespoons Cornstarch\nSalt\n2 tablespoons Oil\n3 tablespoons Soy Sauce\n2 tablespoons Honey\n1 tablespoon Rice Vinegar\n2 cloves Garlic\n1 teaspoon Sesame Oil\nSesame Seeds\n\n[[u]]Baking Instructions[[/u]]\nPlace a baking sheet inside the oven and preheat to 425°F (or 400°F on convection).\nCut 1 pound of chicken into bite-size pieces and season with salt.\nToss with 3 tablespoons of cornstarch until evenly coated.\nDrizzle with 2 tablespoons of sesame oil and toss gently until no dry white powder remains.\nRemove the hot baking sheet from the oven and arrange the chicken in a single layer with space between pieces.\nBake for 15 to 18 minutes (flipping halfway through) until golden and cooked to 165°F.\nMince 2 cloves of garlic and whisk together in a small saucepan with:\n  3 tablespoons of soy sauce\n  2 tablespoons of honey\n  1 tablespoon of rice vinegar\n  1 teaspoon of sesame oil\nDuring the last 3 minutes of baking, simmer the sauce mixture in the saucepan over medium-low heat for 2 to 3 minutes until bubbling and glossy.\nTransfer the hot baked chicken to a bowl, pour the warm sauce over top, toss gently to coat, and sprinkle with sesame seeds before serving.\n\n[[u]]Pan-Frying Instructions[[/u]]\nAdd the sauce ingredients to a small bowl and whisk them together.\nCut the chicken into approx. 1\" pieces and add it to another bowl.\nSprinkle in the cornstarch and toss until coated.\nAdd 2 tablespoons of oil to a skillet. Let it heat up for a few minutes over medium-high heat. I recommend cooking the chicken in two batches.\nCook the chicken for 4 minutes and then flip (I use tongs to make it easy) and cook for another 3-4 minutes. Chicken should be browned and cooked through (165F).\nTransfer the chicken to a plate.\nFor the second batch, add another tablespoon of olive oil to the pan.\nOnce the second batch of chicken is done, add the chicken that's on the plate back to the skillet.\nStir in the sauce and let it bubble for 30 seconds to a minute or so until thickened, then take the skillet off the heat.\nSprinkle the sesame seeds and scallions over top.\nServe with rice or noodles.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Shakshuka",
@@ -2858,7 +3905,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 tablespoons Olive Oil\n1 small Onion, diced\n1 red Bell Pepper, diced\n3 cloves Garlic, minced\n1 teaspoon Cumin\n1/2 teaspoon Paprika\n1 pinch Cayenne, optional\n1 can (28 ounces) fire-roasted crushed Tomatoes\n1/2 teaspoon Salt\nBlack Pepper\n6 Eggs\n1/4 cup Parsley or Cilantro\n1/4 cup crumbled Feta\nPita, for serving\n\n[[u]]Instructions:[[/u]]\nCook the onion and pepper in the oil until soft, 5 to 8 minutes.\nAdd the garlic, cumin, paprika, and cayenne. Cook 30 seconds.\nAdd the tomatoes, salt, and pepper. Simmer about 15 minutes, until thickened.\nMake 6 wells and crack an egg into each. Cover and cook 4 to 8 minutes, until the whites are set.\nTop with the herbs and feta. Serve with pita.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Shepherd's Pie",
@@ -2877,7 +3925,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 1/2 to 2 pounds Potatoes\n8 tablespoons Butter, divided\nMilk, Salt, and Pepper, for the potatoes\n1 Onion, chopped\n1 to 2 cups mixed Vegetables\n1 1/2 pounds ground Beef\n1/2 cup Beef Broth\n1 teaspoon Worcestershire Sauce\n\n[[u]]Instructions:[[/u]]\nBoil the potatoes until tender. Mash them with 4 tablespoons of the butter, a splash of milk, and salt and pepper.\nCook the onion in the rest of the butter. Add the vegetables and the beef and cook until the beef is browned.\nStir in the broth and Worcestershire. Simmer until the filling is saucy but not soupy.\nSpread the filling in a baking dish and cover it with the potatoes.\nBake at 400°F about 30 minutes, until the top is browned.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Sloppy Joes",
@@ -2891,7 +3940,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 tablespoon Olive Oil\n1/2 cup minced Carrots\n1 cup chopped Onion\n1/2 cup chopped Celery\n2 cloves Garlic, minced\n1 1/4 pounds Ground Beef\n1/2 cup Ketchup\n2 cups Tomato Sauce\n1 tablespoon Worcestershire Sauce\n1 tablespoon Red Wine Vinegar\n1 1/2 tablespoons Brown Sugar\nPinch of Cloves\n1/2 teaspoon Thyme\nPinch of cayenne\nSalt\nPepper\n4 hamburger buns\n\n[[u]]Instructions:[[/u]]\nCook the carrots in the oil for 5 minutes.\nAdd the onion and celery for 5 minutes more.\nAdd garlic for 30 seconds.\nBrown the beef. Leave about 1 tablespoon of fat when draining.\nStir in the:\n  Ketchup\n  Tomato sauce\n  Worcestershire Sauce\n  Red Wine Vinegar\n  Brown Sugar\n  Spices\nSimmer on medium-low for 10 minutes.\nServe on the buns.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Smashed Potatoes",
@@ -2910,7 +3960,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n700g / 1.4 lb small potatoes (12 - 14) OR  1 - 1.2kg / 2 - 2.4lb medium potatoes (6 - 8)\n1 tablespoon Salt (for boiling)\n30g / 2 tablespoon Unsalted Butter, melted\n1 tablespoon Olive Oil\n3/4 teaspoon Salt (for sprinkling)\n1/4 teaspoon Black Pepper\nParsley, finely chopped (optional garnish)\n\n[[u]]Instructions:[[/u]]\nBring a pot of water to the boil.\nAdd 1 tbsp salt.\n  Option: Add a generous amount of dried or fresh herbs into the pot of boiling water so the potatoes get infused with herb flavour.\n  Note: Discard herbs and proceed with recipe.\nCook potatoes until soft.\n  Small ones should take around 20 to 25 minutes.\n  Medium ones might take 30 minutes\n  It's okay if the skin splits. Alternatively, steam them.\nPreheat oven to 390°F.\nDrain the potatoes and let them dry in colander for 5 minutes.\nPlace potatoes on tray and use a large fork or potato masher to squish them, keeping them in one piece.\n  Thin = crisper.\n  Thicker = fluffier insides.\n  More nubbly surface = better crunch!\nLeave them on the tray to steam dry for 5 minutes or so (makes them crispier)\nDrizzle with butter then olive oil.\nSprinkle with salt and pepper.\nBake for 45 minutes (small potatoes) to 55 minutes (medium) or until deep golden and crispy.\n  Note: Do not flip.\nServe hot, sprinkled with parsley if desired.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Smashed Potatoes with Bacon",
@@ -2929,7 +3980,36 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 pounds Baby Gold Potatoes\n4 tablespoons Unsalted Butter\n2 minced Garlic Cloves\n6 ounces Shredded Cheddar Cheese\n4 strips cooked Bacon, chopped\n2 tablespoons thinly sliced Chives\nSalt, to taste\nPepper, to taste\n\n[[u]]Instructions:[[/u]]\nPlace potatoes into a large pot and fill with water until potatoes are completely submerged.\nSeason with 2 tablespoons salt.\nPlace pot over high heat and boil potatoes until barely fork tender, about 12-15 minutes (once water begins to boil).\nDrain potatoes into a colander and set aside.\nPreheat oven to 400˚F.\nIn a small saucepan, melt butter over medium heat.\nAdd garlic and gently fry for 30 seconds. Remove from heat.\nBrush bottom of sheet pan with garlic butter.\nAdd potatoes to sheet pan in a single layer\nGently ‘smash’ each one until flat.\nBrush tops of potatoes with remaining garlic butter.\nTransfer baking sheet to oven and roast for 15 minutes.\nRemove sheet pan from oven and:\n  Flip each potato.\n  Top each potato with a small amount of shredded cheese and chopped bacon.\nPlace sheet pan back into oven until cheese melts, 5 to 6 minutes.\nTop each potato with sliced chives and lightly season with salt and pepper.\nServe.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Sourdough Bread",
+    "external_links": [
+      {
+        "text": "Sourdough Starter Recipe  ScratchMadeSouthern",
+        "url": "https://scratchmadesouthern.com/2024/01/08/sourdough-starter/"
+      },
+      {
+        "text": "Sourdough Bread Recipe",
+        "url": "https://www.theclevercarrot.com/2014/01/sourdough-bread-a-beginners-guide/#sourdough-recipe"
+      },
+      {
+        "text": "Seeded Sourdough",
+        "url": "https://www.theperfectloaf.com/seeded-sourdough/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1TqPjEBYemTrkDKNBkkgLvhjlLfAkeNoYS-kMNuykD80/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "1/2 cup active starter\n1 1/2 cups water\n4 cups flour\n2 teaspoons salt\n\nBaked\nMix the starter, water, and flour. Rest 30 minutes\nAdd the salt. Fold the dough every 30 minutes for 2 hours\nRise until puffy, about 4–8 hours\nShape, then refrigerate overnight\nOven: 450 degrees, in a covered pot\nTime: 20 minutes covered, then 20–25 minutes uncovered",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
   },
   {
     "title": "Sourdough Brioche",
@@ -2948,7 +4028,8 @@
     "picture_links": [],
     "quick_recipe": "1/2 cup active starter\n1/3 cup milk\n3 eggs\n1/4 cup sugar\n3 cups flour\n1 teaspoon salt\n1/2 cup soft butter\n\nBaked\nMix everything except the butter. Knead in the butter a little at a time\nRise until doubled, 4–8 hours\nShape into a loaf. Rise until puffy\nOven: 350 degrees\nTime: 30–35 minutes",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Sourdough French Toast",
@@ -3021,7 +4102,8 @@
         "Cook in butter over medium-low, about 3 minutes, then 2 minutes on the other side.",
         "Hold the finished slices in a 195 degree oven while you cook the rest."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Spinach Egg Wraps (Flourless)",
@@ -3035,7 +4117,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients[[/u]]\n1.5 cups fresh spinach\n3 large eggs\n1/2 tsp salt\nA little oil or butter for the pan\n\n[[u]]Instructions[[/u]]\nBlend the spinach, eggs, and salt until smooth.\nHeat a lightly oiled non-stick skillet over medium heat.\nPour a small ladle of batter into the pan and swirl to make a thin circle.\nCook for 2–3 minutes until the edges set and lift easily, then flip and cook 1–2 more minutes.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Spinach Patties",
@@ -3054,7 +4137,8 @@
     "picture_links": [],
     "quick_recipe": "16 1/2 ounces spinach\n4 ounces goat cheese or feta\n2 eggs\n1/2 cup matzo meal\n1/2 teaspoon salt\n1/2 teaspoon pepper\noil, for frying\n4 tablespoons olive oil\n1 1/2 cups chicken stock\njuice of 2 lemons\n7 garlic cloves, minced\n3 bunches cilantro\n\nSteam the spinach until wilted. Drain and chop\nMix with the cheese, eggs, matzo meal, salt, and pepper\nFry patties in a little oil over medium-high until browned\nSimmer the olive oil, stock, lemon juice, garlic, and cilantro, and spoon it over the patties",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Stuffing",
@@ -3073,1009 +4157,11 @@
     "picture_links": [],
     "quick_recipe": "1 loaf bread, cubed and dried\n1/2 cup butter\n1 onion, chopped\n3 ribs celery, chopped\n2 teaspoons sage\n1 teaspoon thyme\n2 cups broth\nsalt and pepper\n\nBaked\nCook the onion and celery in the butter. Stir in the herbs\nToss with the bread and broth\nOven: 375 degrees\nTime: 30–35 minutes, until browned",
     "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Taco Soup",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/11UBAhZM1gGaUWvz4pynjyvSvvrpeNilD91E1Jg4UY9E/edit?tab=t.0"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients[[/u]]\n1½ pounds ground beef (or 1½ pounds plant-based beef to make vegan)\n1 can black beans\n1 can corn (drained)\n1 cans stewed tomatoes - I used diced or crushed tomatoes\n1 8 oz can tomato sauce\n1 onion - chopped\n2 packages taco seasoning\n\n[[u]]Instructions[[/u]]\nBrown chopped onion and ground beef together.\nDrain well.\nOnce drained, add all the above and stir well.\nCook on low, stirring frequently for approx. an hour.\n  [[u]]Note[[/u]]: You can also use a crock pot on low for 1-2 hours.\nServe with (optional, if desired):\n  Cheese\n  Salsa\n  Sour cream\n  Taco chips or scoop chips\n\nNote: Freezes well.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Tilapia",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1jSZDYfNOxXmxpp-dHkLVCu7qCINFLshW7Smpvut8I6I/edit?tab=t.0"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "Oven:\n375 deg - 14-16 min\n400 deg - 10-12 min",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Tortilla Soup",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.gimmesomeoven.com/chicken-tortilla-soup-recipe/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1r_pxokI0BFROC8SEKUSw0yibmdpjbXTaoaTYlVcC_wE/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 dried Pasilla Chile, stemmed and seeded\n1 dried Guajillo Chile, stemmed and seeded\n2 tablespoons Oil, divided\n1 small Onion, diced\n3 cloves Garlic, minced\n1 can (15 ounces) fire-roasted diced Tomatoes\n4 cups Chicken Stock, divided\n1/4 teaspoon Mexican Oregano\n3 to 4 cups shredded cooked Chicken\n1 can (15 ounces) Black Beans, rinsed\n2 tablespoons Lime Juice\nSalt and Pepper\n6 small Corn Tortillas\nOil, for frying the strips\nAvocado, Queso Fresco, Crema, and Cilantro, for topping\n\n[[u]]Instructions:[[/u]]\nToast the chiles a few seconds per side, then soak them in very hot water 5 to 10 minutes. Drain.\nCook the onion in 1 tablespoon oil until soft. Add the garlic for 1 minute.\nBlend the onion, garlic, chiles, tomatoes, and 1 cup of the stock until smooth.\nFry that puree in the rest of the oil for about 5 minutes. It can splatter, so pour it in slowly.\nStir in the remaining stock and the oregano. Add the chicken and beans and simmer 15 minutes.\nOff the heat, stir in the lime juice. Season to taste.\nSlice the tortillas into strips and fry until crisp. Salt them while hot.\nPut some strips in each bowl, ladle the soup over them, and add the toppings.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Balsamic Grilled Vegetable Burgers",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.thefullhelping.com/balsamic-grilled-vegetable-burgers/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1A_q6OnyFHe0L-00H5DCqMmGAgi1hCknc5Mt7QOTqImI/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "For the marinade:\n1/2 cup balsamic vinegar\n1/3 cup olive oil\n2 tablespoons soy sauce, tamari, or liquid aminos\n2 tablespoons maple or agave syrup\n2 teaspoons Italian seasoning or dried oregano\n1–2 cloves minced garlic (optional and to taste)\nFor the burgers:\n2 large or 4 small portobello mushroom caps, stems trimmed and gills removed\n1 small eggplant or 1 baby eggplant, sliced crosswise into 1/2 inch slices\n1 large or 2 small red bell peppers, cut into 2-inch strips\n1 large or 2 small red onions, sliced crosswise into 1/2-inch slices\n4 burger buns, toasted\n\nWhisk the marinade.\nMarinate the vegetables at least 4 hours, or overnight.\nGrill over medium-high, 6–10 minutes, turning until tender.\nOr roast at 425 degrees for 25–35 minutes, flipping halfway.\nPile onto toasted buns.",
-    "has_quick_recipe": true,
     "note": null,
-    "scalable": {
-      "servings": 4,
-      "yieldLabel": "Servings",
-      "ingredients": [
-        {
-          "header": true,
-          "name": "For the marinade:"
-        },
-        {
-          "amount": 0.5,
-          "unit": "cup",
-          "name": "balsamic vinegar"
-        },
-        {
-          "amount": 0.3333,
-          "unit": "cup",
-          "name": "olive oil"
-        },
-        {
-          "amount": 2,
-          "unit": "tablespoons",
-          "name": "soy sauce, tamari, or liquid aminos"
-        },
-        {
-          "amount": 2,
-          "unit": "tablespoons",
-          "name": "maple or agave syrup"
-        },
-        {
-          "amount": 2,
-          "unit": "teaspoons",
-          "name": "Italian seasoning or dried oregano"
-        },
-        {
-          "amount": 1,
-          "amountTo": 2,
-          "name": "cloves minced garlic (optional and to taste)"
-        },
-        {
-          "header": true,
-          "name": "For the burgers:"
-        },
-        {
-          "amount": 2,
-          "name": "large or 4 small portobello mushroom caps, stems trimmed and gills removed"
-        },
-        {
-          "amount": 1,
-          "name": "small eggplant or 1 baby eggplant, sliced crosswise into 1/2 inch slices"
-        },
-        {
-          "amount": 1,
-          "name": "large or 2 small red bell peppers, cut into 2-inch strips"
-        },
-        {
-          "amount": 1,
-          "name": "large or 2 small red onions, sliced crosswise into 1/2-inch slices"
-        },
-        {
-          "amount": 4,
-          "name": "burger buns, toasted"
-        }
-      ],
-      "steps": [
-        "Whisk the marinade.",
-        "Marinate the vegetables at least 4 hours, or overnight.",
-        "Grill over medium-high, 6–10 minutes, turning until tender.",
-        "Or roast at 425 degrees for 25–35 minutes, flipping halfway.",
-        "Pile onto toasted buns."
-      ]
-    }
+    "vegan": false
   },
   {
-    "title": "Vegan Banana Pudding Option 1",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.noracooks.com/vegan-banana-pudding/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1wpm9dmHYAxip4E-BsYYLohKydKYrUGwoTXEBLqZv2Ks/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n3 cups full-fat Oat Milk\n1/2 cup Cornstarch\n1/2 cup Sugar\n1 teaspoon Vanilla\n1 container (9 ounces) Coco Whip, or other vegan whipped topping\n9 ounces vegan Vanilla Wafers\n4 to 6 barely ripe Bananas, sliced\n\n[[u]]Instructions:[[/u]]\nWhisk the oat milk and cornstarch until smooth.\nStir that into a pot with the sugar. Cook over medium-high, whisking, until it thickens, about 5 minutes.\nTake it off the heat and stir in the vanilla. Cover and chill about 2 hours.\nBeat in the Coco Whip.\nLayer one third of the wafers, bananas, and custard in a dish. Repeat two more times.\nChill at least 4 hours before serving.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Banana Pudding Option 2",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.makingthymeforhealth.com/southern-style-vegan-banana-pudding/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1nb3Qvq8u6fPIhpK50V83lZl4T0HLsvfXVpzLPzVx7r4/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 1/2 cups unsweetened Soy Milk, or another plant milk\n4 tablespoons Cornstarch\n1/4 cup Sugar\n2 teaspoons Vanilla\n2 large Bananas, sliced\n12 to 15 vegan Vanilla Wafers\n1/2 cup Aquafaba, the liquid from a can of chickpeas\n1/4 teaspoon Cream of Tartar\na splash of Vanilla, for the topping\n2 tablespoons Sugar, for the topping\n\n[[u]]Instructions:[[/u]]\nWhisk 1/2 cup of the soy milk with the cornstarch and sugar until smooth.\nPour that into a pot with the rest of the soy milk. Cook over medium heat, whisking, until it thickens, about 2 minutes.\nTake it off the heat and stir in the vanilla. Cover and chill at least 3 hours.\nBeat the chilled pudding until smooth.\nCover the bottom of an 8x8 dish with the wafers. Add the bananas, then the pudding.\nBeat the aquafaba and cream of tartar until stiff peaks form, about 7 to 10 minutes. Beat in the sugar and vanilla.\nSpread the topping on the pudding. Broil 20 to 30 seconds, until the peaks are lightly golden.\nChill about 1 hour before serving. Coconut whipped cream can stand in for the topping.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Banana Pudding Option 3",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://myquietkitchen.com/vegan-banana-pudding/#recipe"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1_y4ofqiMehK34G0t64iOg7uQt0HvpcRHJIPPI6OtNTU/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 boxes instant vegan Vanilla Pudding\n2 2/3 to 4 cups unsweetened non-dairy Milk, almond if you have it\n9 ounces vegan Vanilla Wafers\n2 large barely ripe Bananas\n3 cups Coco Whip, thawed\n1 tablespoon Lemon Juice, optional\n\n[[u]]Instructions:[[/u]]\nCheck the pudding box. With Jell-O or Simply Desserts, use 1 1/3 cups milk per box so the pudding sets.\nPrepare one box of pudding with the milk. Beat it until it thickens, 1 to 2 minutes.\nLine an 8- or 9-inch dish with wafers. Add sliced banana from one banana, then the pudding.\nPrepare the second box of pudding the same way.\nAdd another layer of wafers, the second banana, and the pudding.\nChill at least 3 hours.\nTop with Coco Whip. If you add banana slices on top, toss them with the lemon juice first.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Black Beans",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Recipe",
-        "url": "https://docs.google.com/document/d/1J9ILnAWqAIRRYXkrO9iVRC_MoPPtb0hZHt3ih5nXHos/edit?tab=t.0"
-      },
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1tSCvoO24Iw66hugreu54TRXhO1FAGmJSq1CmsWPOTak/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 pound dried black beans\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with a few inches of water. Add the salt and aromatics\nBoil, then simmer 60–90 minutes, until tender",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Breakfast Sandwiches",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Ethan_and_Mom_Recipe",
-        "url": "https://docs.google.com/document/d/10t7BdQACMZcaqbPZpxtwHFvZcRvSix4r8bhHVasjGuk/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 pack Dave's Killer Bread Organic Killer Classic English Muffins\n1 pack Beyond Meat Beyond Breakfast Sausage Original Plant-Based Breakfast Patties\n16 oz JUST Egg Plant Based Egg OR 2 JUST Egg Frozen Folded Patties\n1 pack Violife Just Like Smoked Gouda Round Slices\n\n[[u]]Instructions:[[/u]]\n[[u]]Option 1: Using the JUST Egg Plant Based Egg:[[/u]]\nLine your baking pan with parchment paper or aluminum foil.\nGrease the pan well with oil.\nPour the shaken 16 oz bottle of JUST Egg onto the parchment paper.\nSeason with salt and pepper.\nPreheat oven to 375°F (190°C).\nArrange the 6 frozen Beyond Sausage patties on the pan.\nBake for 15–18 minutes, flipping the sausage patties halfway through at the 8-minute mark, until the egg is completely set and the sausage is browned and hot.\nPull the pan out, place 1 slice of Violife Smoked Gouda on top of each sausage patty, and let residual heat melt it for 1–2 minutes (or return to the oven for 1 minute).\nSlice the baked JUST Egg sheet into 6 even squares.\nSlice open the english muffins.\nAssemble the sandwiches: Stack 1 square of JUST Egg and 1 cheesy Beyond Sausage patty onto each toasted English muffin.\nOptional crispiness: Lightly brush or spray the tops of the English muffins with a tiny bit of oil or vegan butter if you want extra golden-brown toasting.\nPut the sandwiches in the oven for 5 - 8 minutes to warm everything through.\n\n[[u]]Option 2: Using the JUST Egg Frozen Folded Patties:[[/u]]\nLine your baking pan with parchment paper or aluminum foil.\nGrease the pan well with oil.\nPreheat oven to 375°F (190°C).\nArrange the 6 frozen Beyond Sausage patties on the pan.\nBake for 15–18 minutes, flipping the sausage patties halfway through at the 8-minute mark.\nMicrowave the JUST Egg Frozen Folded Patties based on instructions printed on box.\nSlice open the english muffins.\nAssemble the sandwiches: Place 1 slice of Violife Smoked Gouda, 1 JUST Egg Patty, 1 Beyond Sausage Patty onto each English muffin.\nOptional crispiness: Lightly brush or spray the tops of the English muffins with a tiny bit of oil or vegan butter if you want extra golden-brown toasting.\nPut the sandwiches in the oven for 5 - 8 minutes to warm everything through.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Brownies",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.noracooks.com/vegan-brownies/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1Cd1-cf0tMbGiXF_4XLYX8kwhAZT0FHBxEY9GVsAy3So/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n4 tablespoons ground Flax\n1/2 cup Water\n1/2 cup vegan Butter, melted\n1 cup Sugar\n1 cup packed Brown Sugar\n1 tablespoon Vanilla\n1 cup Flour\n1 cup unsweetened Cocoa Powder\n1/2 teaspoon Salt\n1 teaspoon Baking Powder\n1 cup vegan Chocolate Chips\n\n[[u]]Instructions:[[/u]]\nStir the flax and water. Let it thicken. Heat the oven to 350°F and line a 7x11 pan with parchment.\nWhisk the melted vegan butter and sugars. Whisk in the flax mixture and vanilla.\nStir in the flour, cocoa, salt, and baking powder just until combined.\nFold in half the chocolate chips. Spread the batter in the pan and sprinkle the rest of the chips on top.\nBake 35 to 40 minutes. They will look soft and firm up as they cool.\nCool 15 minutes in the pan, then lift them out and cool 15 to 30 minutes more before slicing.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Buffalo Cauliflower Wings",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.loveandlemons.com/buffalo-cauliflower-wings/#wprm-recipe-container-66209"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1l5Bh09H8F41NEugDKJ5h5fcz2FRIyku3M6ZLxrIk2D0/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "2/3 cup flour\n1/4 cup cornstarch\n1 teaspoon garlic powder\n1 teaspoon onion powder\n1 teaspoon paprika\n1/2 teaspoon salt\n3/4 cup water\n1 cauliflower, in large florets\nbuffalo sauce\n\nBaked\nWhisk the dry ingredients and water. Coat the florets\nOven: 450 degrees\nTime: 10 minutes, flip, then 10 minutes more\nBrush with buffalo sauce\nTime: 12–15 minutes more, until crisp",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Cauliflower",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Recipe",
-        "url": "https://docs.google.com/document/d/1ddP3yONfE7ymuP7PsYvhdr39foNh9LvNN5g_FrPBUTE/edit?tab=t.0"
-      },
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1gnWmZ7AeCfnZeFEZH80LOL4cQn9LEs5zmwQ33LwWoSo/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 cauliflower, in florets\n1 tablespoon olive oil\nsalt and pepper\n\nBaked\nToss the florets with oil, salt, and pepper\nOven: 425 degrees\nTime: 20–25 minutes, until browned",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Chickpea Curry",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.noracooks.com/chickpea-curry/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1lYb21aEcVv582YC82rOU5U61MuGQD05us9n3boZZTbY/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 tablespoons Olive Oil\n1 large Onion, sliced or diced\n3 cloves Garlic, minced\n2 tablespoons mild Curry Paste\n1 can (15 ounces) crushed Tomatoes\n1 can (13.5 ounces) full-fat Coconut Milk\n2 cans (15 ounces) Chickpeas, drained and rinsed\nJuice of 1/2 Lime\n1 teaspoon Sugar\n1/2 teaspoon Salt, plus more to taste\n2 cups baby Spinach\nCooked Rice, for serving\n\n[[u]]Instructions:[[/u]]\nHeat the oil and cook the onion about 5 minutes.\nAdd the garlic and curry paste. Cook 1 to 2 minutes.\nAdd the tomatoes, coconut milk, and chickpeas. Simmer about 10 minutes.\nStir in the lime, sugar, salt, and spinach. Cook until the spinach wilts.\nServe over rice.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Chickpeas",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.inspiredtaste.net/26952/how-to-cook-dried-chickpeas/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1FCRUQDJVCyeINIYDLWPx93AaiOxl6ATlSxduawrap28/edit?tab=t.0"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "Before cooking:\nLook through the dried beans and pick out anything that doesn’t look like a bean (sometimes a rock or something else from the bulk aisle sneaks in).\nSoak the beans for at least 8 hours\n\nStovetop:\nPlace the soaked, drained, and rinsed chickpeas into a large pot.\nAdd salt, bay leaf, garlic cloves, and onion half.\nCover with several inches of water.\nBring to a boil.\nReduce the heat and simmer until the beans reach your desired softness, 1 ½ to 2 hours.\n  For firmer beans, perfect for salads, simmer with the lid off.\n  For softer, creamier beans, ideal for hummus, simmer with the lid slightly ajar.\n\nRoasting:\nAfter cooking the beans via stovetop:\n  Oven: 425 degrees\n  Time: 25 - 35 minutes",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Chocolate Chip Cookies",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.noracooks.com/vegan-chocolate-chip-cookies/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1MGaaRX3DC4A49wH4wNL-me-JZnOWYVMd_boOS_O07Jw/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 tablespoon ground Flaxseed\n2 1/2 tablespoons Water\n1/2 cup vegan Butter, softened\n1 1/4 cups packed Brown Sugar\n2 teaspoons Vanilla\n1 1/2 cups Flour\n2 teaspoons Cornstarch\n1 teaspoon Baking Soda\n1/4 teaspoon Salt\n1 cup vegan Chocolate Chips\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 350°F and line two baking sheets.\nStir the flaxseed and water. Let it sit while you mix.\nBeat the vegan butter and brown sugar 1 to 2 minutes. Mix in the vanilla and flax mixture.\nMix in the flour, cornstarch, baking soda, and salt just until combined. Stir in the chocolate chips.\nRoll 1 to 2 tablespoon balls onto the pans.\nBake 10 minutes, until barely golden at the edges. Cool 5 minutes on the pan.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Cleansing Detox Soup",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.theglowingfridge.com/cleansing-detox-soup/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1ODJCiNgDJVLCQjvuqaNPRJjEgT6PA29gD7A9lzhd9KY/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1/4 cup water (or vegetable broth)\n1/2 of a red onion, diced\n2 cloves garlic, minced\n3 celery stalks, diced\n3 medium carrots, diced\n1 small head of broccoli, florets\n1 cup chopped tomatoes\n1 tablespoon fresh ginger, peeled and minced\n1 teaspoon turmeric (I used powdered)\n1/4 teaspoon cinnamon\n1/8 teaspoon cayenne pepper, or to taste (optional)\nfine-grain sea salt and black pepper, to taste\n6 cup water (or 4 cups vegetable broth + 2 cups water)\n2 cup kale, de-stemmed and torn in pieces\n1 cup purple cabbage, chopped\n1/2 ce from 1/2 of a small lemon (or a whole lemon, depending how much lemon flavor you prefer)\n\nCook the onion and garlic in a little water for 2 minutes.\nAdd the celery, carrots, broccoli, tomatoes, and ginger. Cook 3 minutes.\nStir in the turmeric, cinnamon, cayenne, salt, and pepper.\nAdd the rest of the water. Simmer 10–15 minutes, until the vegetables are soft.\nAdd the kale, cabbage, and lemon juice for the last 2–3 minutes.",
-    "has_quick_recipe": true,
-    "note": null,
-    "scalable": {
-      "servings": 4,
-      "yieldLabel": "Servings",
-      "ingredients": [
-        {
-          "amount": 0.25,
-          "unit": "cup",
-          "name": "water (or vegetable broth)"
-        },
-        {
-          "amount": 0.5,
-          "name": "of a red onion, diced"
-        },
-        {
-          "amount": 2,
-          "name": "cloves garlic, minced"
-        },
-        {
-          "amount": 3,
-          "name": "celery stalks, diced"
-        },
-        {
-          "amount": 3,
-          "name": "medium carrots, diced"
-        },
-        {
-          "amount": 1,
-          "name": "small head of broccoli, florets"
-        },
-        {
-          "amount": 1,
-          "unit": "cup",
-          "name": "chopped tomatoes"
-        },
-        {
-          "amount": 1,
-          "unit": "tablespoon",
-          "name": "fresh ginger, peeled and minced"
-        },
-        {
-          "amount": 1,
-          "unit": "teaspoon",
-          "name": "turmeric (I used powdered)"
-        },
-        {
-          "amount": 0.25,
-          "unit": "teaspoon",
-          "name": "cinnamon"
-        },
-        {
-          "amount": 0.125,
-          "unit": "teaspoon",
-          "name": "cayenne pepper, or to taste (optional)"
-        },
-        {
-          "name": "fine-grain sea salt and black pepper, to taste"
-        },
-        {
-          "amount": 6,
-          "unit": "cup",
-          "name": "water (or 4 cups vegetable broth + 2 cups water)"
-        },
-        {
-          "amount": 2,
-          "unit": "cup",
-          "name": "kale, de-stemmed and torn in pieces"
-        },
-        {
-          "amount": 1,
-          "unit": "cup",
-          "name": "purple cabbage, chopped"
-        },
-        {
-          "amount": 0.5,
-          "name": "ce from 1/2 of a small lemon (or a whole lemon, depending how much lemon flavor you prefer)"
-        }
-      ],
-      "steps": [
-        "Cook the onion and garlic in a little water for 2 minutes.",
-        "Add the celery, carrots, broccoli, tomatoes, and ginger. Cook 3 minutes.",
-        "Stir in the turmeric, cinnamon, cayenne, salt, and pepper.",
-        "Add the rest of the water. Simmer 10–15 minutes, until the vegetables are soft.",
-        "Add the kale, cabbage, and lemon juice for the last 2–3 minutes."
-      ]
-    }
-  },
-  {
-    "title": "Vegan Corn",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1jtaQymLiWybN0sTCawUTaAwrqtFLZzV3Czzxn0AF2oI/edit?tab=t.0"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]On the Cob:[[/u]]\nBoil on stovetop\nCrisp-tender corn: 4-6 minutes\nSofter corn: 6-8 minutes",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Dumpling Soup",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.drveganblog.com/easy-dumpling-soup/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1ZJjIn3I2jSNTPqFA9iIS9G7mI9fKdMl5tEca15rjfBA/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "Flavor Base:\n1 tbsp curry paste (red, green, or yellow)\n2 cloves garlic (minced)\n1 tsp ginger (grated)\n2 tbsp parsley (finely chopped)\n2 tbsp tahini\n3 tbsp soy sauce\n3 tbsp hot oil (chili oil or neutral oil)\nSoup:\n150 g noodles (cellophane, ramen, udon, or soba 5.3 oz)\n2 heads bok choy (halved or chopped)\n8–10 gyoza (dumplings, fresh or frozen)\n750 ml hot unsalted noodle cooking water\nOptional Toppings:\n30 g Scallions (or 1 oz, thinly sliced)\n1 tbsp Sesame seeds (or 15 g)\n1 tbsp Chili oil or chili crisp (or 15 ml)\nLime wedges\nSeaweed sheets (nori)\n\nPour the hot oil over the garlic and ginger. Stir in the curry paste, parsley, tahini, and soy sauce.\nBoil the noodles. Add the bok choy for the last 2 minutes. Save the cooking water.\nCook the dumplings until tender.\nWhisk about 3 cups of the hot water into the flavor base. Add more to taste.\nDivide the noodles, bok choy, and dumplings. Pour on the broth and add toppings.",
-    "has_quick_recipe": true,
-    "note": null,
-    "scalable": {
-      "servings": 4,
-      "yieldLabel": "Servings",
-      "ingredients": [
-        {
-          "header": true,
-          "name": "Flavor Base:"
-        },
-        {
-          "amount": 1,
-          "unit": "tbsp",
-          "name": "curry paste",
-          "note": "red, green, or yellow"
-        },
-        {
-          "amount": 2,
-          "unit": "cloves",
-          "name": "garlic",
-          "note": "minced"
-        },
-        {
-          "amount": 1,
-          "unit": "tsp",
-          "name": "ginger",
-          "note": "grated"
-        },
-        {
-          "amount": 2,
-          "unit": "tbsp",
-          "name": "parsley",
-          "note": "finely chopped"
-        },
-        {
-          "amount": 2,
-          "unit": "tbsp",
-          "name": "tahini"
-        },
-        {
-          "amount": 3,
-          "unit": "tbsp",
-          "name": "soy sauce"
-        },
-        {
-          "amount": 3,
-          "unit": "tbsp",
-          "name": "hot oil",
-          "note": "chili oil or neutral oil"
-        },
-        {
-          "header": true,
-          "name": "Soup:"
-        },
-        {
-          "amount": 150,
-          "unit": "g",
-          "name": "noodles",
-          "note": "cellophane, ramen, udon, or soba 5.3 oz"
-        },
-        {
-          "amount": 2,
-          "name": "heads bok choy",
-          "note": "halved or chopped"
-        },
-        {
-          "amount": 8,
-          "amountTo": 10,
-          "name": "gyoza",
-          "note": "dumplings, fresh or frozen"
-        },
-        {
-          "amount": 750,
-          "unit": "ml",
-          "name": "hot unsalted noodle cooking water"
-        },
-        {
-          "header": true,
-          "name": "Optional Toppings:"
-        },
-        {
-          "amount": 30,
-          "unit": "g",
-          "name": "Scallions",
-          "note": "or 1 oz, thinly sliced"
-        },
-        {
-          "amount": 1,
-          "unit": "tbsp",
-          "name": "Sesame seeds",
-          "note": "or 15 g"
-        },
-        {
-          "amount": 1,
-          "unit": "tbsp",
-          "name": "Chili oil or chili crisp",
-          "note": "or 15 ml"
-        },
-        {
-          "name": "Lime wedges"
-        },
-        {
-          "name": "Seaweed sheets",
-          "note": "nori"
-        }
-      ],
-      "steps": [
-        "Pour the hot oil over the garlic and ginger. Stir in the curry paste, parsley, tahini, and soy sauce.",
-        "Boil the noodles. Add the bok choy for the last 2 minutes. Save the cooking water.",
-        "Cook the dumplings until tender.",
-        "Whisk about 3 cups of the hot water into the flavor base. Add more to taste.",
-        "Divide the noodles, bok choy, and dumplings. Pour on the broth and add toppings."
-      ]
-    }
-  },
-  {
-    "title": "Vegan Fermented Beets",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://ladyleeshome.com/fermenting-beets/#mv-creation-102-jtr"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/15kRKR4_0RRMYKk8J42cGeGj-7YCiYEWycnZd4gwGxbA/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "enough beets to fill a quart jar\n1 tablespoon mustard seeds\n1 tablespoon salt per cup of non-chlorinated water\n\nPeel and slice the beets\nPack the jar, leaving 1–1 1/2 inches of headspace. Add the mustard seeds\nDissolve the salt in water and pour it over the beets. Keep them submerged\nFerment at room temperature a few days, until bubbly. Burp the jar daily if it is sealed tight",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Fermented Onions",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.youtube.com/watch?v=pRQzusfirJ8&ab_channel=CleanFoodLiving"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1bFhKV_3kmTooPyjoOEYTv-veDe37gjcbdIOsTgu_cg8/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "2 onions, sliced\n1 tablespoon salt\n2 cups water\n1 clove garlic\npeppercorns, optional\n\nDissolve the salt in the water\nPack the onions and garlic in a jar. Cover with brine and keep them submerged\nFerment at room temperature 5–7 days. Burp the jar daily\nRefrigerate",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Fermented Pickles with Garlic and Dill",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.feastingathome.com/fermented-pickles/"
-      },
-      {
-        "text": "Recipe_2",
-        "url": "https://cleanfoodliving.net/fermented-pickles/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/13Oo-Qp-MAFQG7GiXexb9WfkjP_PUPKAo5s6GpQTLwBo/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 pound small cucumbers\n3 tablespoons salt\n1 quart water\n4 cloves garlic\na handful of dill\n\nDissolve the salt in the water\nPack the cucumbers, garlic, and dill in a jar. Cover with brine and keep them submerged\nFerment at room temperature 3–7 days, until sour. Burp daily\nRefrigerate",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Garbanzo Beans",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1BrRzlXXKrjb8P8JC0itvIn5ba1n40CVGDBWys4ahaDY/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 pound dried chickpeas\nsalt\nbay leaf, garlic, and onion\n\nPick through, rinse, and soak at least 8 hours\nCover with fresh water. Add the salt and aromatics\nSimmer 1 1/2–2 hours, until tender",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Harissa Butter Beans",
-    "external_links": [
-      {
-        "text": "Video",
-        "url": "https://www.youtube.com/watch?v=9MSNo0tsMPY"
-      },
-      {
-        "text": "Recipe",
-        "url": "https://www.sweetgreensvegan.com/recipecards1/creamyharissabutterbeans"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/19Qf8skOPcSOry1IOcA3HF9tODaX-DBW38a4o8QhStWg/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "2 cans butter beans, drained\n2 tablespoons olive oil\n3 cloves garlic\n2 tablespoons harissa\n1/2 cup coconut milk or water\n1 tablespoon lemon juice\nsalt\nparsley or cilantro\n\nCook the garlic in the oil. Stir in the harissa\nAdd the beans and coconut milk. Simmer 8–10 minutes\nFinish with lemon juice and herbs",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Kanji",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.indishious.com/en/recipes/kanji/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1TXcKFImtNQves7x1wYuu05bQvJU7p1RSULJQdyS9ZnQ/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "2 carrots, cut into sticks\n1 beet, cut into sticks\n1 tablespoon mustard seeds\n1 tablespoon salt\n4 cups water\n\nCrush the mustard seeds\nStir the salt into the water. Add the vegetables and mustard\nCover loosely and ferment at room temperature 3–5 days, until tangy\nRefrigerate",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Kombucha",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.reddit.com/r/Kombucha/comments/5b1ztm/reddit_master_kombucha_recipe/?rdt=61632"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1WYPu8RcRjSLychGbHj9WOObuCtxNR_hpugszGaXODPc/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 gallon water\n1 cup sugar\n8 bags black tea\n1 scoby and 2 cups starter kombucha\n\nBoil the water and sugar. Steep the tea, then cool to room temperature\nAdd the starter and scoby. Cover with a cloth\nFerment 7–14 days, until it tastes as tart as you want\nBottle with a little fruit or juice for 2–3 days, then refrigerate",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Kvass (Probiotic Drink)",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.thechoppingblock.com/blog/kvass-sweet-refreshing-and-good-for-your-gut"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1fICvcZn7VaVOzKzRS-vOJsiK7yjpsy2ilkNZ5NCnpbA/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 pound fresh fruit or fruit scraps\n1/4 cup sugar\n3–4 cups water\n\nPut the fruit in a clean jar\nDissolve the sugar in the water and pour it over the fruit\nFerment at room temperature 1–4 days, stirring daily\nRefrigerate",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Lentil Soup",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.budgetbytes.com/mediterranean-lentil-soup/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1rZQgmU6SsxjNIyxtxicE7Hz5NTQl9OHzQb3ED5fAass/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 tablespoons Olive Oil\n1 large Onion, diced\n2 Carrots, diced\n3 stalks Celery, diced\n5 cloves Garlic, crushed\n2 teaspoons Cumin\n1 teaspoon Cinnamon\n1 cup brown or green Lentils, rinsed\n8 cups Vegetable Broth\n4 ounces Lemon Juice\n3 cups chopped Kale\n1 teaspoon Salt\n2 teaspoons Black Pepper\n\n[[u]]Instructions:[[/u]]\nCook the onion, carrots, and celery in the oil until tender, about 6 to 7 minutes. Season with the salt and pepper.\nStir in the garlic, cumin, and cinnamon for about 1 minute. Add the lentils and toast them 1 to 2 minutes.\nAdd the broth and lemon juice. Boil, then simmer until the lentils are tender, 30 to 45 minutes.\nStir in the kale. Taste and add more salt, pepper, or lemon if you want.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Mac and Cheese",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.noracooks.com/vegan-mac-and-cheese/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1YZ5RhropmoXBu4HYFfgYL3idFwrcCR6CqqHgJ9aEWQg/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 1/2 cups raw Cashews\n2 cups Water\n3 tablespoons Lemon Juice\n1/2 cup Nutritional Yeast\n1/4 teaspoon Turmeric\n1/2 teaspoon Garlic Powder\n1 1/2 teaspoons Salt\n1 bag (7 ounces) shredded vegan Cheddar, optional\n12 ounces Elbow Pasta\n1 1/2 cups Panko, optional\n4 tablespoons vegan Butter, melted, optional\n1/4 teaspoon smoked Paprika, optional\n\n[[u]]Instructions:[[/u]]\nCover the cashews with boiling water for 5 minutes, then drain.\nCook the pasta and drain it.\nBlend the cashews, water, lemon juice, nutritional yeast, turmeric, garlic powder, salt, and vegan cheese until smooth. If you skip the vegan cheese, use 1 cup water.\nFor the stovetop version, stir the sauce into the pasta and serve.\nTo bake it, heat the oven to 350°F. Toss the pasta with the sauce in a greased 9x13 dish. Mix the panko, melted vegan butter, and paprika, sprinkle it on top, and bake 15 minutes.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Mashed Potatoes",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.noracooks.com/vegan-mashed-potatoes/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1tQoD0mxuQn0Gtgwy3CQTb7HKKxiN5RJq99F1edmq3sk/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n7 Russet Potatoes, about 2 1/2 pounds\n1 cup raw Cashews\n3/4 cup Water\n1 to 2 teaspoons Salt\nGarlic or Chives, optional\n\n[[u]]Instructions:[[/u]]\nPeel and chop the potatoes. Cover them with water, add 1 teaspoon salt, and boil until tender, about 15 minutes. Drain.\nCover the cashews with boiling water for 5 minutes. Drain and blend with 3/4 cup water until smooth.\nMash the potatoes and mix in the cashew cream. Salt to taste.\nAdd garlic or chives if you want.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Pickled Red Onions",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.youtube.com/watch?v=ifRpwe3wiJU&ab_channel=Smokin%27Joe%27sPitBBQ"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/13d-i6SNTt6yHlUi1D6E51q4fngCM5tTdGhvqItyakc8/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 red onion, thinly sliced\n1/2 cup vinegar\n1/2 cup water\n1 tablespoon sugar\n1 teaspoon salt\n\nHeat the vinegar, water, sugar, and salt until dissolved\nPour over the onion\nCool, then refrigerate at least 30 minutes",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Pickles",
-    "external_links": [
-      {
-        "text": "Garlic and Dill",
-        "url": "https://www.feastingathome.com/fermented-pickles/"
-      },
-      {
-        "text": "Sweet Pickles",
-        "url": "https://myfermentedfoods.com/sweet-pickle-recipe/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1ZLkNy4aVj9uUIg5N7kaqOhn5koP0fNI3tz07yKf4IFA/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 1/4 cups distilled white vinegar\n3 tablespoons kosher salt\n2 tablespoons sugar\n2 cups cold water\n1 3/4–2 pounds Kirby cucumbers, halved or speared\n2 tablespoons coriander seeds\n6 garlic cloves, halved\n1 teaspoon mustard seeds\n1/4 teaspoon red pepper flakes\n16 dill sprigs\n\nHeat the vinegar, salt, and sugar until dissolved. Stir in the cold water and chill\nPack the cucumbers, spices, and brine into two quart jars\nRefrigerate about 24 hours\nKeeps about 1 month",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Pinto Beans",
-    "external_links": [
-      {
-        "text": "Stove Top Recipe",
-        "url": "https://www.isabeleats.com/how-to-cook-pinto-beans-on-the-stove/#recipe"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1pCV-8ggG5nmmS2n8nFtBlZNLyOFhZ1-gtU64jnl5v5g/edit?tab=t.0"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "Before cooking:\nLook through the dried beans and pick out anything that doesn’t look like a bean (sometimes a rock or something else from the bulk aisle sneaks in).\nSoak the beans for at least 8 hours\n\nStovetop:\nPlace the soaked, drained, and rinsed pinto beans into a large pot.\nAdd salt, bay leaf, garlic cloves, and onion half.\nCover with 2 inches of water.\nBring to a boil.\nReduce the heat and simmer until the beans reach your desired softness, 45 to 60 minutes.\n\nRoasting:\nAfter cooking the beans via stovetop:\n  Oven: 400 degrees\n  Time: 20 - 30 minutes",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Potatoes (French Fries)",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.delish.com/cooking/recipe-ideas/a35769848/oven-baked-fries-recipe/?utm_source=google&utm_medium=cpc&utm_campaign=mgu_ga_del_md_dsa_prog_org_us_23653384253&gad_source=1&gad_campaignid=23653384253&gbraid=0AAAAACq-IPxXljnjaQZoRGgd-kpmEyW7r&gclid=Cj0KCQjwsdnNBhC4ARIsAA_3heinKNozT_prao-SNWkY4zU6jJR2v3yY-8DNxUepIxHH5mQIpp315cgaAlU-EALw_wcB"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1HDUOAOd2sNd3RJK90rcPbDdt84lafgtvunAnaAnjN9A/edit?tab=t.0"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "Brush baking sheet with 1 tablespoon olive oil\nOven: 375 deg\nTime: 45 minutes\n  Flip halfway through",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Recipe Websites",
-    "external_links": [
-      {
-        "text": "Website",
-        "url": "https://www.thefullhelping.com/"
-      },
-      {
-        "text": "Website_2",
-        "url": "https://www.forksoverknives.com/recipes/vegan-menus-collections/healthy-vegan-recipes-totally-crave-worthy/"
-      }
-    ],
-    "google_doc_links": [],
-    "picture_links": [],
-    "quick_recipe": null,
-    "has_quick_recipe": false,
-    "note": null
-  },
-  {
-    "title": "Vegan Salad",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1g9RKfUOPl7b7CdPlg1tlsjILNjB55clxQMrfwWhjhGs/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "6 cups mixed greens\ncucumber, tomato, or other vegetables\n3 tablespoons olive oil\n1 tablespoon lemon juice or vinegar\n1 teaspoon Dijon mustard\nsalt and pepper\n\nWhisk the oil, lemon juice, mustard, salt, and pepper\nToss with the greens and vegetables",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Salsa Verde Fresca",
-    "external_links": [],
-    "google_doc_links": [
-      {
-        "text": "Jason_Recipe",
-        "url": "https://docs.google.com/document/d/1B_nSxTaNhwCKD0QwQ4AFn0xVb9sjpaA70g6_-7MIx8Q/edit"
-      },
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1-XojZoApxBecLN-AYvV9Fq9P79fBRpC22W-IqiI3KCE/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 pound tomatillos, husked\n1 jalapeño\n1/2 onion\n2 cloves garlic\n1 cup cilantro\njuice of 1 lime\nsalt\n\nBoil or roast the tomatillos and jalapeño until soft\nBlend with the onion, garlic, cilantro, lime, and salt",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Sauerkraut",
-    "external_links": [
-      {
-        "text": "Tyler Tolman Recipe",
-        "url": "https://www.tylertolman.com/sauerkraut-fermented-food-that-restores-gut-flora/"
-      },
-      {
-        "text": "Food Smart Colorado",
-        "url": "https://foodsmartcolorado.colostate.edu/recipes/preservation/understanding-and-making-sauerkraut/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1LxQEtK7tcYZXMlSHSUZGQl2NJCXeagQhZwU7RXQgzRU/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1 small cabbage, about 2 pounds\n1 tablespoon salt\n\nShred the cabbage and toss it with the salt\nMassage until it releases liquid\nPack it into a jar until the brine covers it. Keep it submerged\nFerment at room temperature 1–4 weeks, until sour. Burp daily\nRefrigerate",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Shepherd's Pie",
-    "external_links": [
-      {
-        "text": "Recipe",
-        "url": "https://www.noracooks.com/vegan-shepherds-pie/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1D3nfKEWekcDiQQ1bTjzgY7cCELqE3p3JykKT2m8Hms8/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 small head Cauliflower, or 3 cups riced Cauliflower\n1 cup Walnuts\n8 ounces Mushrooms\n2 tablespoons Olive Oil\n1 small Onion, diced\n3 tablespoons Soy Sauce\n1 teaspoon vegan Worcestershire\n1 teaspoon dried Basil\n1 teaspoon Onion Powder\n1/2 teaspoon Garlic Powder\nSalt\n1 cup frozen Peas, thawed\n1 cup frozen Corn, thawed\n7 Russet Potatoes, about 2 1/2 pounds\n1 cup raw Cashews\n3/4 cup Water\n\n[[u]]Instructions:[[/u]]\nBoil the peeled potatoes until tender, about 15 minutes. Drain.\nSoak the cashews in hot water 5 minutes, drain, and blend with 3/4 cup water until smooth. Mash the potatoes with the cashew cream and salt.\nPulse the cauliflower, walnuts, and mushrooms into small pieces. Do not turn them into paste.\nCook the onion in the oil 2 to 3 minutes. Add the cauliflower mixture, soy sauce, Worcestershire, basil, onion powder, and garlic powder. Cook 15 to 20 minutes. Salt to taste.\nHeat the oven to 400°F. Spread the vegetable mixture in a greased 9x13 dish. Add the peas and corn, then the mashed potatoes.\nBake 25 minutes. Broil about 2 minutes if you want the top browner.",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Sourdough Bread",
-    "external_links": [
-      {
-        "text": "Sourdough Starter Recipe  ScratchMadeSouthern",
-        "url": "https://scratchmadesouthern.com/2024/01/08/sourdough-starter/"
-      },
-      {
-        "text": "Sourdough Bread Recipe",
-        "url": "https://www.theclevercarrot.com/2014/01/sourdough-bread-a-beginners-guide/#sourdough-recipe"
-      },
-      {
-        "text": "Seeded Sourdough",
-        "url": "https://www.theperfectloaf.com/seeded-sourdough/"
-      }
-    ],
-    "google_doc_links": [
-      {
-        "text": "Quick_Recipe",
-        "url": "https://docs.google.com/document/d/1TqPjEBYemTrkDKNBkkgLvhjlLfAkeNoYS-kMNuykD80/edit"
-      }
-    ],
-    "picture_links": [],
-    "quick_recipe": "1/2 cup active starter\n1 1/2 cups water\n4 cups flour\n2 teaspoons salt\n\nBaked\nMix the starter, water, and flour. Rest 30 minutes\nAdd the salt. Fold the dough every 30 minutes for 2 hours\nRise until puffy, about 4–8 hours\nShape, then refrigerate overnight\nOven: 450 degrees, in a covered pot\nTime: 20 minutes covered, then 20–25 minutes uncovered",
-    "has_quick_recipe": true,
-    "note": null
-  },
-  {
-    "title": "Vegan Sweet Potato and Black Bean Tacos",
+    "title": "Sweet Potato and Black Bean Tacos (Vegan)",
     "external_links": [
       {
         "text": "Recipe",
@@ -4091,10 +4177,11 @@
     "picture_links": [],
     "quick_recipe": "2 sweet potatoes, cubed\n1 tablespoon olive oil\n1 teaspoon chili powder\nsalt\n1 can black beans, drained\n8 tortillas\ncabbage, lime, and avocado\n\nBaked\nToss the sweet potatoes with oil, chili powder, and salt\nOven: 425 degrees\nTime: 25 minutes\nWarm the beans\nFill the tortillas with the potatoes, beans, cabbage, lime, and avocado",
     "has_quick_recipe": true,
-    "note": "from Mrs. Alcorn: I do not make the avocado-pepita dip too much work for me.  I just cut up avocados to add to the tacos."
+    "note": "from Mrs. Alcorn: I do not make the avocado-pepita dip too much work for me.  I just cut up avocados to add to the tacos.",
+    "vegan": true
   },
   {
-    "title": "Vegan Sweet Potato Burrito Bowl",
+    "title": "Sweet Potato Burrito Bowl (Vegan)",
     "external_links": [
       {
         "text": "Recipe",
@@ -4110,10 +4197,11 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 large Sweet Potato\n1 tablespoon Olive Oil, for the potato\n1 teaspoon Paprika\n1/2 teaspoon Garlic Powder\n1/2 teaspoon Salt\n1/2 batch Cilantro Lime Rice, or Mexican cauliflower rice\n1 can Black Beans\n1 teaspoon Mexican Chili Powder (regular chili powder works)\n2 Red Bell Peppers\n1 Red Onion\n1 tablespoon Olive Oil, for the onion and peppers\n1 cup Corn (fire roasted if you have it)\n1 Avocado\n1/2 cup runny Tahini\n1/4 cup Water (more or less; the dressing thickens as it sits)\n1–2 tablespoons Hot Sauce\n1/2 teaspoon Garlic Powder\nJuice of 1/2 Lime or lemon\nSalt\n1 batch Cashew Queso (optional, instead of the tahini dressing)\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 400°F.\nPeel the sweet potato and cut it into large chunks. The skin can stay on.\nToss it with 1 tablespoon of olive oil, the paprika, garlic powder, and salt.\nSpread it on a parchment-lined baking sheet.\nSlice the onion and peppers into thin strips and add them to the sheet.\nDrizzle the other tablespoon of olive oil over the onion and peppers.\nBake 30 minutes, until a fork slides into the potatoes.\nDuring the last 5 minutes, drain the black beans but do not rinse them.\nWarm the beans in a pan with the chili powder and salt over low heat.\nBuild the bowls on the rice. Top with the roasted vegetables, beans, corn, and avocado.\nWhisk the tahini, water, hot sauce, garlic powder, lime juice, and salt. Drizzle it on, or use the cashew queso instead.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": true
   },
   {
-    "title": "Vegan Sweet Potato Fries",
+    "title": "Sweet Potato Fries",
     "external_links": [
       {
         "text": "Recipe",
@@ -4129,10 +4217,40 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 pounds Sweet Potatoes, peeled\n2 tablespoons Olive Oil\n1 teaspoon Garlic Powder\n1 teaspoon Paprika\n1 teaspoon Salt\n1/2 teaspoon Black Pepper\n\n[[u]]Instructions:[[/u]]\nHeat the oven to 400°F.\nCut the sweet potatoes into sticks about 1/4 to 1/2 inch wide and 3 inches long.\nToss the sticks with the olive oil.\nMix the garlic powder, paprika, salt, and pepper, then toss that with the potatoes.\nSpread them in one layer on 2 rimmed baking sheets.\nBake until the bottoms are brown and crisp, about 15 minutes. Flip and bake until the other side is crisp, about 10 minutes.\nServe hot.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": true
   },
   {
-    "title": "Vegan Tacos",
+    "title": "Taco Soup",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/11UBAhZM1gGaUWvz4pynjyvSvvrpeNilD91E1Jg4UY9E/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients[[/u]]\n1½ pounds ground beef (or 1½ pounds plant-based beef to make vegan)\n1 can black beans\n1 can corn (drained)\n1 cans stewed tomatoes - I used diced or crushed tomatoes\n1 8 oz can tomato sauce\n1 onion - chopped\n2 packages taco seasoning\n\n[[u]]Instructions[[/u]]\nBrown chopped onion and ground beef together.\nDrain well.\nOnce drained, add all the above and stir well.\nCook on low, stirring frequently for approx. an hour.\n  [[u]]Note[[/u]]: You can also use a crock pot on low for 1-2 hours.\nServe with (optional, if desired):\n  Cheese\n  Salsa\n  Sour cream\n  Taco chips or scoop chips\n\nNote: Freezes well.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": false,
+    "vegan_swaps": [
+      {
+        "find": "ground beef",
+        "replace": "plant-based beef"
+      },
+      {
+        "find": "Cheese",
+        "drop": true
+      },
+      {
+        "find": "Sour cream",
+        "drop": true
+      }
+    ]
+  },
+  {
+    "title": "Tacos (Vegan)",
     "external_links": [
       {
         "text": "Recipe",
@@ -4205,10 +4323,11 @@
         "Fill the tortillas and add salsa or sauce.",
         "For shells, drape the tortillas over the oven rack. Oven: 400 degrees. Time: 5–7 minutes."
       ]
-    }
+    },
+    "vegan": true
   },
   {
-    "title": "Vegan Taqueria Style Pickled Jalapeños",
+    "title": "Taqueria Style Pickled Jalapeños",
     "external_links": [
       {
         "text": "Recipe",
@@ -4224,10 +4343,11 @@
     "picture_links": [],
     "quick_recipe": "8 jalapeños, sliced\n1/2 onion, sliced\n1 carrot, sliced\n1 cup vinegar\n1 cup water\n1 tablespoon salt\n1 teaspoon oregano\n1 tablespoon oil\n\nSear the jalapeños in the oil\nAdd the onion, carrot, vinegar, water, salt, and oregano\nSimmer 5 minutes\nCool and refrigerate",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": true
   },
   {
-    "title": "Vegan Tater Tots",
+    "title": "Tater Tots",
     "external_links": [
       {
         "text": "Recipe",
@@ -4243,10 +4363,26 @@
     "picture_links": [],
     "quick_recipe": "2 large potatoes\n1 teaspoon salt\n1 tablespoon oil\n\nBaked\nGrate the potatoes and squeeze out the water\nToss with salt and oil. Form into tots\nOven: 425 degrees\nTime: 20–25 minutes, flip halfway",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": true
   },
   {
-    "title": "Vegan Tofu",
+    "title": "Tilapia",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1jSZDYfNOxXmxpp-dHkLVCu7qCINFLshW7Smpvut8I6I/edit?tab=t.0"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "Oven:\n375 deg - 14-16 min\n400 deg - 10-12 min",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Tofu",
     "external_links": [
       {
         "text": "Recipe",
@@ -4262,7 +4398,62 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Preparation:[[/u]]\nPress tofu hard (minimum of 20–30 minutes)\n  More water removed = more crisp.\nPlace tofu on a plain baking sheet.\nSprinkle tofu with cornstarch and toss gently until lightly coated.\nDrizzle ~½–1 tsp of olive oil on a baking sheet and spread thin.\n  Oil should coat the baking sheet, not the tofu.\n[[u]]Bake in Oven:[[/u]]\nOven: 425 degrees\nTime: 30 minutes",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Tortilla Soup",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.gimmesomeoven.com/chicken-tortilla-soup-recipe/"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1r_pxokI0BFROC8SEKUSw0yibmdpjbXTaoaTYlVcC_wE/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 dried Pasilla Chile, stemmed and seeded\n1 dried Guajillo Chile, stemmed and seeded\n2 tablespoons Oil, divided\n1 small Onion, diced\n3 cloves Garlic, minced\n1 can (15 ounces) fire-roasted diced Tomatoes\n4 cups Chicken Stock, divided\n1/4 teaspoon Mexican Oregano\n3 to 4 cups shredded cooked Chicken\n1 can (15 ounces) Black Beans, rinsed\n2 tablespoons Lime Juice\nSalt and Pepper\n6 small Corn Tortillas\nOil, for frying the strips\nAvocado, Queso Fresco, Crema, and Cilantro, for topping\n\n[[u]]Instructions:[[/u]]\nToast the chiles a few seconds per side, then soak them in very hot water 5 to 10 minutes. Drain.\nCook the onion in 1 tablespoon oil until soft. Add the garlic for 1 minute.\nBlend the onion, garlic, chiles, tomatoes, and 1 cup of the stock until smooth.\nFry that puree in the rest of the oil for about 5 minutes. It can splatter, so pour it in slowly.\nStir in the remaining stock and the oregano. Add the chicken and beans and simmer 15 minutes.\nOff the heat, stir in the lime juice. Season to taste.\nSlice the tortillas into strips and fry until crisp. Salt them while hot.\nPut some strips in each bowl, ladle the soup over them, and add the toppings.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": false
+  },
+  {
+    "title": "Vegan Breakfast Sandwiches",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Ethan_and_Mom_Recipe",
+        "url": "https://docs.google.com/document/d/10t7BdQACMZcaqbPZpxtwHFvZcRvSix4r8bhHVasjGuk/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 pack Dave's Killer Bread Organic Killer Classic English Muffins\n1 pack Beyond Meat Beyond Breakfast Sausage Original Plant-Based Breakfast Patties\n16 oz JUST Egg Plant Based Egg OR 2 JUST Egg Frozen Folded Patties\n1 pack Violife Just Like Smoked Gouda Round Slices\n\n[[u]]Instructions:[[/u]]\n[[u]]Option 1: Using the JUST Egg Plant Based Egg:[[/u]]\nLine your baking pan with parchment paper or aluminum foil.\nGrease the pan well with oil.\nPour the shaken 16 oz bottle of JUST Egg onto the parchment paper.\nSeason with salt and pepper.\nPreheat oven to 375°F (190°C).\nArrange the 6 frozen Beyond Sausage patties on the pan.\nBake for 15–18 minutes, flipping the sausage patties halfway through at the 8-minute mark, until the egg is completely set and the sausage is browned and hot.\nPull the pan out, place 1 slice of Violife Smoked Gouda on top of each sausage patty, and let residual heat melt it for 1–2 minutes (or return to the oven for 1 minute).\nSlice the baked JUST Egg sheet into 6 even squares.\nSlice open the english muffins.\nAssemble the sandwiches: Stack 1 square of JUST Egg and 1 cheesy Beyond Sausage patty onto each toasted English muffin.\nOptional crispiness: Lightly brush or spray the tops of the English muffins with a tiny bit of oil or vegan butter if you want extra golden-brown toasting.\nPut the sandwiches in the oven for 5 - 8 minutes to warm everything through.\n\n[[u]]Option 2: Using the JUST Egg Frozen Folded Patties:[[/u]]\nLine your baking pan with parchment paper or aluminum foil.\nGrease the pan well with oil.\nPreheat oven to 375°F (190°C).\nArrange the 6 frozen Beyond Sausage patties on the pan.\nBake for 15–18 minutes, flipping the sausage patties halfway through at the 8-minute mark.\nMicrowave the JUST Egg Frozen Folded Patties based on instructions printed on box.\nSlice open the english muffins.\nAssemble the sandwiches: Place 1 slice of Violife Smoked Gouda, 1 JUST Egg Patty, 1 Beyond Sausage Patty onto each English muffin.\nOptional crispiness: Lightly brush or spray the tops of the English muffins with a tiny bit of oil or vegan butter if you want extra golden-brown toasting.\nPut the sandwiches in the oven for 5 - 8 minutes to warm everything through.",
+    "has_quick_recipe": true,
+    "note": null,
+    "vegan": true
+  },
+  {
+    "title": "Vegan Recipe Websites",
+    "external_links": [
+      {
+        "text": "Website",
+        "url": "https://www.thefullhelping.com/"
+      },
+      {
+        "text": "Website_2",
+        "url": "https://www.forksoverknives.com/recipes/vegan-menus-collections/healthy-vegan-recipes-totally-crave-worthy/"
+      }
+    ],
+    "google_doc_links": [],
+    "picture_links": [],
+    "quick_recipe": null,
+    "has_quick_recipe": false,
+    "note": null,
+    "vegan": false
   },
   {
     "title": "White Chicken Chili",
@@ -4281,7 +4472,8 @@
     "picture_links": [],
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 Onion, diced\n2 cloves Garlic, minced\n1 Jalapeño, diced, optional\n1 Chicken Breast, about 3/4 pound\n2 cans (15 ounces) Cannellini Beans, drained\n1 can (15 ounces) Pinto Beans, drained\n1 tablespoon Cumin\n1 teaspoon dried Oregano\n1/4 teaspoon Cayenne\n1/4 teaspoon Black Pepper\n1 jar (16 ounces) Salsa Verde\n2 cups Chicken Broth\nCheese, Cilantro, Avocado, or Lime, for topping\n\n[[u]]Instructions:[[/u]]\nPut the onion, garlic, jalapeño, and chicken in the slow cooker.\nAdd the beans, cumin, oregano, cayenne, pepper, and salsa verde.\nPour in the broth and stir.\nCook on high 4 hours, or on low 8 hours.\nShred the chicken. Mash some of the beans against the side of the pot to thicken the chili.\nTop with cheese, cilantro, avocado, or lime.",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Yellow Mustard",
@@ -4300,7 +4492,8 @@
     "picture_links": [],
     "quick_recipe": "1/2 cup mustard powder\n1/2 cup water\n1/4 cup vinegar\n1/2 teaspoon turmeric\n1/2 teaspoon salt\n1 teaspoon honey, optional\n\nStir the mustard powder and water. Rest 10 minutes\nAdd the vinegar, turmeric, salt, and honey\nSimmer a few minutes until thick\nCool. It mellows in the fridge",
     "has_quick_recipe": true,
-    "note": null
+    "note": null,
+    "vegan": false
   },
   {
     "title": "Yogurt",
@@ -4337,7 +4530,8 @@
       "steps": [
         "Layer half the yogurt, granola, and berries. Repeat."
       ]
-    }
+    },
+    "vegan": false
   },
   {
     "title": "Yogurt Parfait",
@@ -4346,6 +4540,7 @@
     "picture_links": [],
     "quick_recipe": null,
     "has_quick_recipe": false,
-    "note": null
+    "note": null,
+    "vegan": false
   }
 ]
