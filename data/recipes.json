@@ -3537,6 +3537,83 @@
     "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 lg. yams\n1 egg\n1/2 tsp. cinnamon\n1/2 stick margarine\n1 c. sugar\n1 1/2 c. milk\n1/4 tsp. nutmeg\n3/4 c. sugar (topping)\n1/2 c. flour (topping)\n1/2 stick margarine (topping)\n1/2 tsp. cinnamon (topping)\n3/4 c. chopped pecans (topping)\n\n[[u]]Instructions:[[/u]]\nPreheat oven 350°.\nBoil yams until tender. Peel, add other ingredients & beat until smooth.\nPour into 8x8\" buttered casserole dish.\nPrepare topping by combining first 4 ingredients of topping recipe & spread over top of potato mixture. Dot w/ margarine. Pour nuts on top.\nBake 35 (35) min. until golden brown.\nServes 8.",
     "has_quick_recipe": true,
     "note": "Brenda Thompson",
+    "scalable": {
+      "servings": 8,
+      "yieldLabel": "Servings",
+      "ingredients": [
+        {
+          "amount": 2,
+          "unit": "lg.",
+          "name": "yams"
+        },
+        {
+          "amount": 1,
+          "name": "egg"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp.",
+          "name": "cinnamon"
+        },
+        {
+          "amount": 0.5,
+          "unit": "stick",
+          "name": "margarine"
+        },
+        {
+          "amount": 1,
+          "unit": "c.",
+          "name": "sugar"
+        },
+        {
+          "amount": 1.5,
+          "unit": "c.",
+          "name": "milk"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp.",
+          "name": "nutmeg"
+        },
+        {
+          "header": true,
+          "name": "Topping"
+        },
+        {
+          "amount": 0.75,
+          "unit": "c.",
+          "name": "sugar"
+        },
+        {
+          "amount": 0.5,
+          "unit": "c.",
+          "name": "flour"
+        },
+        {
+          "amount": 0.5,
+          "unit": "stick",
+          "name": "margarine"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp.",
+          "name": "cinnamon"
+        },
+        {
+          "amount": 0.75,
+          "unit": "c.",
+          "name": "chopped pecans"
+        }
+      ],
+      "steps": [
+        "Preheat oven 350°.",
+        "Boil yams until tender. Peel, add other ingredients & beat until smooth.",
+        "Pour into 8x8\" buttered casserole dish.",
+        "Prepare topping by combining first 4 ingredients of topping recipe & spread over top of potato mixture. Dot w/ margarine. Pour nuts on top.",
+        "Bake 35 (35) min. until golden brown.",
+        "Serves 8."
+      ]
+    },
     "vegan": false
   },
   {
