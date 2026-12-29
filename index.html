@@ -2513,6 +2513,7 @@
             if (!recipe) return;
             displayRecipe(recipe);
             saveView({ title: recipe.title });
+            writeRecipeUrl(recipe.title);
             recordActivity(recipe.title, 'visit');
         }
 
@@ -2640,18 +2641,41 @@
             return titles.filter(t => t.toLowerCase().includes(q));
         }
 
+        function recipeFromUrl() {
+            return (new URLSearchParams(location.search).get('recipe') || '').trim();
+        }
+
+        function writeRecipeUrl(title) {
+            const url = new URL(location.href);
+            if (title) url.searchParams.set('recipe', title);
+            else url.searchParams.delete('recipe');
+            history.replaceState(null, '', url.pathname + url.search + url.hash);
+        }
+
+        function showRecipeByTitle(title) {
+            const recipe = recipes.find(r => r.title.toLowerCase() === String(title || '').trim().toLowerCase());
+            if (!recipe) return false;
+            recipeInput.value = recipe.title;
+            recipeClear.classList.remove('hidden');
+            displayRecipe(recipe);
+            saveView({ title: recipe.title });
+            writeRecipeUrl(recipe.title);
+            return true;
+        }
+
         function restoreView() {
             const view = loadView();
             shoppingMode.checked = !!view.shopping;
             cookingMode.checked = !!view.cooking;
             syncModeControls();
+            const requested = recipeFromUrl();
+            if (requested) {
+                showRecipeByTitle(requested);
+                return;
+            }
             const title = String(view.title || '').trim();
             if (!title) return;
-            const recipe = recipes.find(r => r.title.toLowerCase() === title.toLowerCase());
-            if (!recipe) return;
-            recipeInput.value = recipe.title;
-            recipeClear.classList.remove('hidden');
-            displayRecipe(recipe);
+            showRecipeByTitle(title);
         }
 
         function showSuggestions(matches) {
@@ -2691,6 +2715,7 @@
             recipeComboboxInner.classList.remove('focused');
             recipeContent.classList.add('hidden');
             saveView({ title: '' });
+            writeRecipeUrl('');
             updateClearVisibility();
             recipeInput.focus();
         }
