@@ -258,11 +258,12 @@ class RecipeParser:
                             title = re.sub(r'\s+quick[_\s]?recipe\s*$', '', title, flags=re.I)
                             title = re.sub(r'\s+recipe\s*$', '', title, flags=re.I)
                             
-                            # Drop Quick_Recipe, Aunt_Brenda_Recipe, Jackie_Recipe, and picture markers.
+                            # Drop Quick_Recipe, Aunt_Brenda_Recipe, Jackie_Recipe, picture markers,
+                            # and photo markers such as Mom_Photo_1.
                             words = title.split()
                             cleaned_words = []
                             for word in words:
-                                if not re.match(r'^.+_(recipe|picture)$', word, re.I):
+                                if not re.match(r'^.+_(recipe|picture)$', word, re.I) and not re.match(r'^.+_photo(_\d+)?$', word, re.I):
                                     cleaned_words.append(word)
                             title = ' '.join(cleaned_words).strip()
                             
@@ -310,8 +311,8 @@ class RecipeParser:
                                                 'text': link_text,
                                                 'url': url
                                             })
-                                    # Check if this is a _Picture link
-                                    elif link_text.lower().endswith('_picture'):
+                                    # Check if this is a picture or photo link
+                                    elif self._is_picture_link_text(link_text):
                                         # Picture link - store separately
                                         if not any(l['url'] == url for l in current_recipe['picture_links']):
                                             current_recipe['picture_links'].append({
@@ -437,8 +438,8 @@ class RecipeParser:
                                                 'text': link_text,
                                                 'url': url
                                             })
-                                    # Check if this is a _Picture link
-                                    elif link_text.lower().endswith('_picture'):
+                                    # Check if this is a picture or photo link
+                                    elif self._is_picture_link_text(link_text):
                                         # Picture link - store separately
                                         if not any(l['url'] == url for l in current_recipe['picture_links']):
                                             current_recipe['picture_links'].append({
@@ -586,7 +587,10 @@ class RecipeParser:
 
     def _is_picture_link_text(self, text: str) -> bool:
         label = text.strip().lower()
-        return label == 'picture' or label.endswith('_picture') or label.endswith(' picture')
+        if label == 'picture' or label.endswith('_picture') or label.endswith(' picture'):
+            return True
+        # Mom_Photo_1 and similar photo labels are picture links too.
+        return bool(re.search(r'(^|_)photo(_\d+)?$', label))
 
     def _is_recipe_title(self, line: str, current_recipe: Optional[Dict]) -> bool:
         """Determine if a line is a recipe title."""

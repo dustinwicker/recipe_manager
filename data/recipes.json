@@ -3516,6 +3516,30 @@
     "vegan": false
   },
   {
+    "title": "Nutty-Buddy Yum Bake",
+    "external_links": [],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1qRaZprwzYQvUEgioAypqsuD5E8XzGVOrxjyeBA-D0jw/edit"
+      }
+    ],
+    "picture_links": [
+      {
+        "text": "Mom_Photo_1",
+        "url": "https://dustinwicker.github.io/recipe_manager/images/nutty-buddy-mom-photo-1.jpg"
+      },
+      {
+        "text": "Mom_Photo_2",
+        "url": "https://dustinwicker.github.io/recipe_manager/images/nutty-buddy-mom-photo-2.jpg"
+      }
+    ],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n2 lg. yams\n1 egg\n1/2 tsp. cinnamon\n1/2 stick margarine\n1 c. sugar\n1 1/2 c. milk\n1/4 tsp. nutmeg\n3/4 c. sugar (topping)\n1/2 c. flour (topping)\n1/2 stick margarine (topping)\n1/2 tsp. cinnamon (topping)\n3/4 c. chopped pecans (topping)\n\n[[u]]Instructions:[[/u]]\nPreheat oven 350°.\nBoil yams until tender. Peel, add other ingredients & beat until smooth.\nPour into 8x8\" buttered casserole dish.\nPrepare topping by combining first 4 ingredients of topping recipe & spread over top of potato mixture. Dot w/ margarine. Pour nuts on top.\nBake 35 (35) min. until golden brown.\nServes 8.",
+    "has_quick_recipe": true,
+    "note": "Brenda Thompson",
+    "vegan": false
+  },
+  {
     "title": "Oven Baked Catfish (Blue Catfish Filet)",
     "external_links": [
       {
@@ -3530,7 +3554,7 @@
       }
     ],
     "picture_links": [],
-    "quick_recipe": "1 tablespoon olive oil\n2 pounds catfish fillets\n1/2 teaspoon salt\n1/2 teaspoon black pepper\n1 teaspoon smoked paprika\n2 teaspoons parsley\n2 tablespoons chives\n2 tablespoons butter\n4 tablespoons dry white wine\n\nBaked\nOil the pan. Season both sides of the fish\nTop with the herbs, butter, and wine\nOven: 350 degrees\nTime: 20 minutes",
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 tablespoon olive oil\n2 pounds catfish fillets\n1/2 teaspoon salt\n1/2 teaspoon black pepper\n1 teaspoon smoked paprika\n2 teaspoons parsley\n2 tablespoons chives\n2 tablespoons butter\n4 tablespoons dry white wine\n\n[[u]]Instructions:[[/u]]\nOil the pan\nPreheat oven to 350 degrees\nSeason both sides of the fish\nTop with the herbs, butter, and wine\nCook for 20 minutes",
     "has_quick_recipe": true,
     "note": null,
     "vegan": false
