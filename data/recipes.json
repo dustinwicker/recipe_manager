@@ -1574,7 +1574,7 @@
       }
     ],
     "picture_links": [],
-    "quick_recipe": "Vegan Chili with Beans\n\n1 - Package Meatless Original Crumbles (or ½ to 1 lb ground beef)\nFor beef: Use 93/7 if possible and drain the grease off\n1 - small onion\n3 cans tomato soup\n1 can water\n3 cans Red Kidney Beans\n2 tsp Chili Powder.\n\nBrown meatless crumbles with chopped onion.\nPour in good-sized pot and add the other ingredients.\nStir well and let simmer 20 min.\nBe sure and stir often so will not stick to bottom of pot.",
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 - Package Meatless Original Crumbles (or ½ to 1 lb ground beef)\nFor beef: Use 93/7 if possible and drain the grease off\n1 - small onion\n3 cans tomato soup\n1 can water\n3 cans Red Kidney Beans\n2 tsp Chili Powder.\n\n[[u]]Instructions:[[/u]]\nBrown meatless crumbles or beef with chopped onion.\nPour in good-sized pot and add the other ingredients:\nWater\nRed Kidney Beans\nChili Powder\nStir well and let simmer 20 minutes\nNote: Be sure and stir often so will not stick to bottom of pot.",
     "has_quick_recipe": true,
     "note": null,
     "vegan": false,
@@ -1853,7 +1853,7 @@
       }
     ],
     "picture_links": [],
-    "quick_recipe": "[[u]]On the Cob:[[/u]]\nBoil on stovetop\nCrisp-tender corn: 4-6 minutes\nSofter corn: 6-8 minutes",
+    "quick_recipe": "[[u]]On the Cob[[/u]]\n\n[[u]]Instructions:[[/u]]\nBoil water in pot on stovetop\nOnce at a boil, add corn\nCrisp-Tender corn: 4-6 minutes\nSofter corn: 6-8 minutes",
     "has_quick_recipe": true,
     "note": null,
     "vegan": true
@@ -2244,6 +2244,26 @@
     "quick_recipe": "3 cups flour\n1 teaspoon kosher salt\n1 1/4 teaspoons baking powder\n1 cup just-boiled water\n1/3 cup melted butter\n\nMix the flour, salt, and baking powder\nStir in the butter and water until no dry flour remains\nKnead about 30 seconds. Rest, covered, 15 minutes\nDivide into 8–10 pieces and roll them thin\nCook in a dry pan over medium-low, about 2 minutes a side, until bubbles form",
     "has_quick_recipe": true,
     "note": "on Heat: Put on next dot after MED",
+    "vegan": false
+  },
+  {
+    "title": "French Onion Smash Burgers",
+    "external_links": [
+      {
+        "text": "Recipe",
+        "url": "https://www.facebook.com/reel/1141928652011375"
+      }
+    ],
+    "google_doc_links": [
+      {
+        "text": "Quick_Recipe",
+        "url": "https://docs.google.com/document/d/1Ep-iN4T-C1MZzeoDvfHY_vRBsC3VrgPhyHoog9DAh40/edit"
+      }
+    ],
+    "picture_links": [],
+    "quick_recipe": "[[u]]Ingredients:[[/u]]\n1 pound 96/4 lean ground beef\n2 keto buns\n2 slices Swiss cheese\n1 large yellow onion\n1 teaspoon butter\n1 tablespoon Worcestershire sauce\nGarlic powder, salt, and pepper\nOlive oil spray\n2 tablespoons plain Greek yogurt, for the sauce\n2 tablespoons light mayo, for the sauce\n1 tablespoon grated Parmesan, for the sauce\n1/2 teaspoon garlic powder, for the sauce\n1/2 teaspoon Worcestershire sauce, for the sauce\n1/4 teaspoon onion powder, for the sauce\nBlack pepper, for the sauce\n[[u]]Instructions:[[/u]]\nThinly slice the onion and sauté in butter until golden and softened. Stir in the Worcestershire sauce.\nCombine the sauce ingredients and set aside.\nSeason the beef. Divide into 4 equal balls and smash onto a hot skillet.\nCook through, top with Swiss cheese, and stack the patties.\nToast the buns, spread on the creamy garlic Parmesan sauce, and layer with the double smash patties and onions.",
+    "has_quick_recipe": true,
+    "note": null,
     "vegan": false
   },
   {
