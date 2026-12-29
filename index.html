@@ -2460,6 +2460,18 @@
             container.append(before, unused, after);
         }
 
+        function swapStrikeStart(line, index) {
+            const before = line.slice(0, index);
+            const number = '(?:\\d+\\s*[¼½¾⅓⅔⅛]|[¼½¾⅓⅔⅛]|\\d+\\s+\\d+\\/\\d+|\\d+\\/\\d+|\\d+(?:\\.\\d+)?)';
+            const unit = '(?:pounds?|lbs?|ounces?|oz\\.?|cups?|tablespoons?|teaspoons?|tbsp\\.?|tsp\\.?|packages?|cans?|cloves?|sticks?)';
+            const pattern = new RegExp('(?:' + number + ')(?:\\s*(?:to|[-–])\\s*(?:' + number + '))?\\s+' + unit + '\\s*$', 'i');
+            const match = before.match(pattern);
+            if (!match) return index;
+            const start = before.length - match[0].length;
+            if (before.slice(0, start).trim()) return index;
+            return start;
+        }
+
         function fillSwapText(container, line, recipe) {
             const swap = matchingSwap(line, recipe);
             if (!swap) return false;
@@ -2479,7 +2491,8 @@
                     container.dataset.unused = '1';
                     return true;
                 }
-                appendGreyed(container, line.slice(0, index), matched, line.slice(index + find.length));
+                const dropStart = swapStrikeStart(line, index);
+                appendGreyed(container, line.slice(0, dropStart), line.slice(dropStart, index + find.length), line.slice(index + find.length));
                 return true;
             }
             const replace = String(swap.replace || '');
@@ -2522,14 +2535,16 @@
                     appendGreyed(container, line.slice(0, orIndex), line.slice(orIndex, orIndex + orFind.length), line.slice(orIndex + orFind.length));
                     return true;
                 }
-                appendGreyed(container, line.slice(0, index), matched, line.slice(index + find.length));
+                const swapStart = swapStrikeStart(line, index);
+                appendGreyed(container, line.slice(0, swapStart), line.slice(swapStart, index + find.length), line.slice(index + find.length));
                 return true;
             }
-            const before = line.slice(0, index);
+            const strikeStart = veganOn ? swapStrikeStart(line, index) : index;
+            const before = line.slice(0, strikeStart);
             const after = line.slice(index + find.length).replace(/\s*\(or [^)]*\)/i, '');
             const original = document.createElement('span');
             original.className = veganOn ? 'swap-unused' : 'swap-used';
-            original.textContent = matched;
+            original.textContent = line.slice(strikeStart, index + find.length);
             const replacement = document.createElement('span');
             replacement.className = veganOn ? 'swap-used' : 'swap-unused';
             replacement.textContent = replace;
