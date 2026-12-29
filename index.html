@@ -2033,6 +2033,103 @@
                 if (yieldSpec.label === 'Sandwiches') wrapSandwichBatchCounts(quickRecipeContent);
                 applyYieldScale(quickRecipeContent, yieldAmounts[title] / yieldSpec.base);
             }
+            if (title === 'Nutty-Buddy Yum Bake') attachNuttyQuickServings(text, title);
+        }
+
+        let nuttyQuickServings = 8;
+        let nuttyServingsSyncing = false;
+
+        function nuttyLeadingAmount(line) {
+            const normalized = normalizeFractions(stripMarks(line).trim());
+            const match = normalized.match(/^(\d+\s+\d+\/\d+|\d+\/\d+|\d+(?:\.\d+)?)(.*)$/);
+            if (!match) return null;
+            return { base: parseAmountToken(match[1]), rest: match[2] };
+        }
+
+        function scaleNuttyQuickIngredients(servings, base) {
+            const factor = servings / base;
+            quickRecipeContent.querySelectorAll('.ingredient-line').forEach(row => {
+                const textWrap = row.querySelector('.ingredient-text');
+                if (!textWrap) return;
+                const parsed = nuttyLeadingAmount(row.dataset.line || '');
+                if (!parsed) return;
+                textWrap.textContent = formatAmount(parsed.base * factor) + parsed.rest;
+            });
+            quickRecipeContent.dataset.nuttyScaled = servings === base ? '' : '1';
+        }
+
+        function syncNuttyRecipeSection(servings) {
+            const input = scalableRecipeContent.querySelector('.servings-input');
+            if (!input || input.value === String(servings)) return;
+            input.value = String(servings);
+            input.dispatchEvent(new Event('input'));
+        }
+
+        function setNuttyServings(next, text, title, base) {
+            if (nuttyServingsSyncing) return;
+            let servings = parseInt(next, 10);
+            if (!servings || servings < 1) servings = 1;
+            const previous = nuttyQuickServings;
+            nuttyQuickServings = servings;
+            nuttyServingsSyncing = true;
+            try {
+                applyNuttyServings(servings, previous, text, title, base);
+            } finally {
+                nuttyServingsSyncing = false;
+            }
+        }
+
+        function applyNuttyServings(servings, previous, text, title, base) {
+            syncNuttyRecipeSection(servings);
+            const quickInput = quickRecipeContent.querySelector('.nutty-servings-input');
+            if (quickInput) quickInput.value = String(servings);
+            if (servings === base && previous !== base) {
+                renderInteractiveQuickRecipe(text, title);
+                return;
+            }
+            if (servings !== base) scaleNuttyQuickIngredients(servings, base);
+        }
+
+        function attachNuttyQuickServings(text, title) {
+            const recipe = recipeByTitle(title);
+            const base = Number(recipe && recipe.scalable && recipe.scalable.servings) || 8;
+            const ingredientList = quickRecipeContent.querySelector('.ingredient-list');
+            const block = ingredientList && ingredientList.parentElement;
+            if (!block) return;
+
+            const row = document.createElement('div');
+            row.className = 'servings-row quick-recipe-yield';
+            const label = document.createElement('span');
+            label.textContent = 'Servings';
+            const down = document.createElement('button');
+            down.type = 'button';
+            down.textContent = '−';
+            down.setAttribute('aria-label', 'Fewer servings');
+            const input = document.createElement('input');
+            input.type = 'number';
+            input.min = '1';
+            input.step = '1';
+            input.value = String(nuttyQuickServings);
+            input.className = 'servings-input nutty-servings-input';
+            input.setAttribute('aria-label', 'Number of servings');
+            const up = document.createElement('button');
+            up.type = 'button';
+            up.textContent = '+';
+            up.setAttribute('aria-label', 'More servings');
+            row.append(label, down, input, up);
+            block.insertBefore(row, block.firstChild);
+
+            down.addEventListener('click', () => {
+                setNuttyServings((parseInt(input.value, 10) || base) - 1, text, title, base);
+            });
+            up.addEventListener('click', () => {
+                setNuttyServings((parseInt(input.value, 10) || base) + 1, text, title, base);
+            });
+            input.addEventListener('change', () => {
+                setNuttyServings(input.value, text, title, base);
+            });
+
+            if (nuttyQuickServings !== base) scaleNuttyQuickIngredients(nuttyQuickServings, base);
         }
 
         function loadView() {
@@ -2360,9 +2457,20 @@
                 if (quickRecipeTitle !== recipe.title) {
                     activeIngredientPhrase = '';
                     quickRecipeTitle = recipe.title;
+                    nuttyQuickServings = 8;
                 }
                 quickRecipeHeading.textContent = '📝 Quick Recipe';
                 renderInteractiveQuickRecipe(recipe.quick_recipe, recipe.title);
+                if (recipe.title === 'Nutty-Buddy Yum Bake') {
+                    const scalableInput = scalableRecipeContent.querySelector('.servings-input');
+                    const scalableButtons = scalableRecipeContent.querySelectorAll('.servings-row button');
+                    const syncFromRecipeSection = () => {
+                        if (!scalableInput) return;
+                        setNuttyServings(scalableInput.value, recipe.quick_recipe, recipe.title, Number(recipe.scalable && recipe.scalable.servings) || 8);
+                    };
+                    if (scalableInput) scalableInput.addEventListener('input', syncFromRecipeSection);
+                    scalableButtons.forEach(button => button.addEventListener('click', syncFromRecipeSection));
+                }
                 quickRecipeContent.style.whiteSpace = 'pre-wrap';
                 quickRecipeSection.style.display = 'block';
             } else {

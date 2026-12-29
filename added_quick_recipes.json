@@ -1772,75 +1772,74 @@
     "ingredients": [
       {
         "amount": 2,
-        "unit": "lg.",
-        "name": "yams"
+        "unit": "large",
+        "name": "Yams"
       },
       {
         "amount": 1,
-        "name": "egg"
+        "name": "Egg"
       },
       {
         "amount": 0.5,
-        "unit": "tsp.",
-        "name": "cinnamon"
+        "unit": "teaspoon",
+        "name": "Cinnamon"
       },
       {
         "amount": 0.5,
         "unit": "stick",
-        "name": "margarine"
+        "name": "Margarine"
       },
       {
-        "amount": 1,
-        "unit": "c.",
-        "name": "sugar"
+        "amount": 0.5,
+        "unit": "cup",
+        "name": "Sugar"
       },
       {
         "amount": 1.5,
-        "unit": "c.",
-        "name": "milk"
+        "unit": "cup",
+        "name": "Milk"
       },
       {
         "amount": 0.25,
-        "unit": "tsp.",
-        "name": "nutmeg"
-      },
-      {
-        "header": true,
-        "name": "Topping"
+        "unit": "teaspoon",
+        "name": "Nutmeg"
       },
       {
         "amount": 0.75,
-        "unit": "c.",
-        "name": "sugar"
+        "unit": "cup",
+        "name": "Sugar (topping)"
       },
       {
         "amount": 0.5,
-        "unit": "c.",
-        "name": "flour"
+        "unit": "cup",
+        "name": "Flour (topping)"
       },
       {
         "amount": 0.5,
         "unit": "stick",
-        "name": "margarine"
+        "name": "Margarine (topping)"
       },
       {
         "amount": 0.5,
-        "unit": "tsp.",
-        "name": "cinnamon"
+        "unit": "teaspoon",
+        "name": "Cinnamon (topping)"
       },
       {
         "amount": 0.75,
-        "unit": "c.",
-        "name": "chopped pecans"
+        "unit": "cup",
+        "name": "Chopped Pecans (topping)"
       }
     ],
     "steps": [
-      "Preheat oven 350°.",
-      "Boil yams until tender. Peel, add other ingredients & beat until smooth.",
-      "Pour into 8x8\" buttered casserole dish.",
-      "Prepare topping by combining first 4 ingredients of topping recipe & spread over top of potato mixture. Dot w/ margarine. Pour nuts on top.",
-      "Bake 35 (35) min. until golden brown.",
-      "Serves 8."
+      "Preheat oven to 350 degrees",
+      "Boil yams until tender",
+      "Peel, add other ingredients, and beat until smooth",
+      "Pour into 8x8” buttered casserole dish",
+      "Prepare topping by combining first 4 ingredients of topping recipe and spread over top of potato mixture",
+      "Dot with margarine",
+      "Pour nuts on top",
+      "Bake 35 minutes until golden brown",
+      "Serves 8"
     ]
   }
 }
